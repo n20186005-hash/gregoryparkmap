@@ -11,7 +11,10 @@ export default defineConfig({
   site,
   output: 'server',
   adapter: cloudflare(),
-  integrations: [sitemap({ serialize: hakgalaSitemapSerializer(site) })],
+  integrations: [sitemap({ serialize(item) {
+      const url = new URL('/galways-land-national-park', site).href;
+      return item.url === url + '/' ? { ...item, url } : hakgalaSitemapSerializer(site)(item);
+    } })],
   vite: {
     plugins: [tailwindcss()],
     server: {
