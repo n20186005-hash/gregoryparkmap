@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { siteUrl } from '../data/attraction';
+const title = 'Victoria Park, Nuwara Eliya | Garden Visit Guide';
+const description = 'Plan a Victoria Park garden visit in Nuwara Eliya, with walking, birdwatching and ways to confirm admission.';
+const pageUrl = new URL('/victoria-park-nuwara-eliya', Astro.site ?? new URL(siteUrl)).href;
+const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction', '@id': pageUrl + '#attraction', url: pageUrl, name: 'Victoria Park, Nuwara Eliya', sameAs: 'https://tourism.cp.gov.lk/en/victoria-park' };
+---
+<Layout title={title} description={description} ogTitle={title} ogDescription={description} canonicalPath={pageUrl} entitySchema={false} geographicMeta={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(entity)} />
+  <SiteHeader linkPrefix="/" />
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Victoria Park, Nuwara Eliya</li></ol></nav>
+  <main class="section-pad">
+    <figure style="max-width: 720px; margin: 0 0 1.5rem;">
+      <img src="/images/victoria-park-sandunruki.webp" width="1400" height="887" style="max-width: 100%; height: auto;" alt="වික්ටෝරියා උද්‍යානයේ පොකුණ සහ තණබිම් · Pond and lawns inside Victoria Park" />
+      <figcaption lang="en">Photo: Sandunruki at English Wikipedia. Resized and converted to WebP by <a href="https://www.ceylonstoryline.lk/destinations/victoria-park-nuwara-eliya/">Ceylon Storyline</a>. <a href="https://commons.wikimedia.org/wiki/File:Victoria_Park,_by_Sandunruki.jpg">Original</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</figcaption>
+    </figure>
+    <section lang="si">
+      <h1>වික්ටෝරියා උද්‍යානය, නුවරඑළිය</h1>
+      <p>නුවරඑළිය නගර මධ්‍යයේ පිහිටි වික්ටෝරියා උද්‍යානය මල් පාත්ති, තණබිම් සහ ගස් අතර ඇවිදීමට සුදුසු නගර උද්‍යානයකි. මධ්‍යම පළාත් සංචාරක දෙපාර්තමේන්තුව මාර්තු සහ අප්‍රේල් මාසවල මල් පිපීමත්, දේශීය හා සංක්‍රමණික පක්ෂීන් දැකිය හැකි බවත් සඳහන් කරයි. මල් සහ පක්ෂීන් දැකීම දිනෙන් දින වෙනස් විය හැක.</p>
+      <h2>නිතර අසන ප්‍රශ්න</h2>
+      <details><summary>වික්ටෝරියා උද්‍යානය සහ Gregory Park එකම තැනද?</summary><p>දෙක වෙනම ස්ථාන වේ. නගර මධ්‍යයේ මල් උයනක ඇවිදීමට වික්ටෝරියා උද්‍යානය තෝරන්න. වැව අසල සංචාරයක් සඳහා Gregory Park සලකන්න.</p></details>
+      <details><summary>නගරයේ සිට එහි යන්නේ කෙසේද?</summary><p>නුවරඑළිය නගර මධ්‍යයේ Victoria Park සොයන්න. <a href="https://www.waze.com/live-map/directions/lk/cp/nuwara-eliya/victoria-park-entrance?to=place.ChIJtUg8q1OA4zoRebnO2v7bRQw">Uda Pussellawa Road සිතියම් ලකුණ</a> පැමිණීම සැලසුම් කිරීමට උපකාරී වේ. එදින භාවිත කරන පිවිසුම සහ ටිකට් කවුන්ටරය නගර සභාවෙන් තහවුරු කරගන්න.</p></details>
+      <details><summary>මල් බලන්න සුදුසු කාලය කුමක්ද?</summary><p>පළාත් සංචාරක දෙපාර්තමේන්තුව මාර්තු සහ අප්‍රේල් මල් පිපෙන කාලයක් ලෙස සඳහන් කරයි. නිශ්චිත මල් වර්ගයක් දැකීම සඳහා එදින තත්ත්වය කලින් විමසන්න.</p></details>
+      <details><summary>උද්‍යානයේ පක්ෂීන් නිරීක්ෂණය කළ හැකිද?</summary><p>නිල සංචාරක විස්තරයේ දේශීය හා සංක්‍රමණික පක්ෂීන් සඳහන් වේ. දුරදක්නයක් රැගෙන මාර්ගයෙන් නිහඬව නිරීක්ෂණය කරන්න. විශේෂයක් දැකීම සහතික කළ නොහැක.</p></details>
+      <details><summary>විවෘත වේලාව සහ අවසන් ඇතුළත් කිරීමේ වේලාව දැනගන්නේ කෙසේද?</summary><p><a href="https://www.cp.gov.lk/web/institutions/?id=43&amp;lang=en">නුවරඑළිය මහ නගර සභාව</a> අමතා ඔබ යන දිනයේ විවෘත වේලාව, අවසන් ඇතුළත් කිරීමේ වේලාව සහ වසා දැමීම වෙන වෙනම අසන්න. දුරකථනය +94 52 222 2275.</p></details>
+      <details><summary>ටිකට් ගාස්තුව සහ මිලදී ගැනීමේ ක්‍රමය දැනගන්නේ කෙසේද?</summary><p>ඔබට අදාළ ප්‍රවේශ ගාස්තුව, ටිකට් ලබාගන්නා ස්ථානය සහ පිළිගන්නා ගෙවීම් ක්‍රම නගර සභාවෙන් විමසන්න. 2022 ගැසට් පත්‍රයේ ගාස්තු වර්තමාන ගාස්තු ලෙස භාවිත නොකරන්න.</p></details>
+    </section>
+    <section lang="en">
+      <h2>Victoria Park, Nuwara Eliya</h2>
+      <p>Victoria Park is a town-centre garden with flower beds, lawns and trees. The Central Province Tourism Department highlights the flower displays in March and April and describes the park as a place to watch both local and migratory birds. Blooms and wildlife sightings vary.</p>
+      <h2>Frequently asked questions</h2>
+      <details><summary>Is Victoria Park the same place as Gregory Park?</summary><p>They are separate destinations. Choose Victoria Park for a garden walk in town and Gregory Park for time beside the lake.</p></details>
+      <details><summary>How do I find it from town?</summary><p>Look for Victoria Park in central Nuwara Eliya. The <a href="https://www.waze.com/live-map/directions/lk/cp/nuwara-eliya/victoria-park-entrance?to=place.ChIJtUg8q1OA4zoRebnO2v7bRQw">Uda Pussellawa Road map listing</a> is an approach reference. Check with the council which entrance and ticket counter are serving visitors on your date.</p></details>
+      <details><summary>When should I go for flowers?</summary><p>The provincial tourism department highlights March and April. If a particular display matters, ask about conditions for your visit date.</p></details>
+      <details><summary>Can I watch birds in the garden?</summary><p>The provincial tourism department describes both local and migrant birds. Bring binoculars if you have them, watch quietly from paths, and allow for sightings to vary.</p></details>
+      <details><summary>How do I check opening and last admission?</summary><p>Call the <a href="https://www.cp.gov.lk/web/institutions/?id=43&amp;lang=en">Nuwara Eliya Municipal Council</a> at +94 52 222 2275. Ask separately about opening, last admission and closing for your date.</p></details>
+      <details><summary>How do I check ticket prices and how to buy?</summary><p>Ask the council for the current rate for your visitor category, where tickets are sold and which payment methods are accepted. The council’s 2022 gazette is a historical fee schedule.</p></details>
+    </section>
+    <p><a href="/#nearby">අසල ස්ථාන · More places near Gregory Park</a></p>
+    <p lang="en"><a href="https://tourism.cp.gov.lk/en/victoria-park">Central Province Tourism Department</a> · <a href="https://www.cp.gov.lk/web/institutions/?id=43&amp;lang=en">Municipal contact</a> · <a href="https://documents.gov.lk/view/gazettes/2021/12/2021-12-24%28IV-B%29E.pdf#page=251">Historical fee notice</a></p>
+  </main>
+  <SiteFooter linkPrefix="/" />
+</Layout>
