@@ -12,6 +12,7 @@ interface Props {
   canonicalPath?: string;
   /** Suppress attraction / FAQ / breadcrumb schema on non-guide pages. */
   entitySchema?: boolean;
+  geographicMeta?: boolean;
 }
 
 const {
@@ -22,6 +23,7 @@ const {
   ogDescription = meta.ogDescription,
   canonicalPath,
   entitySchema = true,
+  geographicMeta = true,
 } = Astro.props;
 
 const base = Astro.site ?? new URL(siteUrl);
@@ -120,10 +122,12 @@ const faqSchema = {
     <meta name="color-scheme" content="light" />
 
     <!-- Geographic entity signals -->
-    <meta name="geo.position" content={`${attraction.latitude};${attraction.longitude}`} />
-    <meta name="geo.placename" content={`${attraction.city}, ${attraction.region}, ${attraction.country}`} />
-    <meta name="geo.region" content={attraction.countryCode} />
-    <meta name="ICBM" content={`${attraction.latitude}, ${attraction.longitude}`} />
+    {geographicMeta && <>
+      <meta name="geo.position" content={`${attraction.latitude};${attraction.longitude}`} />
+      <meta name="geo.placename" content={`${attraction.city}, ${attraction.region}, ${attraction.country}`} />
+      <meta name="geo.region" content={attraction.countryCode} />
+      <meta name="ICBM" content={`${attraction.latitude}, ${attraction.longitude}`} />
+    </>}
 
     <!-- PWA -->
     <link rel="manifest" href="/manifest.webmanifest" />

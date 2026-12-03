@@ -1,5 +1,6 @@
 import cloudflare from '@astrojs/cloudflare';
 import sitemap from '@astrojs/sitemap';
+import { hakgalaSitemapSerializer } from './src/lib/hakgala-sitemap.mjs';
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 
@@ -10,7 +11,7 @@ export default defineConfig({
   site,
   output: 'server',
   adapter: cloudflare(),
-  integrations: [sitemap()],
+  integrations: [sitemap({ serialize: hakgalaSitemapSerializer(site) })],
   vite: {
     plugins: [tailwindcss()],
     server: {
