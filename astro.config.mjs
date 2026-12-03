@@ -12,7 +12,7 @@ export default defineConfig({
   output: 'server',
   adapter: cloudflare(),
   integrations: [sitemap({ serialize(item) {
-      const path = ['/galways-land-national-park', '/victoria-park-nuwara-eliya', '/nuwara-eliya-post-office']
+      const path = ['/galways-land-national-park', '/victoria-park-nuwara-eliya', '/nuwara-eliya-post-office', '/seetha-amman-kovil']
         .find((candidate) => item.url === new URL(candidate + '/', site).href);
       return path ? { ...item, url: new URL(path, site).href } : hakgalaSitemapSerializer(site)(item);
     } })],

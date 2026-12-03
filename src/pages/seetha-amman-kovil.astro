@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { siteUrl } from '../data/attraction';
+const title = 'Seetha Amman Kovil | Seetha Eliya Visitor Guide';
+const description = 'Find Seetha Amman Kovil at Seetha Eliya and plan a respectful temple visit near Nuwara Eliya.';
+const pageUrl = new URL('/seetha-amman-kovil', Astro.site ?? new URL(siteUrl)).href;
+const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction', '@id': pageUrl + '#attraction', url: pageUrl, name: 'Seetha Amman Kovil', sameAs: 'https://tourism.cp.gov.lk/en/seetha-amman-kovil' };
+---
+<Layout title={title} description={description} ogTitle={title} ogDescription={description} canonicalPath={pageUrl} entitySchema={false} geographicMeta={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(entity)} />
+  <SiteHeader linkPrefix="/" />
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Seetha Amman Kovil</li></ol></nav>
+  <main class="section-pad">
+    <figure style="max-width: 720px; margin: 0 0 1.5rem;">
+      <img src="/images/seetha-amman.webp" width="1400" height="899" style="max-width: 100%; height: auto;" alt="සීතා අම්මාන් කෝවිල · Seetha Amman temple beside the stream" />
+      <figcaption lang="en">2010 photo: Buddhika Mawella (Buddhika.jm at English-language Wikipedia). Resized WebP via <a href="https://www.ceylonstoryline.lk/destinations/seetha-amman-temple/">Ceylon Storyline</a>. <a href="https://commons.wikimedia.org/wiki/File:Seetha_Amman_Temple_Seetha_Eliya.jpg">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
+    </figure>
+    <section lang="si">
+      <h1>සීතා අම්මාන් කෝවිල, සීතා එළිය</h1>
+      <p>සීතා එළියේ පිහිටි මෙම හින්දු කෝවිල නුවරඑළිය–වැලිමඩ මාර්ගයේ ඇත. මධ්‍යම පළාත් සංචාරක දෙපාර්තමේන්තුව එය නුවරඑළිය නගරයේ සිට කිලෝමීටර පහක් පමණ දුරින් දක්වයි. මෙය වන්දනා ස්ථානයකි. පැමිණෙන දිනයේ අමුත්තන්ට විවෘත කොටස් සහ වේලාවන් කලින් තහවුරු කරන්න.</p>
+      <h2>නිතර අසන ප්‍රශ්න</h2>
+      <details><summary>ගමන සැලසුම් කිරීමට සිතියමේ සෙවිය යුත්තේ කුමක්ද?</summary><p>Seetha Amman Kovil, Seetha Eliya ලෙස සොයන්න. <a href="https://www.nuwaraeliyadist.lk/en/places">දිස්ත්‍රික් ලේකම් කාර්යාලයේ සිතියම් සබැඳිය</a> කෝවිල හඳුනාගැනීමට උපකාරී වේ. එය නිශ්චිත ඇතුළුවීමේ දොරටුවක් ලෙස නොසලකන්න.</p></details>
+      <details><summary>මෙය හක්ගල උද්භිද උද්‍යානයේ කොටසක්ද?</summary><p>දෙක වෙනම ස්ථානයි. නගරයෙන් හක්ගල දෙසට යන ගමනේදී කෝවිල වෙනම නැවතුමක් ලෙස සැලසුම් කළ හැකිය.</p></details>
+      <details><summary>රාමායණය සමඟ සම්බන්ධය කුමක්ද?</summary><p>ප්‍රාදේශීය ආගමික සම්ප්‍රදාය අනුව, රාවණා සීතා රඳවා තැබූ ස්ථානයක් ලෙස සීතා එළිය සැලකේ. එය රාමායණයට සම්බන්ධ විශ්වාසයකි.</p></details>
+      <details><summary>පිටතදී දැකිය හැක්කේ මොනවාද?</summary><p>සංරක්ෂිත ඡායාරූපයේ කෝවිලේ අලංකාර කුළුණු සහ ඒ අසල දිය පහර පෙනේ. අමුත්තන්ට විවෘත ප්‍රදේශවල සිට නරඹන්න. දිය පහරට බැසීමට අවසර ඇතැයි නොසලකන්න.</p></details>
+      <details><summary>භාවනා මධ්‍යස්ථානයක් තිබේද?</summary><p>ඉන්දීය මහ කොමසාරිස් කාර්යාලය 2025 අගෝස්තු මාසයේ Ashok Vatika භාවනා මධ්‍යස්ථානය විවෘත කළ බව වාර්තා කරයි. ඔබ යන දිනයේ අමුත්තන්ට එය භාවිත කළ හැකිද කෝවිලෙන් විමසන්න.</p></details>
+      <details><summary>වන්දනාවක් පැවැත්වෙන විට අමුත්තෙකු ලෙස කෙසේ හැසිරිය යුතුද?</summary><p>වන්දනාකරුවන්ට ඉඩ දෙන්න. ඇතුළුවීම, පාවහන් සහ ඡායාරූප ගැනීම පිළිබඳ ස්ථානයේ උපදෙස් අනුගමනය කරන්න. අමුත්තන්ගේ වේලාව සහ අදාළ ගාස්තු තිබේද කලින් තහවුරු කරන්න.</p></details>
+    </section>
+    <section lang="en">
+      <h2>Seetha Amman Kovil, Seetha Eliya</h2>
+      <p>This Hindu temple stands at Seetha Eliya on the Nuwara Eliya–Welimada road. The Central Province Tourism Department places it about five kilometres from Nuwara Eliya town. It is a place of worship. Check which areas and hours are available to visitors on your date.</p>
+      <h2>Frequently asked questions</h2>
+      <details><summary>What should I search for on the map?</summary><p>Search for Seetha Amman Kovil, Seetha Eliya. The <a href="https://www.nuwaraeliyadist.lk/en/places">District Secretariat’s map listing</a> locates the temple. It does not identify a verified visitor gate.</p></details>
+      <details><summary>Is it part of Hakgala Botanic Gardens?</summary><p>They are separate destinations. The temple can be a separate stop on the road out of town toward Hakgala.</p></details>
+      <details><summary>How does it relate to the Ramayana?</summary><p>In local religious tradition, Seetha Eliya is associated with Sita’s captivity by Ravana. This is a belief linked to the epic.</p></details>
+      <details><summary>What can I see outside?</summary><p>The archival photograph shows decorated temple towers beside a stream. View them from areas open to visitors. Do not assume that entering the stream is permitted.</p></details>
+      <details><summary>Is there a meditation centre?</summary><p>The High Commission of India recorded the inauguration of the Ashok Vatika Meditation Centre in August 2025. Check with the temple whether visitors can use it on your date.</p></details>
+      <details><summary>How should I visit during worship?</summary><p>Give worshippers space. Follow instructions on site for entry, footwear and photography. Confirm visitor hours and any applicable fees before setting out.</p></details>
+    </section>
+    <p><a href="/#nearby">අසල ස්ථාන · More places near Gregory Park</a></p>
+    <p lang="en"><a href="https://tourism.cp.gov.lk/en/seetha-amman-kovil">Central Province Tourism Department</a> · <a href="https://www.nuwaraeliyadist.lk/en/places">District attraction listing</a> · <a href="https://www.hcicolombo.gov.in/section/press-releases/1inauguration-of-meditation-hall-at-seetha-amman-temple-at-nuwara-eliya/">Meditation Centre inauguration</a></p>
+  </main>
+  <SiteFooter linkPrefix="/" />
+</Layout>
