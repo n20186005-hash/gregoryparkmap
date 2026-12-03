@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { siteUrl } from '../data/attraction';
+const title = 'Nuwara Eliya Golf Club | Visitor Golf and Tee Times';
+const description = 'Plan visitor golf in Nuwara Eliya, including tee times, handicap certificates, green fees, club hire and dress code.';
+const pageUrl = new URL('/nuwara-eliya-golf-club', Astro.site ?? new URL(siteUrl)).href;
+const entity = { '@context': 'https://schema.org', '@type': 'GolfCourse', '@id': pageUrl + '#attraction', url: pageUrl, name: 'Nuwara Eliya Golf Club', address: { '@type': 'PostalAddress', addressLocality: 'Nuwara Eliya', addressCountry: 'LK' }, sameAs: 'https://www.nuwaraeliyagolfclub.com/' };
+---
+<Layout title={title} description={description} ogTitle={title} ogDescription={description} canonicalPath={pageUrl} entitySchema={false} geographicMeta={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(entity)} />
+  <SiteHeader linkPrefix="/" />
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Nuwara Eliya Golf Club</li></ol></nav>
+  <main class="section-pad">
+    <figure style="max-width: 900px; margin: 0 0 1.5rem;">
+      <img src="/images/nuwara-eliya-golf-club.jpg" width="1600" height="1060" style="max-width: 100%; height: auto;" alt="නුවරඑළිය ගොල්ෆ් පිටිය · Nuwara Eliya Golf Club course" />
+      <figcaption lang="en">Nuwara Eliya golf course, 2014. Photo by Balou46. Resized copy, recompressed for this guide, via <a href="https://golfcourseworld.com/golf-courses/nuwara-eliya-golf-club/">Golf Course World</a>. <a href="https://commons.wikimedia.org/wiki/File:LK-nuwara-eliya-golf.jpg">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license">CC BY-SA 3.0</a>.</figcaption>
+    </figure>
+    <section lang="si">
+      <h1>නුවරඑළිය ගොල්ෆ් සමාජය</h1>
+      <p>නුවරඑළිය නගරයේ පිහිටි මෙම ගොල්ෆ් පිටියේ අමුත්තන්ටත් ක්‍රීඩා කළ හැකිය. ගමන සැලසුම් කිරීමට පෙර ආරම්භක වේලාව වෙන් කරගෙන ඔබේ හැන්ඩිකැප් සහතිකය සූදානම් කරගන්න.</p>
+      <p><a href="https://www.nuwaraeliyagolfclub.com/reservation">නිල වෙන්කිරීම් පෝරමය</a></p>
+      <h2>නිතර අසන ප්‍රශ්න</h2>
+      <details><summary>සාමාජිකත්වයක් නැතිව ක්‍රීඩා කළ හැකිද?</summary><p>ඔව්. සාමාජිකයකුගේ ආරාධිත අමුත්තකු ලෙස හඳුන්වා නොදෙන්නේ නම්, පැමිණීමට පෙර ක්‍රීඩාව ආරම්භ කරන වේලාවක් වෙන් කරගන්න. ක්‍රීඩා කරන අමුත්තන්ගෙන් හැන්ඩිකැප් සහතිකයක් ඉල්ලයි.</p></details>
+      <details><summary>ආරම්භක වේලාවක් වෙන් කරන්නේ කොහොමද?</summary><p>සමාජයේ නිල වෙන්කිරීම් පෝරමය භාවිත කරන්න, නැතහොත් 052 222 2835 අංකයෙන් වෙන්කිරීම් අංශය අමතන්න. ඔබ යන දිනය, ක්‍රීඩකයන් ගණන සහ ක්‍රීඩා කිරීමට කැමති වටය සඳහන් කර තහවුරු කළ වේලාව ලබාගන්න.</p></details>
+      <details><summary>විදේශීය ක්‍රීඩකයකුට ගාස්තුව කොපමණද?</summary><p>සමාජයේ පළ කර ඇති විදේශීය ගාස්තුව සිදුරු 18කට ඇමෙරිකානු ඩොලර් 80ක් සහ සිදුරු 10කට ඩොලර් 60ක් වේ. ඔබ යන දිනයට අදාළ මුළු මුදල වෙන් කරන විට තහවුරු කරගන්න.</p></details>
+      <details><summary>ගොල්ෆ් පිති ගෙන යා යුතුද?</summary><p>පිති කට්ටලයක් කුලියට ගත හැකිය. නිල ලැයිස්තුවේ කට්ටලයකට රුපියල් 8,850ක් සහ පැයක් පුහුණු වීමට ඇමෙරිකානු ඩොලර් 25ක් දක්වා ඇත. මේ ගාස්තුව යටතේ උපදේශකයකු ඇතුළත් බව සමාජය සඳහන් කර නැත. පිති අවශ්‍ය නම් වෙන් කරන විට ඒ බව සඳහන් කරන්න.</p></details>
+      <details><summary>පිටියට සහ සමාජ ශාලාවට ඇඳිය යුත්තේ කුමක්ද?</summary><p>කරපටියක් ඇති කමිසයක් සහ සුදුසු ගොල්ෆ් ඇඳුමක් ගෙන යන්න. ජීන්ස්, ට්‍රැක් සූට්, කරපටි නැති කමිස සහ පුහුණු සපත්තු සඳහා සමාජයේ සීමා තිබේ. සමාජ ශාලාවේ ගොල්ෆ් සපත්තු සහ වැහි ඇඳුම් භාවිත කළ හැක්කේ ඇඳුම් මාරු කරන කාමරවලදී පමණි.</p></details>
+      <details><summary>සමාජ ශාලාව විවෘත වූ විට පිටියෙන් ක්‍රීඩාව ආරම්භ කළ හැකිද?</summary><p>සමාජ ශාලාව දිනපතා උදේ 6ට විවෘත වන බව සමාජය සඳහන් කරයි. පිටියේ ක්‍රීඩාව සඳහා ඔබට තහවුරු කළ ආරම්භක වේලාව භාවිත කරන්න. නුවරඑළිය නගරයේ Nuwara Eliya Golf Club වෙත ගොස් පැමිණීමේ කටයුතු සඳහා සමාජ කාර්යාලයෙන් හෝ Pro Shop එකෙන් උපදෙස් ගන්න.</p></details>
+    </section>
+    <section lang="en">
+      <h2>Nuwara Eliya Golf Club</h2>
+      <p>Visitors can book a round at this course in Nuwara Eliya town. Secure a tee time and have your handicap certificate ready before you plan your arrival.</p>
+      <p><a href="https://www.nuwaraeliyagolfclub.com/reservation">Official reservation form</a></p>
+      <h3>Frequently asked questions</h3>
+      <details><summary>Can I play without being a member?</summary><p>Yes. Unless a member personally introduces you as their guest, reserve a tee time before arrival. The club requires handicap certificates from visiting golfers.</p></details>
+      <details><summary>How do I book a tee time?</summary><p>Use the club’s official reservation form or call the reservations office on +94 52 222 2835. Give your date, group size and preferred round, then get a confirmed tee time before setting out.</p></details>
+      <details><summary>What green fees does the club list for overseas visitors?</summary><p>The published foreign visitor rates are US$80 for 18 holes and US$60 for 10 holes. Confirm the total charge for your date when you reserve.</p></details>
+      <details><summary>Can I hire clubs or book practice time?</summary><p>The visitor tariff lists club-set hire at LKR 8,850 and an hour of practice at US$25. Ask for a rental set when booking if you are travelling without clubs.</p></details>
+      <details><summary>What should I wear?</summary><p>Pack a collared shirt and suitable golf attire. The club restricts jeans, tracksuits, collarless shirts and trainers on the course and in the clubhouse. Keep golf shoes and waterproofs to the locker rooms when indoors.</p></details>
+      <details><summary>Does the clubhouse opening time apply to the course?</summary><p>The club lists a 6 a.m. daily opening for the clubhouse. Use your confirmed tee time for play. Navigate to Nuwara Eliya Golf Club in town and ask the club office or pro shop where to check in. The course photograph shows the grounds.</p></details>
+    </section>
+    <p><a href="/#nearby">අසල ස්ථාන · More places near Gregory Park</a></p>
+    <p lang="en"><a href="https://www.nuwaraeliyagolfclub.com/visitor-golf">Visitor golf and fees</a> · <a href="https://www.nuwaraeliyagolfclub.com/the-course">Course hours and dress code</a> · <a href="https://www.nuwaraeliyagolfclub.com/contact">Club contacts</a></p>
+  </main>
+  <SiteFooter linkPrefix="/" />
+</Layout>
