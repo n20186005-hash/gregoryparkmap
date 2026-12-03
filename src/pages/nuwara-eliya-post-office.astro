@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { siteUrl } from '../data/attraction';
+const title = 'Nuwara Eliya Post Office | Historic Building and Visitor Information';
+const description = 'Find the historic Nuwara Eliya Post Office and check where to use postal services during restoration.';
+const pageUrl = new URL('/nuwara-eliya-post-office', Astro.site ?? new URL(siteUrl)).href;
+const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction', '@id': pageUrl + '#attraction', url: pageUrl, name: 'Nuwara Eliya Post Office', sameAs: 'https://www.nuwaraeliyadist.lk/en/places' };
+---
+<Layout title={title} description={description} ogTitle={title} ogDescription={description} canonicalPath={pageUrl} entitySchema={false} geographicMeta={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(entity)} />
+  <SiteHeader linkPrefix="/" />
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Nuwara Eliya Post Office</li></ol></nav>
+  <main class="section-pad">
+    <figure style="max-width: 720px; margin: 0 0 1.5rem;">
+      <img src="/images/nuwara-eliya-post-office.webp" width="1400" height="933" style="max-width: 100%; height: auto;" alt="නුවරඑළිය පැරණි තැපැල් කාර්යාලය · Historic Nuwara Eliya Post Office exterior" />
+      <figcaption lang="en">Historic exterior from the street, photographed in 2016. Photo: Dan arndt. Resized WebP via <a href="https://www.ceylonstoryline.lk/destinations/nuwara-eliya-post-office/">Ceylon Storyline</a>. <a href="https://commons.wikimedia.org/wiki/File:Nuwara_Eliya_Post_Office_(1).jpg">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption>
+    </figure>
+    <section lang="si">
+      <h1>නුවරඑළිය තැපැල් කාර්යාලය</h1>
+      <p>නුවරඑළිය නගර මධ්‍යයේ ඇති පැරණි තැපැල් කාර්යාලය රතු ගඩොල් බිත්ති, උළු වහල සහ ඔරලෝසු කුළුණෙන් හඳුනාගත හැකිය. ගොඩනැගිල්ල දැකීමට යන ගමන සහ තැපැල් සේවාවක් ලබාගැනීමට යන ගමන වෙන වෙනම සැලසුම් කරන්න. ප්‍රතිසංස්කරණ කාලයේ පිවිසුම් සීමා වෙනස් විය හැකිය.</p>
+      <h2>නිතර අසන ප්‍රශ්න</h2>
+      <details><summary>එය කොහේද?</summary><p>නුවරඑළිය දිස්ත්‍රික් ලේකම් කාර්යාලයේ <a href="https://www.nuwaraeliyadist.lk/en/places">සංචාරක ස්ථාන පිටුවේ</a> Nuwara Eliya Post Office සඳහා ඇති සිතියම් සබැඳිය භාවිත කරන්න. එය පැරණි ගොඩනැගිල්ල හඳුනාගැනීමට උපකාරී වේ.</p></details>
+      <details><summary>ඇතුළට නොගොස් දැකිය හැක්කේ මොනවාද?</summary><p>වීදියෙන් ගත් ඡායාරූපයේ රතු ගඩොල් මුහුණත, ඔරලෝසු කුළුණ සහ උළු වහල පෙනේ. පොදු මාර්ගයේ සිට නරඹන්න. ආරක්ෂිත බාධක හෝ වසා ඇති දොරටු පසුකර නොයන්න.</p></details>
+      <details><summary>ගොඩනැගිල්ල නැවත විවෘත කර තිබේද?</summary><p>තැපැල් දෙපාර්තමේන්තුව 2026 සැප්තැම්බරයේ උරුම සංචාරක ව්‍යාපෘතියට උපදේශන කොන්ත්‍රාත්තුවක් ප්‍රදානය කළ බව නිවේදනය කළේය. එම නිවේදනයෙන් නැවත විවෘත කළ දිනයක් තහවුරු නොවේ. ඇතුළට යාමට අදහස් කරන්නේ නම් දැනට විවෘත කොටස් සහ වේලාව අසන්න.</p></details>
+      <details><summary>තැපැල් සේවා ලබාගන්නේ කොතැනින්ද?</summary><p>2026 ජූනි වාර්තා අනුව සේවා තාවකාලිකව මහජන පුස්තකාලයට ගෙන ගොස් තිබුණි. දැන් භාවිත කරන කවුන්ටරයේ ලිපිනය සහ වේලාව දැනගැනීමට නුවරඑළිය තැපැල් ස්ථානාධිපති අමතන්න. දුරකථනය +94 52 222 2250.</p></details>
+      <details><summary>තැපැල් පතක් යැවීමට සූදානම් වන්නේ කෙසේද?</summary><p>ලබන්නාගේ සම්පූර්ණ ලිපිනය සහ රට ලියා ගන්න. ගමනාන්තයට අදාළ මුද්දර ගාස්තුව සහ තැපැල් පත භාරගන්නා ස්ථානය ක්‍රියාත්මක කවුන්ටරයෙන් අසන්න.</p></details>
+      <details><summary>Gregory Park ගමනක් සමඟ මෙය සැලසුම් කරන්නේ කෙසේද?</summary><p>තැපැල් කාර්යාලය නගර මධ්‍යයේ ගොඩනැගිල්ලක් දැකීමට කෙටි නැවතුමකි. Gregory Park යනු වැව අසල වෙනම සංචාරයකි. තැපැල් සේවාව අවශ්‍ය නම් මුලින් කවුන්ටරයේ වේලාව තහවුරු කරගන්න.</p></details>
+    </section>
+    <section lang="en">
+      <h2>Nuwara Eliya Post Office</h2>
+      <p>The historic post office in central Nuwara Eliya is recognizable by its red brickwork, tiled roofs and clock tower. Plan seeing the building and using a postal counter as separate stops. Access arrangements can change during restoration.</p>
+      <h2>Frequently asked questions</h2>
+      <details><summary>Where is the building?</summary><p>Use the Nuwara Eliya Post Office map link on the <a href="https://www.nuwaraeliyadist.lk/en/places">District Secretariat’s attractions page</a>. It identifies the historic building.</p></details>
+      <details><summary>What can I see without going inside?</summary><p>The photo taken from the street shows the red-brick front, clock tower and tiled roofs. Look from public space and respect barriers and closed gates.</p></details>
+      <details><summary>Has the historic building reopened?</summary><p>Sri Lanka Post announced a heritage tourism consultancy award in September 2026. The award does not establish a reopening date. Ask which areas, if any, are open and when before planning an interior visit.</p></details>
+      <details><summary>Where can I use postal services?</summary><p>June 2026 reports recorded a temporary move to the Public Library. Call the Nuwara Eliya postmaster at +94 52 222 2250 for the current counter address and hours.</p></details>
+      <details><summary>How can I prepare a postcard to send?</summary><p>Write down the full destination address and country. At the working counter, ask what postage applies for the destination and where to hand over or deposit the card.</p></details>
+      <details><summary>How does this fit into a Gregory Park trip?</summary><p>The post office is a short architecture stop within town. Gregory Park is a separate lake outing. If sending mail matters to your day, check the current counter hours first.</p></details>
+    </section>
+    <p><a href="/#nearby">අසල ස්ථාන · More places near Gregory Park</a></p>
+    <p lang="en"><a href="https://www.nuwaraeliyadist.lk/en/places">District location</a> · <a href="https://slpost.gov.lk/wp-content/uploads/2026/09/NuwaraEliyaProcument.pdf">Postal procurement notice</a> · <a href="https://slpost.gov.lk/information/main-offices-directorate/">Postmaster directory</a> · <a href="https://slpost.gov.lk/domestic-mail/postcards/">Postcard guidance</a> · <a href="https://www.sundaytimes.lk/260614/news/nuwara-eliyas-132-year-old-iconic-post-office-undergoes-rs-200-mn-restoration-645472.html">June 2026 relocation reporting</a></p>
+  </main>
+  <SiteFooter linkPrefix="/" />
+</Layout>
