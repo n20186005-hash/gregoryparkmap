@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { siteUrl } from '../data/attraction';
+const title = 'Horton Plains National Park | World’s End Trail Guide';
+const description = 'Plan the Horton Plains circuit from the visitor centre to World’s End and Baker’s Falls, with gate and permit information.';
+const pageUrl = new URL('/horton-plains-national-park', Astro.site ?? new URL(siteUrl)).href;
+const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction', '@id': pageUrl + '#attraction', url: pageUrl, name: 'Horton Plains National Park', sameAs: 'https://www.srilanka.travel/places/horton-plains' };
+---
+<Layout title={title} description={description} ogTitle={title} ogDescription={description} canonicalPath={pageUrl} entitySchema={false} geographicMeta={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(entity)} />
+  <SiteHeader linkPrefix="/" />
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Horton Plains National Park</li></ol></nav>
+  <main class="section-pad">
+    <figure style="max-width: 900px; margin: 0 0 1.5rem;">
+      <img src="/images/horton-plains.webp" width="1600" height="1200" style="max-width: 100%; height: auto;" alt="හෝර්ටන් තැන්නේ පාගමන් මාර්ග සලකුණ · Trail signs at Horton Plains" />
+      <figcaption lang="en">Horton Plains trail signs. Photo by Cherubino. Resized WebP via <a href="https://tak.lk/guide/credits">Tak photo credits</a>. <a href="https://commons.wikimedia.org/wiki/File:Horton_Plains_National_Park_03.JPG">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license">CC BY-SA 3.0</a>.</figcaption>
+    </figure>
+    <section lang="si">
+      <h1>හෝර්ටන් තැන්න ජාතික උද්‍යානය</h1>
+      <p>නරඹන්නන්ගේ මධ්‍යස්ථානයෙන් ආරම්භ වන හෝර්ටන් තැන්නේ ප්‍රධාන වට මාර්ගය තණබිම් සහ කඳුකර වනාන්තර හරහා ලෝකාන්තය සහ බේකර්ස් ඇල්ල වෙත ගෙන යයි.</p>
+      <h2>නිතර අසන ප්‍රශ්න</h2>
+      <details><summary>නුවරඑළියෙන් යන විට කුමන පිවිසුම භාවිත කළ හැකිද?</summary><p>නුවරඑළියෙන් පැමිණෙන විට පට්ටිපොළ පිවිසුම සැලසුම් කරන්න. වනජීවී දෙපාර්තමේන්තුව ඔහිය පිවිසුම ද ලැයිස්තුගත කරයි. ඔබ යන දිනයේ විවෘත පිවිසුම කලින් තහවුරු කරගන්න. පාගමන ආරම්භ වන්නේ නරඹන්නන්ගේ මධ්‍යස්ථානයෙනි.</p></details>
+      <details><summary>දිවා සංචාරයට බලපත්‍රය ලබාගන්නේ කොහොමද?</summary><p>දිවා සංචාරයට අවසර පත්‍රයක් අවශ්‍යයි. ඔබ යන දිනයට අදාළ ගාස්තුව සහ බලපත්‍රය ලබාගන්නා ක්‍රමය <a href="https://www.dwc.gov.lk/?p=643">වනජීවී සංරක්ෂණ දෙපාර්තමේන්තුවේ</a> නිල දුරකථනයෙන් අසන්න. ගෙවීමේ රිසිට්පත පිවිසුමේදී පෙන්වීමට තබාගන්න.</p></details>
+      <details><summary>ප්‍රධාන වට මාර්ගයට කොපමණ කාලයක් වෙන් කළ යුතුද?</summary><p>මධ්‍යම පළාත් සංචාරක දෙපාර්තමේන්තුව දුර කිලෝමීටර් 9ක් සහ කාලය පැය 3ක් පමණ ලෙස දක්වයි. නැවතුම් සහ ඔබේ ඇවිදීමේ වේගය සඳහා අමතර කාලයක් තබාගන්න.</p></details>
+      <details><summary>ලෝකාන්තය සහ බේකර්ස් ඇල්ල එකම ගමනේදී දැකගත හැකිද?</summary><p>දෙකම හෝර්ටන් තැන්නේ ප්‍රධාන වට මාර්ගයේ නැරඹිය හැකිය. කුඩා ලෝකාන්තය, ලෝකාන්තය සහ බේකර්ස් ඇල්ල සඳහා උද්‍යානයේ එදින තිබෙන මාර්ග සලකුණු අනුගමනය කරන්න.</p></details>
+      <details><summary>උදේ ගමන ආරම්භ කිරීමෙන් ඇති වාසිය කුමක්ද?</summary><p>මීදුම ඉක්මනින් පැමිණ දුර දර්ශන වැසිය හැකිය. උදෑසන ගමනක් සැලසුම් කර පිවිසුම් වේලාව, අවසන් ඇතුළත් කිරීම සහ මාර්ග තත්ත්වය යන දිනයට තහවුරු කරගන්න.</p></details>
+      <details><summary>පාගමනට රැගෙන යා යුත්තේ මොනවාද?</summary><p>ජලය, උණුසුම් ඇඳුමක් සහ හොඳ ග්‍රහණයක් ඇති සපත්තු රැගෙන යන්න. සලකුණු කළ මාර්ග හා නියමිත නැරඹුම් ස්ථාන භාවිත කර ප්‍රපාත අද්දරින් ඈත් වී සිටින්න.</p></details>
+    </section>
+    <section lang="en">
+      <h2>Horton Plains National Park</h2>
+      <p>The main circuit starts at the visitor centre and crosses highland grassland and forest on the way to World’s End and Baker’s Falls.</p>
+      <h3>Frequently asked questions</h3>
+      <details><summary>Which entrance should I use from Nuwara Eliya?</summary><p>Plan to approach through Pattipola from Nuwara Eliya. The Department of Wildlife Conservation also lists an Ohiya entrance. Confirm which gate is open for day visits on your date. The walk itself starts at the visitor centre.</p></details>
+      <details><summary>How do I get a day-visitor permit?</summary><p>Day visits require a permit. Use the <a href="https://www.dwc.gov.lk/?p=643">Department of Wildlife Conservation contact details</a> to confirm how to get one and what it costs for your date. Keep the receipt to show at the entrance.</p></details>
+      <details><summary>How long should I allow for the main circuit?</summary><p>The Central Province Tourism Department describes a 9 km circuit that takes around three hours. Allow extra time for stops and the pace of your group.</p></details>
+      <details><summary>Can I see World’s End and Baker’s Falls on one walk?</summary><p>Both are stops on the Horton Plains circuit. Follow the current park signs for Mini World’s End, World’s End and Baker’s Falls.</p></details>
+      <details><summary>Why start early?</summary><p>Mist can move in quickly and obscure the view. Plan a morning start, and confirm the gate’s opening and last admission and the trail’s condition for your date.</p></details>
+      <details><summary>What should I bring for the walk?</summary><p>Bring water, a warm layer and shoes with good grip. Follow marked paths, use the designated viewpoints and keep back from the cliff edges.</p></details>
+    </section>
+    <p><a href="/#nearby">අසල ස්ථාන · More places near Gregory Park</a></p>
+    <p lang="en"><a href="https://tourism.cp.gov.lk/en/horton-plains">Provincial trail guide</a> · <a href="https://www.srilanka.travel/places/horton-plains">Sri Lanka Tourism</a> · <a href="https://www.dwc.gov.lk/?p=643">DWC gate references</a></p>
+  </main>
+  <SiteFooter linkPrefix="/" />
+</Layout>
