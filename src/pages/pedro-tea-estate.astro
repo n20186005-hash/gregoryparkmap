@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { siteUrl } from '../data/attraction';
+const title = 'Pedro Tea Estate | Factory Visit and Tea Boutique';
+const description = 'Plan a Pedro Tea Estate visit in Nuwara Eliya, with factory, tea boutique and Pekoe Trail information.';
+const pageUrl = new URL('/pedro-tea-estate', Astro.site ?? new URL(siteUrl)).href;
+const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction', '@id': pageUrl + '#attraction', url: pageUrl, name: 'Pedro Tea Estate', sameAs: 'https://www.kvpl.com/estate_nuwaraeliya' };
+---
+<Layout title={title} description={description} ogTitle={title} ogDescription={description} canonicalPath={pageUrl} entitySchema={false} geographicMeta={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(entity)} />
+  <SiteHeader linkPrefix="/" />
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Pedro Tea Estate</li></ol></nav>
+  <main class="section-pad">
+    <figure style="max-width: 900px; margin: 0 0 1.5rem;">
+      <img src="/images/pedro-estate.webp" width="1400" height="498" style="max-width: 100%; height: auto;" alt="පේද්‍රෝ තේ වත්ත සහ කර්මාන්තශාලාව · Pedro Estate tea slopes and factory buildings" />
+      <figcaption lang="en">Pedro Estate landscape, July 2010. Photo: Hayleys Plantations. Resized WebP via <a href="https://www.ceylonstoryline.lk/destinations/pedro-tea-estate/">Ceylon Storyline</a>. <a href="https://commons.wikimedia.org/wiki/File:Pedro_Estate.jpg">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption>
+    </figure>
+    <section lang="si">
+      <h1>පේද්‍රෝ තේ වත්ත, නුවරඑළිය</h1>
+      <p>Kelani Valley Plantations පේද්‍රෝ වත්ත නුවරඑළිය ප්‍රදේශයේ තම වතු අතර ලැයිස්තුගත කරයි. මධ්‍යම පළාත් සංචාරක දෙපාර්තමේන්තුවේ ගමන් සැලැස්ම කර්මාන්තශාලා නැරඹීම, තේ දළු නෙළීම සහ තේ රස බැලීම සඳහන් කරයි. ඔබ යන දිනයට එම වැඩසටහන් තිබේද, විවෘත වේලාව, ගාස්තුව සහ වෙන්කරවා ගැනීමේ ක්‍රමය කලින් තහවුරු කරන්න.</p>
+      <h2>නිතර අසන ප්‍රශ්න</h2>
+      <details><summary>ගමන සඳහා සිතියමේ සෙවිය යුත්තේ කුමක්ද?</summary><p>Nuwara Eliya හි Pedro Tea Factory සොයන්න. Pekoe Trail හි 22 වැනි අදියර පිටුව කර්මාන්තශාලාව මාර්ගයේ අග ස්ථානයක් ලෙස දක්වයි. වත්තේ සේවා මාර්ග වෙනුවට අමුත්තන්ගේ පිවිසුම තහවුරු කරගන්න.</p></details>
+      <details><summary>කර්මාන්තශාලාවේදී ඉගෙන ගත හැක්කේ මොනවාද?</summary><p>සංචාරක දෙපාර්තමේන්තුව තේ නිෂ්පාදනය හඳුන්වා දෙන සංචාරයක් සඳහන් කරයි. තේ කොළ මැලවීම, රෝල් කිරීම, ඔක්සිකරණය සහ වියළීම ගැන මඟ පෙන්වන්නාගෙන් අසන්න. යන්ත්‍ර ක්‍රියාත්මක වන බවට සහතිකයක් නැත.</p></details>
+      <details><summary>තේ මිලදී ගැනීමට කර්මාන්තශාලා සංචාරයක් අවශ්‍යද?</summary><p>වතු සමාගම Pedro Ethical Tea Boutique තේ අලෙවිසැලක් ලෙස ලැයිස්තුගත කරයි. තේ පමණක් මිලදී ගැනීමට බලාපොරොත්තු නම් අලෙවිසැලේ වේලාව සහ වෙනම පිවිසිය හැකිද විමසන්න.</p></details>
+      <details><summary>තේ දළු නෙළීම සහ රස බැලීම ටිකට් පතට ඇතුළත්ද?</summary><p>නිල සංචාරක සැලැස්ම ඒවා වෙන වෙනම ක්‍රියාකාරකම් ලෙස සඳහන් කරයි. ඔබේ සංචාරයට ඒවා ඇතුළත්ද, වෙනම වෙන්කිරීමක් හෝ ගෙවීමක් අවශ්‍යද අසන්න.</p></details>
+      <details><summary>වේලාව සහ ටිකට් ගැන තහවුරු කරන්නේ කෙසේද?</summary><p>වතු සමාගමෙන් එදින පළමු සහ අවසන් සංචාරය, මිල, ගෙවීම් ක්‍රම සහ කලින් වෙන්කිරීම අවශ්‍යද අසන්න. 2021/22 වතු වාර්තාවේ Pedro කාර්යාලය සඳහා +94 52 222 2016 සඳහන් වේ. වතු සමාගමේ සම්බන්ධතා පිටුව පහතින් බලන්න.</p></details>
+      <details><summary>Pekoe Trail අදියර 22 සහ කර්මාන්තශාලා නැරඹීම එකම ගමනක්ද?</summary><p>අදියර 22 කඳපොළ සහ Pedro Estate සම්බන්ධ කරන වෙනම පාගමනකි. පාගමනේ අවසානය කර්මාන්තශාලාව අසල වුවත් එය කර්මාන්තශාලා ඇතුළත් කිරීමක් නොවේ. දෙකම සැලසුම් කරන්නේ නම් ආපසු ප්‍රවාහනය සහ සංචාර වේලාව කලින් සකස් කරන්න. <a href="https://devportal.thepekoetrail.org/pekoe-stages/stage-22">නිල අදියර පිටුවෙන්</a> පාගමන් බලපත්‍රය සහ මාර්ගයේ තත්ත්වය පරීක්ෂා කරන්න.</p></details>
+    </section>
+    <section lang="en">
+      <h2>Pedro Tea Estate, Nuwara Eliya</h2>
+      <p>Kelani Valley Plantations lists Pedro among its Nuwara Eliya estates. The Central Province Tourism Department describes a factory visit, tea picking and tea tasting in its regional itinerary. Confirm which activities are available on your date, along with operating hours, the price and how to book.</p>
+      <h2>Frequently asked questions</h2>
+      <details><summary>What should I look for on the map?</summary><p>Search for Pedro Tea Factory in Nuwara Eliya. The Pekoe Trail’s Stage 22 page identifies the factory as one end of the stage. Confirm the visitor entrance before using estate service roads.</p></details>
+      <details><summary>What can I learn on a factory visit?</summary><p>The tourism department describes a tour about tea production. Ask the guide about withering, rolling, oxidation and drying, and which stages can be seen that day. Machinery may not be running during your visit.</p></details>
+      <details><summary>Do I need a factory tour to buy tea?</summary><p>The estate operator lists the Pedro Ethical Tea Boutique as a tea shop. If you only want to buy tea, check its opening time and whether you can enter separately.</p></details>
+      <details><summary>Are picking and tasting included in the ticket?</summary><p>The provincial itinerary describes them as distinct activities. Ask which are included in the session you choose and whether either requires a separate reservation or payment.</p></details>
+      <details><summary>How can I confirm hours and tickets?</summary><p>Ask the estate for the first and last tour on your date, the price, accepted payment and whether to reserve. The operator’s 2021/22 estate report lists the Pedro office on +94 52 222 2016. The operator’s main contact page is also available below.</p></details>
+      <details><summary>Is Pekoe Trail Stage 22 the same outing as the factory tour?</summary><p>Stage 22 is a separate walk between Kandapola and Pedro Estate. Reaching the factory end of the trail does not include factory admission. Plan onward transport and the tour slot separately. Check the trail pass requirement and route status on the <a href="https://devportal.thepekoetrail.org/pekoe-stages/stage-22">official stage page</a> before leaving.</p></details>
+    </section>
+    <p><a href="/#nearby">අසල ස්ථාන · More places near Gregory Park</a></p>
+    <p lang="en"><a href="https://www.kvpl.com/estate_nuwaraeliya">Operator’s estate listing and contacts</a> · <a href="https://cdn.cse.lk/cmt/upload_report_file/712_1654252642440.pdf#page=6">Estate office reference</a> · <a href="https://tourism.cp.gov.lk/en/tour-itinerary/glimpse-ceylon-tea">Provincial tea itinerary</a> · <a href="https://www.kvpl.com/leisure">Operator’s boutique listing</a> · <a href="https://devportal.thepekoetrail.org/pekoe-stages/stage-22">Stage 22</a></p>
+  </main>
+  <SiteFooter linkPrefix="/" />
+</Layout>
