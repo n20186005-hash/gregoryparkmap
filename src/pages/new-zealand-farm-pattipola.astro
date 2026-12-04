@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { siteUrl } from '../data/attraction';
+const title = 'New Zealand Farm, Pattipola | Visitor Guide';
+const description = 'Plan a visit to Pattipola New Zealand Farm with the operator’s hours, admission rates and dairy tour information.';
+const pageUrl = new URL('/new-zealand-farm-pattipola', Astro.site ?? new URL(siteUrl)).href;
+const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction', '@id': pageUrl + '#attraction', url: pageUrl, name: 'New Zealand Farm, Pattipola', sameAs: 'https://lmfgroup.lk/our-farms/' };
+---
+<Layout title={title} description={description} ogTitle={title} ogDescription={description} canonicalPath={pageUrl} entitySchema={false} geographicMeta={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(entity)} />
+  <SiteHeader linkPrefix="/" />
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">New Zealand Farm, Pattipola</li></ol></nav>
+  <main class="section-pad">
+    <figure style="max-width: 900px; margin: 0 0 1.5rem;">
+      <img src="/images/pattipola-farm.jpg" width="1280" height="851" style="max-width: 100%; height: auto;" alt="පට්ටිපොළ නවසීලන්ත ගොවිපළේ ගවයන් · Cattle at New Zealand Farm, Pattipola" />
+      <figcaption lang="en">Cattle at New Zealand Farm, 16 April 2019. Photo by A-wiki-guest-user. Resized JPEG via <a href="https://blog.reservations.lk/places-to-visit-in-nuwara-eliya/">Reservations.lk</a>. <a href="https://commons.wikimedia.org/wiki/File:Ambewela_farm_(New_Zealand_Farm).jpg">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>.</figcaption>
+    </figure>
+    <section lang="si">
+      <h1>නවසීලන්ත ගොවිපළ, පට්ටිපොළ</h1>
+      <p>නුවරඑළියෙන් හෝර්ටන් තැන්න දෙසට යන මාර්ගයේ, නගරයෙන් කිලෝමීටර් 17ක් පමණ දුරින් පට්ටිපොළ නවසීලන්ත ගොවිපළ පිහිටා ඇත. මෙහි අමුත්තන්ට කිරි ගොවිපළක දෛනික කටයුතු ගැන දැනගැනීමට හැකිය.</p>
+      <h2>නිතර අසන ප්‍රශ්න</h2>
+      <details><summary>සිතියමේ සෙවිය යුත්තේ කුමන නමද?</summary><p>New Zealand Farm, Pattipola යන නම සොයන්න. ලංකා මිල්ක් ෆුඩ්ස් සමූහය අඹේවෙල ගොවිපළ සහ පට්ටිපොළ ගොවිපළ වෙන වෙනම ලැයිස්තුගත කරයි. ඔබ යන දිනයේ අමුත්තන් සඳහා භාවිත කරන පිවිසුම පිටත් වීමට පෙර තහවුරු කරගන්න.</p></details>
+      <details><summary>ගොවිපළ විවෘත වන්නේ කීයටද?</summary><p>සමූහයේ පට්ටිපොළ පිටුවේ දිනපතා පෙ.ව. 8 සිට ප.ව. 6 දක්වා නරඹන්නන් පිළිගන්නා බව දක්වයි. අවසන් ඇතුළත් කිරීමේ වේලාව සඳහන් කර නැති නිසා පස්වරුවේ යනවා නම් එය කලින් තහවුරු කරගන්න.</p></details>
+      <details><summary>ප්‍රවේශ පත්‍රයක මිල කොපමණද?</summary><p>සමූහයේ ලැයිස්තුවේ දේශීය වැඩිහිටියන්ට රු. 400ක්, දරුවන්ට රු. 200ක් සහ පාසල් සිසුන්ට රු. 100ක් දක්වා ඇත. විදේශීය වැඩිහිටියන්ට රු. 1,500ක් සහ දරුවන්ට රු. 1,000කි. ගාස්තු, ගෙවීමේ ක්‍රම සහ වෙන්කිරීමක් අවශ්‍යද යන්න ගමනට පෙර තහවුරු කරගන්න.</p></details>
+      <details><summary>කිරි දොවන ආකාරය බලන්න පුළුවන්ද?</summary><p>සමූහය නවීන කිරි දොවන මධ්‍යස්ථානය නැරඹීමට හැකි බව පවසයි. ක්‍රියාවලිය ක්‍රියාත්මක වන වේලාවට යාම වැදගත් නම්, එදින නැරඹිය හැකි වැඩසටහන කලින් විමසන්න.</p></details>
+      <details><summary>දරුවන් සමඟ යන විට දැකගත හැක්කේ මොනවාද?</summary><p>ගවයන්ට අමතරව හාවන්, එළුවන් සහ කළුකුම් ද ගොවිපළ විස්තරයේ සඳහන් වේ. අමුත්තන්ට විවෘත කොටස් භාවිත කර සතුන්ට සමීප වීමට පෙර කාර්ය මණ්ඩලයෙන් උපදෙස් ගන්න.</p></details>
+      <details><summary>පාසල් හෝ විශ්වවිද්‍යාල කණ්ඩායමක් සූදානම් විය යුත්තේ කෙසේද?</summary><p>පාසල් සිසුන් සඳහා වෙනම ගාස්තුවක් ලැයිස්තුගත කර ඇත. අධ්‍යාපන කටයුත්තකට යන විශ්වවිද්‍යාල සිසුන් සඳහා නොමිලේ ඇතුළත් වීමට කලින් අනුමැතිය අවශ්‍යයි. කණ්ඩායමේ ගණන සහ අධ්‍යාපන අරමුණ සංචාරයට පෙර දන්වන්න.</p></details>
+    </section>
+    <section lang="en">
+      <h2>New Zealand Farm, Pattipola</h2>
+      <p>Pattipola’s New Zealand Farm is a working dairy about 17 km from Nuwara Eliya on the road towards Horton Plains. The farm’s visitor programme introduces how milk is produced.</p>
+      <h3>Frequently asked questions</h3>
+      <details><summary>Which farm should I navigate to?</summary><p>Search for <strong>New Zealand Farm, Pattipola</strong>. Lanka Milk Foods lists its Ambewela and Pattipola farms separately. Confirm the visitor entrance for your date before setting out.</p></details>
+      <details><summary>When is the farm open?</summary><p>The operator lists daily visitor hours of <strong>8 a.m. to 6 p.m.</strong> It gives no last-admission time. Confirm that separately if planning an afternoon visit.</p></details>
+      <details><summary>What does admission cost?</summary><p>The operator lists <strong>LKR 400</strong> for local adults, <strong>LKR 200</strong> for local children and <strong>LKR 100</strong> for school students. Its foreign visitor rates are <strong>LKR 1,500</strong> for adults and <strong>LKR 1,000</strong> for children. Confirm the rate for your date, accepted payment and whether your group needs to book.</p></details>
+      <details><summary>Can I watch the milking process?</summary><p>The operator says visitors can tour the modern milking parlour. Ask what is running on your date if seeing the equipment in operation is important to your visit.</p></details>
+      <details><summary>What can children see?</summary><p>The operator lists cattle, rabbits, goats and turkeys. Use the open visitor areas and follow staff instructions before approaching animals.</p></details>
+      <details><summary>How should a school or university group plan?</summary><p>The operator publishes a school-student rate. Free admission for university students on educational visits requires prior approval. Share your group size and the purpose of your visit in advance.</p></details>
+    </section>
+    <p><a href="/#nearby">අසල ස්ථාන · More places near Gregory Park</a></p>
+    <p lang="en"><a href="https://lmfgroup.lk/our-farms/">Operator’s farm and ticket information</a> · <a href="https://www.ldlgroup.lk/subsidiaries.html">Visitor programme</a></p>
+  </main>
+  <SiteFooter linkPrefix="/" />
+</Layout>
