@@ -9,15 +9,15 @@ const { linkPrefix = '' } = Astro.props;
 <footer class="site-footer">
   <div class="footer-brand"><img src="/logo.svg" alt="Gregory Park Guide" width="200" height="58"/></div>
   <div class="footer-links">
-    <a href={`${linkPrefix}#top`}>ඉහළට ↑</a>
-    <a href="/sources">Sources</a>
-    <a href="/sources#image-credits">Images</a>
-    <a href="/privacy-policy">Privacy Policy</a>
-    <a href="/terms-of-service">Terms of Service</a>
-    <a href="/cookie-settings">Cookie Settings</a>
+    <a href={`${linkPrefix}#top`}>ඉහළට ↑{linkPrefix && <span lang="en"> · Back to top</span>}</a>
+    <a href="/sources">{linkPrefix && <>{'මූලාශ්‍ර'} · </>}<span lang="en">Sources</span></a>
+    <a href="/sources#image-credits">{linkPrefix && <>{'ඡායාරූප'} · </>}<span lang="en">Images</span></a>
+    <a href="/privacy-policy">{linkPrefix && <>{'පෞද්ගලිකත්ව ප්‍රතිපත්තිය'} · </>}<span lang="en">Privacy Policy</span></a>
+    <a href="/terms-of-service">{linkPrefix && <>{'සේවා කොන්දේසි'} · </>}<span lang="en">Terms of Service</span></a>
+    <a href="/cookie-settings">{linkPrefix && <>{'කුකී සැකසුම්'} · </>}<span lang="en">Cookie Settings</span></a>
   </div>
   <div class="footer-note">
-    <p>ස්වාධීන, ලාභ නොලබන සංචාරක හා විද්‍යාත්මක තොරතුරු මාර්ගෝපදේශයකි; නිල උද්‍යාන හෝ රජයේ වෙබ් අඩවියක් නොවේ.</p>
+    <p>ස්වාධීන, ලාභ නොලබන සංචාරක හා අධ්‍යාපනික තොරතුරු මාර්ගෝපදේශයකි; නිල උද්‍යාන හෝ රජයේ වෙබ් අඩවියක් නොවේ.{linkPrefix && ' උද්‍යාන කළමනාකරණය, නගර සභාව හෝ Google සමඟ සම්බන්ධයක් නැත. ගමනට පෙර විවෘත වේලාව, ගාස්තු සහ ප්‍රවේශය බලන්න. © 2026 gregoryparkmap.com'}</p>
     <p lang="en">Independent nonprofit tourism and educational guide. No affiliation with park management, the municipal council or Google. Confirm current hours, fees and access before travel. © 2026 gregoryparkmap.com</p>
   </div>
 </footer>

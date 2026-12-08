@@ -8,6 +8,11 @@ export const nearbyDirectory = [
   ...nearby.map(({ slug, name }) => ({ slug, name, url: '/nearby/' + slug + '/' })),
 ];
 
+export function nearbyLanguageUrl(url: string, language: 'si' | 'en') {
+  if (language === 'si') return url;
+  return url + (url.startsWith('/nearby/') ? '#english' : '#visit-en');
+}
+
 export const district = 'https://www.nuwaraeliyadist.lk/en/places';
 export const railway = 'https://www.railway.gov.lk/web/index.php?Itemid=0&catid=49%3Astation-details-&id=166%3Amain-line&lang=en&option=com_content&view=article';
 const municipality = 'https://www.nuwaraeliya.mc.gov.lk/index.php/information/about';

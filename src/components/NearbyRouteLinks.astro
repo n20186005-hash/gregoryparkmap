@@ -16,7 +16,7 @@ const routes = slug ? nearbyRoutes.filter((route) => route.stops.some((stop) => 
     <section class="guide-block" aria-labelledby="half-day-routes">
       <h2 id="half-day-routes">අර්ධ දින ගමන් <span lang="en">· Half-day itineraries</span></h2>
       <ul>
-        {routes.map((route) => <li><a href={routePath(route)}>{route.title.si} <span lang="en">· {route.title.en}</span></a></li>)}
+        {routes.map((route) => <li><a href={routePath(route)}>{route.title.si}</a> · <a href={routePath(route) + '#english'} lang="en">{route.title.en}</a></li>)}
       </ul>
     </section>
   )

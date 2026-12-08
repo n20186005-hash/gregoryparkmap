@@ -3,7 +3,7 @@ import NearbyRouteLinks from '../../components/NearbyRouteLinks.astro';
 import Layout from '../../layouts/Layout.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
-import { nearbyDirectory } from '../../data/nearby-places';
+import { nearbyDirectory, nearbyLanguageUrl } from '../../data/nearby-places';
 
 const title = 'Places to Visit Near Gregory Park | Nuwara Eliya';
 const description = 'Explore waterfalls, highland viewpoints, railway stations and historic sites around Gregory Park and Nuwara Eliya.';
@@ -16,7 +16,7 @@ const description = 'Explore waterfalls, highland viewpoints, railway stations a
     <p lang="en">Choose a town stop or plan a longer outing to a highland waterfall, heritage site or railway station.</p>
     <NearbyRouteLinks />
     <ul>
-      {nearbyDirectory.map(({ name, url }) => <li><a href={url}>{name.si} <span lang="en">· {name.en}</span></a></li>)}
+      {nearbyDirectory.map(({ name, url }) => <li><a href={url}>{name.si}</a> · <a href={nearbyLanguageUrl(url, 'en')} lang="en">{name.en}</a></li>)}
     </ul>
   </main>
   <SiteFooter linkPrefix="/" />

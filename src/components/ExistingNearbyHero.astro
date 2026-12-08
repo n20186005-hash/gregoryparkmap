@@ -22,6 +22,7 @@ const map = mapListings[slug]?.url ?? placeMap(name, area);
   <p>{intro.si}</p>
   <p lang="en">{intro.en}</p>
   <NearbyRating {slug} language="si" />
+  <div lang="en"><NearbyRating {slug} language="en" /></div>
   <p>{hours.si}</p>
   <p lang="en">{hours.en}</p>
   <p><a href={map}>ස්ථානය බලන්න <span lang="en">· View location</span></a></p>

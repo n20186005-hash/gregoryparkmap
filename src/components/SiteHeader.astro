@@ -7,12 +7,20 @@ interface Props {
 }
 
 const { linkPrefix = '' } = Astro.props;
-const links = navigation.map(([label, href]) => [label, href.startsWith('/') ? href : `${linkPrefix}${href}`] as const);
+const englishLabels: Record<string, string> = {
+  '#plan': 'Hours and tickets',
+  '#weather': 'Weather',
+  '#transport': 'Getting here',
+  '#map': 'Map',
+  '#faq': 'FAQ',
+  '/sources': 'Sources',
+};
+const links = navigation.map(([label, href]) => ({ label, href: href.startsWith('/') ? href : `${linkPrefix}${href}`, en: englishLabels[href] }));
 ---
 <header class="site-header">
   <div class="header-bar">
     <a class="brand" href={`${linkPrefix}#top`} aria-label="Gregory Park මුල් පිටුව"><img src="/logo.svg" alt="Gregory Park Guide" width="200" height="58" /></a>
-    <a class="header-cta" href={`${linkPrefix}#map`}>සිතියම · Map ↗</a>
+    <a class="header-cta" href={`${linkPrefix}#map`}>සිතියම <span lang="en">· Map ↗</span></a>
   </div>
-  <nav class="navigation" aria-label="ප්‍රධාන මෙනුව">{links.map(([label, href]) => <a href={href}>{label}</a>)}</nav>
+  <nav class="navigation" aria-label="ප්‍රධාන මෙනුව">{links.map(({ label, href, en }) => <a href={href}>{label === 'FAQ' && linkPrefix ? 'නිතර අසන ප්‍රශ්න' : label}{linkPrefix && en && <span lang="en"> · {en}</span>}</a>)}</nav>
 </header>

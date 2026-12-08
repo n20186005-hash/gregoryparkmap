@@ -4,7 +4,7 @@ import { practical, practicalFaq } from '../data/nearby-practical';
 import NearbyRouteLinks from './NearbyRouteLinks.astro';
 import NearbyRating from './NearbyRating.astro';
 import { editorialFor } from '../data/nearby-editorial';
-import { nearby, nearbyDirectory, openingFor, referenceFor, visitFor } from '../data/nearby-places';
+import { nearby, nearbyDirectory, nearbyLanguageUrl, openingFor, referenceFor, visitFor } from '../data/nearby-places';
 
 interface Props {
   place: (typeof nearby)[number];
@@ -94,7 +94,7 @@ const lodging = lodgingByArea.find(({ slugs }) => slugs.includes(place.slug)) ??
   <details><summary>{guide.question}</summary><p>{guide.answer}</p></details>
   <details><summary>{si ? 'ඡායාරූපයකට සුදුසු තැන කුමක්ද?' : 'Where should I take a photo?'}</summary><p>{place.view[language]}</p></details>
   <details><summary>{si ? 'ඊළඟට කොහේ යන්නද?' : 'Where could I go next?'}</summary>
-    <p>{companion ? <a href={companion.url}>{companion.name[language]}</a> : <a href="/nearby/">{si ? 'අසල ස්ථාන' : 'Explore the nearby guides'}</a>}</p>
+    <p>{companion ? <a href={nearbyLanguageUrl(companion.url, language)}>{companion.name[language]}</a> : <a href="/nearby/">{si ? 'අසල ස්ථාන' : 'Explore the nearby guides'}</a>}</p>
   </details>
   {practicalFaq[faqCategory].map(({ q, a }) => <details><summary>{q[language]}</summary><p>{a[language]}</p></details>)}
   <h2>{si ? 'සිතියම සහ ප්‍රවේශය' : 'Map and directions'}</h2>
