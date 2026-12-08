@@ -1,0 +1,71 @@
+---
+import NearbyRating from './NearbyRating.astro';
+import { nearby, nearbyDirectory, managementFor, openingFor, referenceFor, visitFor } from '../data/nearby-places';
+
+interface Props {
+  place: (typeof nearby)[number];
+  map: string;
+  language: 'si' | 'en';
+}
+
+const { place, map, language } = Astro.props;
+const si = language === 'si';
+const guide = visitFor(place.kind)[language];
+const area = place.area[language];
+const manager = managementFor(place);
+const companion = nearbyDirectory.find(({ slug }) => slug === place.related);
+const source = referenceFor(place);
+const lodging = ['pilgrimage', 'reservoir'].includes(place.kind) || ['aberdeen-falls', 'laxapana-falls', 'gartmore-falls', 'christ-church-warleigh'].includes(place.slug)
+  ? { en: 'For an early start, pick a base near your road approach. Hatton works for the Dickoya or Maskeliya side. Use Nallathanniya itself for a pre-dawn Sri Pada ascent.', si: 'උදෑසන ගමනකට ඔබේ පිවිසුම් මාර්ගය අසල නවාතැනක් තෝරන්න. දික්ඔය හෝ මස්කෙළිය පැත්තට හැටන් සුදුසුය. අලුයම ශ්‍රී පාදයට පිටත් වීමට නල්ලතන්නියේම නවතින්න.' }
+  : { en: 'Stay in central Nuwara Eliya for an early departure, or near Gregory Lake if you want a lakeside walk after returning. Book your pickup around the stop you are visiting first.', si: 'උදෑසන පිටත් වීමට නුවරඑළිය මධ්‍යයේ නවතින්න. ආපසු පැමිණ වැව අසල ඇවිදින්න කැමති නම් ග්‍රෙගරි වැව අසල නවාතැන් තෝරන්න. පළමු නැවතුම අනුව රථය වෙන්කරගන්න.' };
+---
+<div class="guide-block">
+  <h2>{si ? 'මෙම ස්ථානය ගැන' : 'About this place'}</h2>
+  <p>{place.description[language]}</p>
+  {manager && <p><strong>{si ? 'කළමනාකරණය' : 'Management'}</strong> · <a href={manager.source}>{manager[language]}</a></p>}
+  <h2>{si ? 'ගමන සැලසුම් කරන්න' : 'Plan your visit'}</h2>
+  <p>{guide.advice}</p>
+  <table>
+    <tbody>
+      <tr><th scope="row">{si ? 'ප්‍රදේශය' : 'Area'}</th><td>{area}</td></tr>
+      <tr><th scope="row">{si ? 'ස්ථානයේ වර්ගය' : 'Type of stop'}</th><td>{guide.kind}</td></tr>
+      <tr><th scope="row">{si ? 'නිර්දේශිත කාලය' : 'Suggested time'}</th><td>{guide.stay}</td></tr>
+    </tbody>
+  </table>
+  <h3>{si ? 'විවෘත වේලාව' : 'Opening and access'}</h3>
+  <p>{openingFor(place, language)}</p>
+  <h3>{si ? 'ප්‍රවේශ පත්‍ර සහ ගාස්තු' : 'Tickets and fees'}</h3>
+  <p>{guide.tickets}</p>
+  <h3>{si ? 'පැමිණෙන ආකාරය' : 'Getting there'}</h3>
+  <p>{place.travel[language]}</p>
+</div>
+<div class="guide-block">
+  <h2>{si ? 'ගමන් පිළිවෙළ' : 'Suggested visit'}</h2>
+  <ol>
+    <li>{guide.arrive}</li>
+    <li>{place.view[language]}</li>
+    <li>{guide.leave}</li>
+  </ol>
+  <h3>{si ? 'නැරඹීමේදී සැලකිලිමත් වන්න' : 'On-site tips'}</h3>
+  <p>{guide.answer}</p>
+  <h3>{si ? 'ඡායාරූප ගන්නා තැන' : 'Photo viewpoint'}</h3>
+  <p>{place.view[language]}</p>
+  <h3>{si ? 'නවාතැන්' : 'Where to stay'}</h3>
+  <p>{lodging[language]}</p>
+  <h3>{si ? 'නරඹන්නන්ගේ ඇගයීම්' : 'Visitor reviews'}</h3>
+  <NearbyRating slug={place.slug} {language} />
+  <p><a href={map}>{si ? 'මෙම ස්ථානයේ Google සිතියම් ඇගයීම්' : 'See this place’s Google Maps reviews'}</a></p>
+  <h3>{si ? 'සිතියම සහ ප්‍රවේශය' : 'Map and directions'}</h3>
+  <p>{area} · <a href={map}>{si ? 'Google සිතියමේ විවෘත කරන්න' : 'Open this place in Google Maps'}</a></p>
+</div>
+<div class="guide-block">
+  <h2>{si ? 'නිතර අසන ප්‍රශ්න' : 'Frequently asked questions'}</h2>
+  <details><summary>{si ? 'කොහෙන්ද ගමන ආරම්භ කරන්නෙ?' : 'Where do I start?'}</summary><p>{place.travel[language]}</p></details>
+  <details><summary>{si ? 'කොපමණ කාලයක් වෙන් කරන්නද?' : 'How much time should I set aside?'}</summary><p>{guide.stay}</p></details>
+  <details><summary>{guide.question}</summary><p>{guide.answer}</p></details>
+  <details><summary>{si ? 'ඡායාරූපයකට සුදුසු තැන කුමක්ද?' : 'Where should I take a photo?'}</summary><p>{place.view[language]}</p></details>
+  <details><summary>{si ? 'ඊළඟට කොහේ යන්නද?' : 'Where could I go next?'}</summary>
+    <p>{companion ? <a href={companion.url}>{companion.name[language]}</a> : <a href="/nearby/">{si ? 'අසල ස්ථාන' : 'Explore the nearby guides'}</a>}</p>
+  </details>
+  <p><a href={source}>{si ? 'ගමන් තොරතුරු මූලාශ්‍රය' : 'Visitor information source'}</a></p>
+</div>

@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -17,7 +18,7 @@ const gardenSchema = {
 };
 const description = 'Plan a visit to Hakgala Botanic Gardens near Nuwara Eliya: location, main entrance, published hours and what to check before travel.';
 ---
-<Layout title={title} description={description} ogTitle={title} ogDescription={description} canonicalPath={pageUrl} entitySchema={false} geographicMeta={false}>
+<Layout title={title} description={description} ogTitle={title} ogDescription={description} canonicalPath={pageUrl} socialImage="/images/nearby/hakgala-garden.webp" socialImageAlt="Hakgala Botanic Gardens" entitySchema={false} geographicMeta={false}>
   <script type="application/ld+json" set:html={JSON.stringify(gardenSchema)} />
   <SiteHeader linkPrefix="/" />
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li>Hakgala Botanic Gardens</li></ol></nav>
@@ -26,6 +27,11 @@ const description = 'Plan a visit to Hakgala Botanic Gardens near Nuwara Eliya: 
       <div class="section-kicker"><span>සංචාරය</span><span>උද්භිද උද්‍යානය · Botanic gardens</span></div>
       <h1 id="hakgala-title">හක්ගල උද්භිද උද්‍යානය<br/><em>Hakgala Botanic Gardens</em></h1>
       <p>හක්ගල උද්භිද උද්‍යානය Gregory Park වෙතින් වෙනම ස්ථානයකි. ජාතික උද්භිද උද්‍යාන දෙපාර්තමේන්තුව අනුව එය නුවරඑළියට ගිනිකොනින් බදුල්ල පාරේ කිලෝමීටර් 9.5ක් පමණ දුරින් පිහිටා ඇත. ස්ථාන දෙකම නැරඹීමට වෙනම මාර්ග ගමනක් සහ ආපසු ප්‍රවාහනය සැලසුම් කරන්න. මෙම අගය නුවරඑළියේ සිට දක්වා ඇති දුරකි; Gregory Park සිට මනින ලද මාර්ග දුරක් නොවේ.</p>
+      <figure style="max-width: 900px; margin: 1.5rem 0;">
+        <img src="/images/nearby/hakgala-garden.webp" alt="හක්ගල උද්භිද උද්‍යානය · Hakgala Botanic Gardens" width="900" height="567" style="max-width: 100%; height: auto;" />
+        <figcaption><a href="https://www.ilovene.lk/discover/nature-adventures">ඡායාරූප මූලාශ්‍රය <span lang="en">· Photo source</span></a></figcaption>
+      </figure>
+      <ExistingNearbyFacts slug="hakgala-botanic-gardens" language="si" />
       <h2>පිවිසුම සහ වේලාව</h2>
       <p>දෙපාර්තමේන්තුව ප්‍රධාන පිවිසුමේ ටිකට් කවුන්ටරයක් සඳහන් කරයි. එහි හක්ගල පිටුවේ උද්‍යානය පෙ.ව. 7.30 සිට ප.ව. 6.00 දක්වාත්, ටිකට් නිකුත් කිරීම පෙ.ව. 7.30 සිට ප.ව. 5.00 දක්වාත් දක්වා ඇති අතර දින 365ම විවෘත බව සඳහන් වේ. ගමනට පෙර <a href="https://botanicgardens.gov.lk/service/botanic-gardens-hakgala/">නිල පිටුව</a> බලන්න; වත්මන් වේලාව, ටිකට් වර්ග සහ ගාස්තු, නිවාඩු දින වෙනස්කම් සහ ඔබට අවශ්‍ය පිවිසුම තහවුරු කරන්න. නිල පිටුවේ දුරකථන අංකය +94 52 222 2182 ලෙස දැක්වේ. Gregory Park ටිකට් පත උද්‍යානයටද වලංගු යැයි උපකල්පනය නොකරන්න.</p>
       <h2>දැකගත හැකි දේ</h2>
@@ -43,6 +49,7 @@ const description = 'Plan a visit to Hakgala Botanic Gardens near Nuwara Eliya: 
       <div lang="en">
         <h2>Hakgala Botanic Gardens, Nuwara Eliya</h2>
         <p>Hakgala Botanic Gardens is a separate destination from Gregory Park. The Department of National Botanic Gardens places it on Badulla Road, about 9.5 km southeast of Nuwara Eliya. If combining the two, allow for a separate road journey and confirm transport and return arrangements. This distance is from Nuwara Eliya, not a measured route from Gregory Park.</p>
+      <ExistingNearbyFacts slug="hakgala-botanic-gardens" language="en" />
         <h2>Entrance, tickets and opening</h2>
         <p>The department describes a ticket counter at the main entrance. Its Hakgala page lists garden opening hours of 7:30 am–6:00 pm, with ticketing from 7:30 am–5:00 pm, and says the garden opens 365 days. Check the <a href="https://botanicgardens.gov.lk/service/botanic-gardens-hakgala/">department’s Hakgala page</a> and contact the garden before travel for current hours, ticket categories, prices, holiday changes and the entrance or drop-off you need. The page lists +94 52 222 2182. Do not assume a Gregory Park ticket covers the gardens.</p>
         <h2>What to see</h2>

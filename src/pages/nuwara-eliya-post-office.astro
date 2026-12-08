@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -20,6 +21,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="si">
       <h1>නුවරඑළිය තැපැල් කාර්යාලය</h1>
       <p>නුවරඑළිය නගර මධ්‍යයේ ඇති පැරණි තැපැල් කාර්යාලය රතු ගඩොල් බිත්ති, උළු වහල සහ ඔරලෝසු කුළුණෙන් හඳුනාගත හැකිය. ගොඩනැගිල්ල දැකීමට යන ගමන සහ තැපැල් සේවාවක් ලබාගැනීමට යන ගමන වෙන වෙනම සැලසුම් කරන්න. ප්‍රතිසංස්කරණ කාලයේ පිවිසුම් සීමා වෙනස් විය හැකිය.</p>
+      <ExistingNearbyFacts slug="nuwara-eliya-post-office" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>
       <details><summary>එය කොහේද?</summary><p>නුවරඑළිය දිස්ත්‍රික් ලේකම් කාර්යාලයේ <a href="https://www.nuwaraeliyadist.lk/en/places">සංචාරක ස්ථාන පිටුවේ</a> Nuwara Eliya Post Office සඳහා ඇති සිතියම් සබැඳිය භාවිත කරන්න. එය පැරණි ගොඩනැගිල්ල හඳුනාගැනීමට උපකාරී වේ.</p></details>
       <details><summary>ඇතුළට නොගොස් දැකිය හැක්කේ මොනවාද?</summary><p>වීදියෙන් ගත් ඡායාරූපයේ රතු ගඩොල් මුහුණත, ඔරලෝසු කුළුණ සහ උළු වහල පෙනේ. පොදු මාර්ගයේ සිට නරඹන්න. ආරක්ෂිත බාධක හෝ වසා ඇති දොරටු පසුකර නොයන්න.</p></details>
@@ -31,6 +33,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="en">
       <h2>Nuwara Eliya Post Office</h2>
       <p>The historic post office in central Nuwara Eliya is recognizable by its red brickwork, tiled roofs and clock tower. Plan seeing the building and using a postal counter as separate stops. Access arrangements can change during restoration.</p>
+      <ExistingNearbyFacts slug="nuwara-eliya-post-office" language="en" />
       <h2>Frequently asked questions</h2>
       <details><summary>Where is the building?</summary><p>Use the Nuwara Eliya Post Office map link on the <a href="https://www.nuwaraeliyadist.lk/en/places">District Secretariat’s attractions page</a>. It identifies the historic building.</p></details>
       <details><summary>What can I see without going inside?</summary><p>The photo taken from the street shows the red-brick front, clock tower and tiled roofs. Look from public space and respect barriers and closed gates.</p></details>

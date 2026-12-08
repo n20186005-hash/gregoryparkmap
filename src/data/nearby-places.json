@@ -1,0 +1,1082 @@
+[
+  {
+    "slug": "lovers-leap-waterfall",
+    "name": {
+      "en": "Lover's Leap Waterfall",
+      "si": "ලවර්ස් ලීප් දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Kandapola Road, Nuwara Eliya",
+      "si": "කඳපොළ පාර, නුවරඑළිය"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "Walk above the tea fields toward a narrow ribbon of water on a sheer rock face.",
+      "si": "තේ වතු ඉහළින් ගල් බිත්තියක් දිගේ වැටෙන සිහින් දිය ධාරාව වෙත පා ගමනින් යන්න."
+    },
+    "travel": {
+      "en": "Start from the Kandapola Road side and orient yourself at the signed approach before taking the uphill path.",
+      "si": "කඳපොළ පාර පැත්තෙන් ආරම්භ කර කඳු මාවතට හැරීමට පෙර පිවිසුම් පුවරුව බලන්න."
+    },
+    "view": {
+      "en": "Frame the full rock face from firm ground, with the tea country behind you on the return walk.",
+      "si": "ස්ථිර බිමක සිට මුළු ගල් බිත්තියම රාමුවට ගන්න. ආපසු එන විට තේ වතු දෙස බලන්න."
+    },
+    "related": "pedro-tea-estate",
+    "photo": {
+      "source": "https://www.trawell.in/sri-lanka/nuwara-eliya/lovers-leap-falls",
+      "width": 800,
+      "height": 600
+    }
+  },
+  {
+    "slug": "ramboda-falls",
+    "name": {
+      "en": "Ramboda Falls",
+      "si": "රම්බොඩ දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Ramboda Pass, A5",
+      "si": "රම්බොඩ කපොල්ල, ඒ5 මාර්ගය"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "See how the waterfall drops in stages through the steep hills around Ramboda Pass.",
+      "si": "රම්බොඩ කපොල්ල අවට තද බෑවුම් අතරින් අදියර කිහිපයකින් දිය ඇල්ල වැටෙන ආකාරය බලන්න."
+    },
+    "travel": {
+      "en": "Approach on the A5 from Nuwara Eliya and agree on a specific Ramboda Falls viewpoint with your driver.",
+      "si": "නුවරඑළියෙන් ඒ5 මාර්ගය ඔස්සේ පැමිණ රම්බොඩ ඇල්ල නැරඹීමට යන නිශ්චිත ස්ථානය රියැදුරු සමඟ තීරණය කරන්න."
+    },
+    "view": {
+      "en": "Use an established viewpoint to frame the cascade and the wooded sides of the pass.",
+      "si": "දිය ඇල්ල හා කපොල්ල දෙපස වනය එකම රාමුවට ගැනීමට නියමිත නැරඹුම් ස්ථානයක් භාවිත කරන්න."
+    },
+    "related": "labookellie-tea-centre",
+    "photo": {
+      "source": "https://www.getyourguide.com/en-gb/ramboda-falls-srilanka-l148404/",
+      "width": 800,
+      "height": 530
+    }
+  },
+  {
+    "slug": "devon-falls",
+    "name": {
+      "en": "Devon Falls",
+      "si": "ඩෙවොන් දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Dimbula, Talawakelle–Hatton Road",
+      "si": "දිඹුල, තලවකැලේ–හැටන් පාර"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "Watch a narrow white column of water from across a valley of tea fields.",
+      "si": "තේ වතු සහිත නිම්නයට එපිටින් වැටෙන සිහින් සුදු දිය ධාරාව නරඹන්න."
+    },
+    "travel": {
+      "en": "Use the signed roadside viewpoint between Talawakelle and Hatton. Ask the driver to stop in a proper pull-off.",
+      "si": "තලවකැලේ සහ හැටන් අතර මාර්ගය අසල පුවරු සහිත නැරඹුම් ස්ථානය භාවිත කරන්න. රථය නියමිත ඉඩක නවත්වන්න."
+    },
+    "view": {
+      "en": "A longer lens from the viewpoint makes the upper drop easier to pick out from the surrounding greenery.",
+      "si": "නැරඹුම් ස්ථානයේ සිට දිගු කාචයක් යොදාගත් විට අවට හරිත පැහැයෙන් ඉහළ දිය ධාරාව වෙන් කරගත හැකිය."
+    },
+    "related": "st-clairs-falls",
+    "photo": {
+      "source": "https://www.ilovene.lk/discover/nature-adventures",
+      "width": 1000,
+      "height": 667
+    }
+  },
+  {
+    "slug": "st-clairs-falls",
+    "name": {
+      "en": "St. Clair's Falls",
+      "si": "ශාන්ත ක්ලෙයාර් දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Talawakelle, A7",
+      "si": "තලවකැලේ, ඒ7 මාර්ගය"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "Look across the tea country to a broad cascade spilling over a series of rock terraces.",
+      "si": "තේ වතුවලට එපිටින් පියගැට වැනි ගල් තට්ටු මත පළලට වැටෙන දිය ඇල්ල බලන්න."
+    },
+    "travel": {
+      "en": "Approach on the A7 and have your driver drop you at the established St. Clair’s viewpoint.",
+      "si": "ඒ7 මාර්ගය ඔස්සේ ගොස් ශාන්ත ක්ලෙයාර් නැරඹුම් ස්ථානය අසලින් බසින්න."
+    },
+    "view": {
+      "en": "Keep the bands of tea bushes below the drop in a wide composition.",
+      "si": "පළල් රාමුවකට ඇල්ලට පහළින් ඇති තේ පඳුරු පේළිත් ඇතුළත් කරන්න."
+    },
+    "related": "devon-falls",
+    "photo": {
+      "source": "https://wanderon.in/blogs/nuwara-eliya-tourist-attractions-sri-lanka",
+      "width": 1000,
+      "height": 666
+    }
+  },
+  {
+    "slug": "bomburu-ella-waterfall",
+    "name": {
+      "en": "Bomburu Ella Waterfall",
+      "si": "බෝඹුරු ඇල්ල"
+    },
+    "area": {
+      "en": "Perawella, Welimada",
+      "si": "පේරවැල්ල, වැලිමඩ"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "Follow a walking approach to a wide cascade spreading over rock at the head of a valley.",
+      "si": "නිම්නයේ ඉහළ කෙළවරේ ගල් මත පළලට ගලා යන ඇල්ල වෙත පාගමනින් යන්න."
+    },
+    "travel": {
+      "en": "Use the Perawella trail approach and confirm the pickup point there before departing on foot.",
+      "si": "පේරවැල්ල පාගමන් පිවිසුම භාවිත කර පිටත් වීමට පෙර ආපසු රථයට නැඟිය යුතු ස්ථානය තහවුරු කරන්න."
+    },
+    "view": {
+      "en": "Stand back on the established path to show how the water divides into channels across the rock.",
+      "si": "ගල මත දිය ධාරා බෙදී යන ආකාරය පෙන්වීමට මාවතේ මඳක් පසුපසින් සිට ඡායාරූප ගන්න."
+    },
+    "related": "hakgala-botanic-gardens",
+    "photo": {
+      "source": "https://www.tripadvisor.de/Attraction_Review-g608524-d10727107-Reviews-Bomburu_Ella_Waterfall-Nuwara_Eliya_Central_Province.html",
+      "width": 550,
+      "height": 405
+    }
+  },
+  {
+    "slug": "pidurutalagala",
+    "name": {
+      "en": "Pidurutalagala",
+      "si": "පිදුරුතලාගල"
+    },
+    "area": {
+      "en": "Nuwara Eliya",
+      "si": "නුවරඑළිය"
+    },
+    "kind": "hill",
+    "description": {
+      "en": "Find Sri Lanka’s highest mountain on the northern skyline above Nuwara Eliya.",
+      "si": "නුවරඑළියට උතුරින් අහසේ දිස්වන ශ්‍රී ලංකාවේ උසම කන්ද හඳුනාගන්න."
+    },
+    "travel": {
+      "en": "Use town viewpoints to see the mountain. Ask about access at the checkpoint before planning any vehicle approach to the summit.",
+      "si": "කන්ද දැකීමට නගරයේ නැරඹුම් ස්ථානයක් තෝරන්න. කඳු මුදුනට රථයෙන් යාමට පෙර මුරපොළෙන් ප්‍රවේශය ගැන විමසන්න."
+    },
+    "view": {
+      "en": "Use a town-side viewpoint to frame the profile and keep cameras away from any signed restricted area.",
+      "si": "කඳු හැඩය රාමුවට ගැනීමට නගරය පැත්තේ නැරඹුම් ස්ථානයක් යොදාගන්න. සීමා පුවරු ඇති තැන්වල කැමරා භාවිත නොකරන්න."
+    },
+    "related": "single-tree-hill",
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:SL_Nuwara_Eliya_asv2020-01_img13_Mount_Pedro.jpg",
+      "width": 960,
+      "height": 600
+    }
+  },
+  {
+    "slug": "holy-trinity-church",
+    "name": {
+      "en": "Holy Trinity Church",
+      "si": "ශුද්ධ ත්‍රිත්ව දේවස්ථානය"
+    },
+    "area": {
+      "en": "Church Road, Nuwara Eliya",
+      "si": "පල්ලිය පාර, නුවරඑළිය"
+    },
+    "kind": "church",
+    "description": {
+      "en": "Visit the Anglican church for its pointed arches, steep roof and quiet burial ground.",
+      "si": "තුඩු සහිත ආරුක්කු, බෑවුම් වහල සහ නිහඬ සුසාන භූමිය ඇති ඇංග්ලිකන් දේවස්ථානය බලන්න."
+    },
+    "travel": {
+      "en": "Walk from central Nuwara Eliya to Church Road or ask your driver for the Holy Trinity church gate.",
+      "si": "නුවරඑළිය මධ්‍යයේ සිට පල්ලිය පාරට පාගමනින් යන්න, නැතහොත් ශුද්ධ ත්‍රිත්ව දේවස්ථානයේ ගේට්ටුවට රථයෙන් යන්න."
+    },
+    "view": {
+      "en": "Use the permitted churchyard paths for a front view with the roofline and arched entrance.",
+      "si": "වහලේ හැඩය සහ ආරුක්කු පිවිසුම පෙන්වන ඉදිරිපස ඡායාරූපයකට අවසර ඇති මිදුලේ මාවත් යොදාගන්න."
+    },
+    "related": "nuwara-eliya-post-office",
+    "photo": {
+      "source": "https://www.tripadvisor.co.uk/Attraction_Review-g608524-d3228318-Reviews-Holy_Trinity_Church-Nuwara_Eliya_Central_Province.html",
+      "width": 1000,
+      "height": 563
+    }
+  },
+  {
+    "slug": "grand-hotel-nuwara-eliya",
+    "name": {
+      "en": "Grand Hotel Nuwara Eliya",
+      "si": "නුවරඑළිය ග්‍රෑන්ඩ් හෝටලය"
+    },
+    "area": {
+      "en": "Grand Hotel Road, Nuwara Eliya",
+      "si": "ග්‍රෑන්ඩ් හෝටල් පාර, නුවරඑළිය"
+    },
+    "kind": "heritage",
+    "description": {
+      "en": "Look for the heritage hotel’s timbered façade and formal garden approach.",
+      "si": "ඓතිහාසික හෝටලයේ දැව රටා සහිත ඉදිරිපස සහ සැලසුම්ගත උද්‍යාන පිවිසුම බලන්න."
+    },
+    "travel": {
+      "en": "Follow Grand Hotel Road from town and ask reception where day visitors may go.",
+      "si": "නගරයෙන් ග්‍රෑන්ඩ් හෝටල් පාර ඔස්සේ ගොස් දින අමුත්තන්ට යා හැකි තැන් පිළිගැනීමේ කවුළුවෙන් අසන්න."
+    },
+    "view": {
+      "en": "From an area approved by reception, frame the projecting gables over the garden foreground.",
+      "si": "පිළිගැනීමේ කවුළුවෙන් අවසර දුන් තැනක සිට උද්‍යානයට ඉහළින් පෙනෙන වහල කොටස් රාමුවට ගන්න."
+    },
+    "related": "victoria-park-nuwara-eliya",
+    "photo": {
+      "source": "https://www.cvent.com/venues/nuwara-eliya/hotel/grand-hotel/venue-3d8eef51-4e84-437b-8e80-086a334d3f1c",
+      "width": 655,
+      "height": 485
+    }
+  },
+  {
+    "slug": "hill-club",
+    "name": {
+      "en": "The Hill Club",
+      "si": "හිල් ක්ලබ් සමාජය"
+    },
+    "area": {
+      "en": "Grand Hotel Road, Nuwara Eliya",
+      "si": "ග්‍රෑන්ඩ් හෝටල් පාර, නුවරඑළිය"
+    },
+    "kind": "heritage",
+    "description": {
+      "en": "Pick out the stone clubhouse and steep roof on the upper side of Grand Hotel Road.",
+      "si": "ග්‍රෑන්ඩ් හෝටල් පාරේ ඉහළ කොටසේ ගල් සමාජ ගොඩනැගිල්ල සහ බෑවුම් වහල හඳුනාගන්න."
+    },
+    "travel": {
+      "en": "Use the Hill Club entrance and contact the club before planning a meal or interior visit.",
+      "si": "හිල් ක්ලබ් පිවිසුම භාවිත කරන්න. කෑමකට හෝ ඇතුළත නැරඹීමට පෙර සමාජය අමතන්න."
+    },
+    "view": {
+      "en": "Look for the contrast between the stone walls and the garden from an approved exterior position.",
+      "si": "අවසර ඇති පිටත තැනක සිට ගල් බිත්ති සහ උද්‍යානය අතර පැහැ වෙනස ඡායාරූපයට ගන්න."
+    },
+    "related": "grand-hotel-nuwara-eliya",
+    "photo": {
+      "source": "https://www.tripadvisor.co.uk/Hotel_Review-g608524-d447505-Reviews-The_Hill_Club-Nuwara_Eliya_Central_Province.html",
+      "width": 900,
+      "height": 600
+    }
+  },
+  {
+    "slug": "nanu-oya-railway-station",
+    "name": {
+      "en": "Nanu Oya Railway Station",
+      "si": "නානුඔය දුම්රිය ස්ථානය"
+    },
+    "area": {
+      "en": "Nanu Oya",
+      "si": "නානුඔය"
+    },
+    "kind": "station",
+    "description": {
+      "en": "Make this working hill-country station your rail transfer for Nuwara Eliya.",
+      "si": "නුවරඑළියට දුම්රියෙන් පැමිණෙන විට මාරුවීම සඳහා කඳුකරයේ මෙම දුම්රිය ස්ථානය භාවිත කරන්න."
+    },
+    "travel": {
+      "en": "Arrange onward road transport between the station forecourt and Gregory Park, especially for an evening arrival.",
+      "si": "විශේෂයෙන් සවස පැමිණෙන විට දුම්රිය ස්ථානය ඉදිරිපසින් ග්‍රෙගරි උද්‍යානයට යන රථයක් සූදානම් කරගන්න."
+    },
+    "view": {
+      "en": "Photograph the station nameboard from the platform while remaining behind the platform edge.",
+      "si": "වේදිකා මායිමෙන් ඇතුළත සිට දුම්රිය ස්ථානයේ නාම පුවරුව ඡායාරූපයට ගන්න."
+    },
+    "related": "nanu-oya-falls",
+    "photo": {
+      "source": "https://airial.travel/attractions/sri-lanka/nanuoya/nanu-oya-railway-station-RGEeBLX-",
+      "width": 1000,
+      "height": 663
+    }
+  },
+  {
+    "slug": "pattipola-railway-station",
+    "name": {
+      "en": "Pattipola Railway Station",
+      "si": "පට්ටිපොළ දුම්රිය ස්ථානය"
+    },
+    "area": {
+      "en": "Pattipola",
+      "si": "පට්ටිපොළ"
+    },
+    "kind": "station",
+    "description": {
+      "en": "Read the elevation on the station sign at the highest station on Sri Lanka’s rail network.",
+      "si": "ශ්‍රී ලංකාවේ දුම්රිය ජාලයේ උසම දුම්රිය ස්ථානයේ නාම පුවරුවේ උන්නතාංශය බලන්න."
+    },
+    "travel": {
+      "en": "From Nuwara Eliya, drive through Ambewela or check trains from Nanu Oya that stop at Pattipola.",
+      "si": "නුවරඑළියෙන් අඹේවෙල හරහා රථයෙන් යන්න, නැතහොත් නානුඔයෙන් පට්ටිපොළ නවත්වන දුම්රිය බලන්න."
+    },
+    "view": {
+      "en": "Include the nameboard and the curve of the platform from the passenger side.",
+      "si": "මගීන් සඳහා වෙන් කළ පැත්තේ සිට නාම පුවරුව සහ වේදිකාවේ වංගුව එකට රාමු කරන්න."
+    },
+    "related": "new-zealand-farm-pattipola",
+    "photo": {
+      "source": "https://roamio.lk/transport/transport-pattipola-train-station",
+      "width": 1000,
+      "height": 750
+    }
+  },
+  {
+    "slug": "ambewela-railway-station",
+    "name": {
+      "en": "Ambewela Railway Station",
+      "si": "අඹේවෙල දුම්රිය ස්ථානය"
+    },
+    "area": {
+      "en": "Ambewela",
+      "si": "අඹේවෙල"
+    },
+    "kind": "station",
+    "description": {
+      "en": "Pause at the railway stop serving the open pasture country around Ambewela.",
+      "si": "අඹේවෙල අවට විවෘත තණබිම් ප්‍රදේශයට සේවය කරන දුම්රිය නැවතුම බලන්න."
+    },
+    "travel": {
+      "en": "Check the stop list before leaving Nanu Oya and arrange road transport if continuing to a farm visitor entrance.",
+      "si": "නානුඔයෙන් පිටත් වීමට පෙර දුම්රිය නැවතුම් ලැයිස්තුව බලන්න. ගොවිපළකට යන්නේ නම් එහි අමුත්තන්ගේ පිවිසුමට රථයක් සූදානම් කරන්න."
+    },
+    "view": {
+      "en": "Capture the station sign from the platform and leave the tracks clear.",
+      "si": "රේල් පීලිවලට නොබැස වේදිකාවේ සිට ස්ථානයේ පුවරුව ඡායාරූපයට ගන්න."
+    },
+    "related": "pattipola-railway-station",
+    "photo": {
+      "source": "https://www.pelago.com/en-SG/activity/phdfe-nuwaraeliya-nanuoya-to-ella-reserved-train-tickets--colombo/",
+      "width": 720,
+      "height": 480
+    }
+  },
+  {
+    "slug": "ohiya-railway-station",
+    "name": {
+      "en": "Ohiya Railway Station",
+      "si": "ඔහිය දුම්රිය ස්ථානය"
+    },
+    "area": {
+      "en": "Ohiya",
+      "si": "ඔහිය"
+    },
+    "kind": "station",
+    "description": {
+      "en": "Stop at a small Main Line station where the railway meets the road toward Horton Plains.",
+      "si": "ප්‍රධාන දුම්රිය මාර්ගය හෝර්ටන් තැන්න දෙසට යන පාර හමුවන කුඩා දුම්රිය ස්ථානය බලන්න."
+    },
+    "travel": {
+      "en": "Check the exact train stop and book an onward pickup before arriving, especially if transferring to the plateau.",
+      "si": "දුම්රිය එහි නවත්වන්නේද බලන්න. විශේෂයෙන් හෝර්ටන් තැන්නට යන්නේ නම් පැමිණීමට පෙර රථයක් වෙන්කරගන්න."
+    },
+    "view": {
+      "en": "Use the platform for the nameboard and station building with the surrounding hills behind.",
+      "si": "වේදිකාවේ සිට නාම පුවරුව, ස්ථාන ගොඩනැගිල්ල සහ පසුබිමේ කඳු රාමු කරන්න."
+    },
+    "related": "horton-plains-national-park",
+    "photo": {
+      "source": "https://ceylonrailways.wordpress.com/2021/06/01/stations-on-the-ceylon-government-railway/",
+      "width": 680,
+      "height": 471
+    }
+  },
+  {
+    "slug": "idalgashinna-railway-station",
+    "name": {
+      "en": "Idalgashinna Railway Station",
+      "si": "ඉදල්ගස්හින්න දුම්රිය ස්ථානය"
+    },
+    "area": {
+      "en": "Idalgashinna",
+      "si": "ඉදල්ගස්හින්න"
+    },
+    "kind": "station",
+    "description": {
+      "en": "Look out from a small ridge station between Ohiya and Haputale.",
+      "si": "ඔහිය සහ හපුතලේ අතර කඳු වැටියක කුඩා දුම්රිය ස්ථානයක සිට අවට බලන්න."
+    },
+    "travel": {
+      "en": "Use a train confirmed to stop at Idalgashinna and plan the return train before getting off.",
+      "si": "ඉදල්ගස්හින්නේ නවත්වන දුම්රියක් තෝරා බසින්නට පෙර ආපසු දුම්රිය සැලසුම් කරන්න."
+    },
+    "view": {
+      "en": "Wait on the platform for a clear view past the station sign toward the ridge.",
+      "si": "වේදිකාවේ සිට නාම පුවරුවට එපිටින් කඳු වැටිය පැහැදිලිව පෙනෙන තුරු රැඳී සිටින්න."
+    },
+    "related": "ohiya-railway-station",
+    "photo": {
+      "source": "https://www.ceylonfolk.com/regions/haputale",
+      "width": 1000,
+      "height": 563
+    }
+  },
+  {
+    "slug": "dunsinane-falls",
+    "name": {
+      "en": "Dunsinane Falls",
+      "si": "ඩන්සිනන් දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Pundaluoya",
+      "si": "පුඬළුඔය"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "See the falls where water crosses the steep tea landscape on the Pundaluoya side of the highlands.",
+      "si": "කඳුකරයේ පුඬළුඔය පැත්තේ බෑවුම් තේ වතු අතරින් ගලා යන දිය ඇල්ල බලන්න."
+    },
+    "travel": {
+      "en": "Ask for Dunsinane Falls near Pundaluoya, also searched as Pundalu Oya Falls, and use a safe stopping point off the road.",
+      "si": "පුඬළුඔය අසල ඩන්සිනන් ඇල්ල විමසන්න. පුඬළුඔය ඇල්ල ලෙසත් සෙවිය හැකිය. ප්‍රධාන මාර්ගයෙන් පිටත ආරක්ෂිතව නවත්වන්න."
+    },
+    "view": {
+      "en": "Use a wider frame to show the drop in relation to the tea slopes.",
+      "si": "ඇල්ල සහ තේ වතු බෑවුම් අතර සම්බන්ධය පෙන්වීමට පළල් රාමුවක් තෝරන්න."
+    },
+    "related": "kotmale-dam",
+    "photo": {
+      "source": "https://www.remotelands.com/travelogues/chasing-waterfalls-in-the-central-highlands-of-sri-lanka/",
+      "width": 1000,
+      "height": 593
+    }
+  },
+  {
+    "slug": "single-tree-hill",
+    "name": {
+      "en": "Single Tree Hill",
+      "si": "සිංගල් ට්‍රී කන්ද"
+    },
+    "area": {
+      "en": "Nuwara Eliya",
+      "si": "නුවරඑළිය"
+    },
+    "kind": "hill",
+    "description": {
+      "en": "Climb above the western side of town for a long view over Lake Gregory and the valley.",
+      "si": "නගරයේ බටහිර පැත්තෙන් ඉහළට නැඟ ග්‍රෙගරි වැව සහ නිම්නය දුරට බලන්න."
+    },
+    "travel": {
+      "en": "Follow the public approach from the town side and stay on the uphill road through the tea country.",
+      "si": "නගරය පැත්තෙන් පොදු පිවිසුම ගෙන තේ වතු අතරින් ඉහළට යන පාරේම රැඳී සිටින්න."
+    },
+    "view": {
+      "en": "Wait for a gap in the cloud to frame the lake below and the ridges behind town.",
+      "si": "වැව සහ නගරයට එපිටින් ඇති කඳු වැටි රාමු කිරීමට වලාකුළු අතර හිඩැසක් එනතුරු බලන්න."
+    },
+    "related": "pidurutalagala",
+    "photo": {
+      "source": "https://www.ilovene.lk/discover/nature-adventures",
+      "width": 1000,
+      "height": 667
+    }
+  },
+  {
+    "slug": "shanthipura-viewpoint",
+    "name": {
+      "en": "Shanthipura View Point",
+      "si": "ශාන්තිපුර නැරඹුම් ස්ථානය"
+    },
+    "area": {
+      "en": "Shanthipura, Nuwara Eliya",
+      "si": "ශාන්තිපුර, නුවරඑළිය"
+    },
+    "kind": "hill",
+    "description": {
+      "en": "Look back over the Nuwara Eliya basin from the road above Shanthipura village.",
+      "si": "ශාන්තිපුර ගමට ඉහළ පාරෙන් නුවරඑළිය නිම්නය දෙස ආපසු හැරී බලන්න."
+    },
+    "travel": {
+      "en": "Ask for the signed village viewpoint and distinguish it from the nearby temple when directing a driver.",
+      "si": "රියැදුරුට මඟ පෙන්වද්දී ගමේ පුවරු ඇති නැරඹුම් ස්ථානය කියන්න. අසල පන්සල වෙනම ස්ථානයකි."
+    },
+    "view": {
+      "en": "Use a wide lens for town and ridge layers when the cloud lifts.",
+      "si": "වලාකුළු ඉවත් වූ විට නගරය සහ කඳු වැටි තට්ටු පළල් කාචයකින් රාමු කරන්න."
+    },
+    "related": "single-tree-hill",
+    "photo": {
+      "source": "https://www.tripadvisor.com/Attraction_Review-g608524-d12712840-Reviews-Shanthipura_View_Point-Nuwara_Eliya_Central_Province.html",
+      "width": 720,
+      "height": 400
+    }
+  },
+  {
+    "slug": "moon-plains",
+    "name": {
+      "en": "Moon Plains",
+      "si": "සඳතැන්න"
+    },
+    "area": {
+      "en": "Sandathenna, Nuwara Eliya",
+      "si": "සඳතැන්න, නුවරඑළිය"
+    },
+    "kind": "hill",
+    "description": {
+      "en": "Look across open upland grassland from the Sandathenna plateau.",
+      "si": "සඳතැන්න සානුවේ සිට අවට විවෘත කඳුකර තණබිම් බලන්න."
+    },
+    "travel": {
+      "en": "Ask for the Sandathenna visitor entrance and confirm how the viewpoint transfers run before leaving town.",
+      "si": "සඳතැන්න අමුත්තන්ගේ පිවිසුම විමසන්න. නගරයෙන් පිටත් වීමට පෙර නැරඹුම් ස්ථානයට යන රථ ගැන විමසන්න."
+    },
+    "view": {
+      "en": "Use the permitted viewpoint for a wide frame of grassland and distant ridges.",
+      "si": "තණබිම් සහ දුර කඳු පළල් රාමුවකට ගැනීමට අවසර ඇති නැරඹුම් ස්ථානය යොදාගන්න."
+    },
+    "related": "pedro-tea-estate",
+    "photo": {
+      "source": "https://www.ilovene.lk/discover/nature-adventures",
+      "width": 734,
+      "height": 332
+    }
+  },
+  {
+    "slug": "aberdeen-falls",
+    "name": {
+      "en": "Aberdeen Falls",
+      "si": "ඇබර්ඩීන් දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Ginigathhena",
+      "si": "ගිනිගත්හේන"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "Make time for the wooded approach to a tall waterfall and its deep plunge pool.",
+      "si": "උස දිය ඇල්ලක් සහ ගැඹුරු දිය තටාකයක් වෙත වන මාවතෙන් යාමට කාලය තබන්න."
+    },
+    "travel": {
+      "en": "Plan as a separate drive toward Ginigathhena and agree on the signed trailhead and return pickup.",
+      "si": "ගිනිගත්හේන දෙසට වෙනම රථ ගමනක් ලෙස සැලසුම් කර පුවරු සහිත මාවතේ ආරම්භය හා ආපසු රථයට නැඟීමට තැන තීරණය කරන්න."
+    },
+    "view": {
+      "en": "Frame the drop with the surrounding trees from the established viewing area above the pool.",
+      "si": "තටාකයට ඉහළ නියමිත නැරඹුම් ස්ථානයේ සිට ගස් අතරින් දිය ඇල්ල රාමු කරන්න."
+    },
+    "related": "laxapana-falls",
+    "photo": {
+      "source": "https://www.remotelands.com/travelogues/chasing-waterfalls-in-the-central-highlands-of-sri-lanka/",
+      "width": 1000,
+      "height": 593
+    }
+  },
+  {
+    "slug": "laxapana-falls",
+    "name": {
+      "en": "Laxapana Falls",
+      "si": "ලක්ෂපාන දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Laxapana, Nuwara Eliya District",
+      "si": "ලක්ෂපාන, නුවරඑළිය දිස්ත්‍රික්කය"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "See a long vertical drop set inside a steep gorge formed by the Maskeliya Oya.",
+      "si": "මස්කෙළිය ඔය සෑදූ තද බෑවුම් සහිත ගිරි දුර්ගයක් තුළ උසින් වැටෙන දිය ඇල්ල බලන්න."
+    },
+    "travel": {
+      "en": "Ask for the waterfall viewpoint or trail entrance by name, since the area also has a power station.",
+      "si": "ප්‍රදේශයේ විදුලි බලාගාරයක්ද ඇති නිසා දිය ඇල්ලේ නැරඹුම් ස්ථානය හෝ පාගමන් පිවිසුම නමින් විමසන්න."
+    },
+    "view": {
+      "en": "Fit the gorge rim and the white fall in a vertical frame from an established lookout.",
+      "si": "නියමිත නැරඹුම් ස්ථානයක සිට ගිරි දුර්ගයේ ඉහළ මායිම සහ සුදු දිය ධාරාව සිරස් රාමුවකට ගන්න."
+    },
+    "related": "aberdeen-falls",
+    "photo": {
+      "source": "https://www.wondersofceylon.com/laxapana-falls/",
+      "width": 1000,
+      "height": 667
+    }
+  },
+  {
+    "slug": "adams-peak",
+    "name": {
+      "en": "Sri Pada (Adam’s Peak)",
+      "si": "ශ්‍රී පාදය"
+    },
+    "area": {
+      "en": "Nallathanniya, Maskeliya",
+      "si": "නල්ලතන්නිය, මස්කෙළිය"
+    },
+    "kind": "pilgrimage",
+    "description": {
+      "en": "Plan the Nallathanniya ascent as a dedicated pilgrimage outing with a long stair climb.",
+      "si": "නල්ලතන්නියෙන් දිගු පියගැට මාර්ගයක් ඔස්සේ යන ශ්‍රී පාද වන්දනාව වෙනම ගමනක් ලෙස සැලසුම් කරන්න."
+    },
+    "travel": {
+      "en": "Drive toward Maskeliya and use the Nallathanniya trailhead. Book a local overnight base when starting before dawn.",
+      "si": "මස්කෙළිය දෙසට රථයෙන් ගොස් නල්ලතන්නිය මාර්ගාරම්භය භාවිත කරන්න. අලුයම පිටත් වන්නේ නම් අසල නවාතැනක් වෙන්කරගන්න."
+    },
+    "view": {
+      "en": "Take landscape photos from a wide resting point away from the flow of pilgrims.",
+      "si": "වන්දනාකරුවන්ගේ ගමන අවහිර නොවන පළල් විවේක ස්ථානයක සිට දර්ශන ඡායාරූප ගන්න."
+    },
+    "related": "castlereagh-reservoir",
+    "photo": {
+      "source": "https://www.333travel.nl/sri-lanka/tour/adams-peak",
+      "width": 1000,
+      "height": 667
+    }
+  },
+  {
+    "slug": "castlereagh-reservoir",
+    "name": {
+      "en": "Castlereagh Reservoir",
+      "si": "කාසල්රී ජලාශය"
+    },
+    "area": {
+      "en": "Dickoya, Hatton",
+      "si": "දික්ඔය, හැටන්"
+    },
+    "kind": "reservoir",
+    "description": {
+      "en": "Follow views across the long reservoir below the tea estates around Dickoya.",
+      "si": "දික්ඔය අවට තේ වතුවලට පහළ දිගු ජලාශයට එපිටින් පෙනෙන දර්ශන බලන්න."
+    },
+    "travel": {
+      "en": "Approach from Hatton through Dickoya and arrange a roadside stopping point with your driver.",
+      "si": "හැටන් සිට දික්ඔය හරහා ගොස් රථය නවත්වන ආරක්ෂිත මාර්ගාසන්න තැනක් රියැදුරු සමඟ තෝරන්න."
+    },
+    "view": {
+      "en": "Use a high public viewpoint to include the curving shore and hills instead of descending to the water.",
+      "si": "ජලය වෙත නොබැස උස් පොදු නැරඹුම් ස්ථානයක සිට වක්‍ර වෙරළ හා කඳු රාමු කරන්න."
+    },
+    "related": "christ-church-warleigh",
+    "photo": {
+      "source": "https://www.audleytravel.com/sri-lanka/accommodation/ceylon-tea-trails-castlereagh-bungalow",
+      "width": 1000,
+      "height": 714
+    }
+  },
+  {
+    "slug": "kotmale-dam",
+    "name": {
+      "en": "Kotmale Dam and Reservoir",
+      "si": "කොත්මලේ වේල්ල සහ ජලාශය"
+    },
+    "area": {
+      "en": "Kotmale, Central Province",
+      "si": "කොත්මලේ, මධ්‍යම පළාත"
+    },
+    "kind": "reservoir",
+    "description": {
+      "en": "See the broad valley reservoir built as part of the Mahaweli development scheme.",
+      "si": "මහවැලි සංවර්ධන ව්‍යාපෘතිය යටතේ නිම්නයේ ඉදි කළ පුළුල් ජලාශය බලන්න."
+    },
+    "travel": {
+      "en": "Navigate to the Kotmale Dam area, and choose a public viewpoint or visitor stop permitted on the day.",
+      "si": "කොත්මලේ වේල්ල ප්‍රදේශයට ගොස් එදින අවසර ඇති පොදු නැරඹුම් ස්ථානයක් තෝරන්න."
+    },
+    "view": {
+      "en": "Use a public hillside viewpoint to show how the reservoir bends through the valley.",
+      "si": "නිම්නය අතරින් ජලාශය වංගු ගන්නා හැටි පෙන්වීමට කඳු බෑවුමේ පොදු නැරඹුම් තැනක් යොදාගන්න."
+    },
+    "related": "kotmale-mahaweli-maha-seya",
+    "photo": {
+      "source": "https://www.aquadunhinda.com/attraction?kotmale+dam=&q=2",
+      "width": 1000,
+      "height": 667
+    }
+  },
+  {
+    "slug": "kotmale-mahaweli-maha-seya",
+    "name": {
+      "en": "Kotmale Mahaweli Maha Seya",
+      "si": "කොත්මලේ මහවැලි මහා සෑය"
+    },
+    "area": {
+      "en": "Kadadora, Kotmale",
+      "si": "කඩදොර, කොත්මලේ"
+    },
+    "kind": "temple",
+    "description": {
+      "en": "Take in the white stupa above the Kotmale valley and its broad paved approach.",
+      "si": "කොත්මලේ නිම්නයට ඉහළ සුදු සෑය සහ එහි පළල් ගල් අතුරන ලද පිවිසුම බලන්න."
+    },
+    "travel": {
+      "en": "Use the road signed for Mahaweli Maha Seya from the Kotmale side and ask for the main temple gate.",
+      "si": "කොත්මලේ පැත්තෙන් මහවැලි මහා සෑය පුවරු සහිත පාර ගෙන විහාරයේ ප්‍රධාන ගේට්ටුව විමසන්න."
+    },
+    "view": {
+      "en": "Photograph the curve of the dome from outside the worship flow and follow the temple’s instructions.",
+      "si": "වන්දනාකරුවන්ගේ ගමනට ඉඩ තබා සෑයේ වක්‍ර හැඩය ඡායාරූපයට ගන්න. විහාරයේ උපදෙස් පිළිපදින්න."
+    },
+    "related": "kotmale-dam",
+    "photo": {
+      "source": "https://www.airial.travel/attractions/sri-lanka/kotmale-mahaweli-maha-seya-sZtF5MLs",
+      "width": 1000,
+      "height": 753
+    }
+  },
+  {
+    "slug": "sri-bhakta-hanuman-temple",
+    "name": {
+      "en": "Sri Bhakta Hanuman Temple",
+      "si": "ශ්‍රී භක්ත හනුමාන් කෝවිල"
+    },
+    "area": {
+      "en": "Ramboda",
+      "si": "රම්බොඩ"
+    },
+    "kind": "temple",
+    "description": {
+      "en": "Visit the hillside Hanuman shrine above Ramboda and look out over the valley from the approach.",
+      "si": "රම්බොඩට ඉහළ කඳු බෑවුමේ හනුමාන් කෝවිලට ගොස් පිවිසුමෙන් නිම්නය දෙස බලන්න."
+    },
+    "travel": {
+      "en": "Leave the A5 at the signed temple turnoff and ask your driver for the temple entrance instead of the waterfall road.",
+      "si": "ඒ5 මාර්ගයෙන් කෝවිලේ පුවරුව ඇති තැනින් හැරෙන්න. දිය ඇල්ලේ පාර වෙනුවට කෝවිල් පිවිසුමට යාමට රියැදුරුට කියන්න."
+    },
+    "view": {
+      "en": "Use permitted exterior areas for the tower details and the view across the hillside.",
+      "si": "කුලුනේ විස්තර සහ කඳු බෑවුමේ දර්ශනය සඳහා අවසර ඇති පිටත ප්‍රදේශ යොදාගන්න."
+    },
+    "related": "ramboda-falls",
+    "photo": {
+      "source": "https://www.tripadvisor.com/Attraction_Review-g3595970-d5569127-Reviews-Sri_Baktha_Hanuman_Temple-Ramboda_Central_Province.html",
+      "width": 450,
+      "height": 450
+    }
+  },
+  {
+    "slug": "labookellie-tea-centre",
+    "name": {
+      "en": "Damro Labookellie Tea Centre",
+      "si": "ඩැම්රෝ ලබුකැලේ තේ මධ්‍යස්ථානය"
+    },
+    "area": {
+      "en": "Labookellie, A5",
+      "si": "ලබුකැලේ, ඒ5 මාර්ගය"
+    },
+    "kind": "tea",
+    "description": {
+      "en": "Stop at the tea centre on the Ramboda road for a close look at the estate setting and a tea break.",
+      "si": "රම්බොඩ පාරේ තේ මධ්‍යස්ථානයේ නැවතී වතු පරිසරය ළඟින් බලමින් තේ විවේකයක් ගන්න."
+    },
+    "travel": {
+      "en": "Use the signed Damro visitor entrance from the A5 and ask the desk separately about tea service and tours.",
+      "si": "ඒ5 මාර්ගයෙන් ඩැම්රෝ අමුත්තන්ගේ පිවිසුම ගෙන තේ සේවාව සහ සංචාර ගැන වෙන වෙනම කවුළුවෙන් විමසන්න."
+    },
+    "view": {
+      "en": "From the visitor area, frame the plantation contours alongside the factory buildings.",
+      "si": "අමුත්තන්ගේ ප්‍රදේශයේ සිට කර්මාන්තශාලා ගොඩනැගිලි සමඟ තේ වතු හැඩරටා රාමු කරන්න."
+    },
+    "related": "ramboda-falls",
+    "photo": {
+      "source": "https://www.findit.lk/item/damro-labookellie-tea-centre-and-tea-garden",
+      "width": 700,
+      "height": 700
+    }
+  },
+  {
+    "slug": "nanu-oya-falls",
+    "name": {
+      "en": "Nanu Oya Falls",
+      "si": "නානුඔය දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Nanu Oya",
+      "si": "නානුඔය"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "Look for the stepped cascade near Nanu Oya, a short outing from the rail transfer village.",
+      "si": "නානුඔය දුම්රිය ගම්මානය අවට කෙටි ගමනකට සුදුසු පියගැට සේ ගලා යන දිය ඇල්ල බලන්න."
+    },
+    "travel": {
+      "en": "Ask for the falls by name and check the public approach on the village side without using railway property as a shortcut.",
+      "si": "ඇල්ල නමින් විමසා ගම පැත්තේ පොදු පිවිසුම බලන්න. දුම්රිය ඉඩම කෙටි මාවතක් ලෙස භාවිත නොකරන්න."
+    },
+    "view": {
+      "en": "From an established viewing spot, frame the steps of the cascade above one another.",
+      "si": "නියමිත නැරඹුම් තැනක සිට එකකට ඉහළින් එකක් පෙනෙන ගල් තට්ටු රාමු කරන්න."
+    },
+    "related": "nanu-oya-railway-station",
+    "photo": {
+      "source": "https://www.lviasl.com/experiences/nanu-oya-waterfalls",
+      "width": 980,
+      "height": 551
+    }
+  },
+  {
+    "slug": "gartmore-falls",
+    "name": {
+      "en": "Gartmore Falls",
+      "si": "ගාට්මෝර් දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Gartmore Estate, Maskeliya",
+      "si": "ගාට්මෝර් වත්ත, මස්කෙළිය"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "Look for water spilling from the tea country into the Maussakelle reservoir landscape.",
+      "si": "තේ වතුවලින් මාවුස්සාකැලේ ජලාශය දෙසට ගලා යන දිය ඇල්ල බලන්න."
+    },
+    "travel": {
+      "en": "Approach via Maskeliya and specify Gartmore Falls. Check the estate road and designated stopping point before entering.",
+      "si": "මස්කෙළිය හරහා ගොස් ගාට්මෝර් ඇල්ල යැයි පැහැදිලි කරන්න. ඇතුළු වීමට පෙර වතු පාර සහ රථය නවත්වන ස්ථානය බලන්න."
+    },
+    "view": {
+      "en": "Choose an established viewpoint that fits both the cascade and the reservoir shore.",
+      "si": "ඇල්ල සහ ජලාශ ඉවුර දෙකම රාමු කළ හැකි නියමිත නැරඹුම් තැනක් තෝරන්න."
+    },
+    "related": "adams-peak",
+    "photo": {
+      "source": "https://www.wondersofceylon.com/gartmore-falls/",
+      "width": 759,
+      "height": 850
+    }
+  },
+  {
+    "slug": "christ-church-warleigh",
+    "name": {
+      "en": "Christ Church Warleigh",
+      "si": "වෝර්ලී ක්‍රිස්තු දේවස්ථානය"
+    },
+    "area": {
+      "en": "Warleigh, Dickoya",
+      "si": "වෝර්ලී, දික්ඔය"
+    },
+    "kind": "church",
+    "description": {
+      "en": "See the stone Anglican church set above the Castlereagh water with a small historic churchyard.",
+      "si": "කාසල්රී ජලාශයට ඉහළින් ඓතිහාසික කුඩා මිදුලක් සහිත ගල් ඇංග්ලිකන් දේවස්ථානය බලන්න."
+    },
+    "travel": {
+      "en": "Ask for Warleigh Church near Dickoya, and arrange a stop on the same road outing as Castlereagh Reservoir.",
+      "si": "දික්ඔය අසල වෝර්ලී දේවස්ථානය විමසා කාසල්රී ජලාශයට යන රථ ගමනේදීම එහි නවත්වන්න."
+    },
+    "view": {
+      "en": "If the grounds are open, photograph the stone exterior from a path and avoid framing worshippers without consent.",
+      "si": "පරිශ්‍රය විවෘත නම් පා මාවතක සිට ගල් පිටත ඡායාරූපයට ගන්න. අවසර නැතිව වන්දනාකරුවන්ගේ ඡායාරූප නොගන්න."
+    },
+    "related": "castlereagh-reservoir",
+    "photo": {
+      "source": "https://www.tripadvisor.com/Attraction_Review-g2321851-d4222980-Reviews-Christ_Church_Warleigh-Dickoya_Hatton_Central_Province.html",
+      "width": 850,
+      "height": 850
+    }
+  },
+  {
+    "slug": "gayathri-peedam",
+    "name": {
+      "en": "Gayathri Peedam",
+      "si": "ගායත්‍රි පීඩම්"
+    },
+    "area": {
+      "en": "Nuwara Eliya",
+      "si": "නුවරඑළිය"
+    },
+    "kind": "temple",
+    "description": {
+      "en": "Make a quiet stop at a Hindu place of worship within Nuwara Eliya.",
+      "si": "නුවරඑළිය නගරයේ හින්දු වන්දනා ස්ථානයක නිහඬ නැවතුමක් එක් කරන්න."
+    },
+    "travel": {
+      "en": "Ask your driver for Gayathri Peedam in town and check the gate for the visiting arrangements before stepping inside.",
+      "si": "නගරයේ ගායත්‍රි පීඩම් වෙත යාමට රියැදුරුට කියන්න. ඇතුළු වීමට පෙර ගේට්ටුවේ අමුත්තන්ට අදාළ උපදෙස් බලන්න."
+    },
+    "view": {
+      "en": "Ask before photographing the exterior or any shrine, particularly while a ceremony is in progress.",
+      "si": "විශේෂයෙන් පූජාවක් පැවැත්වෙන විට පිටත හෝ දේව මන්දිර ඡායාරූප ගැනීමට කලින් අවසර ඉල්ලන්න."
+    },
+    "related": "holy-trinity-church",
+    "photo": {
+      "source": "https://airial.travel/attractions/sri-lanka/nuwara-eliya/gayathri-peedam-poVc62ZH",
+      "width": 1000,
+      "height": 563
+    }
+  },
+  {
+    "slug": "kadiyanlena-falls",
+    "name": {
+      "en": "Kadiyanlena Falls",
+      "si": "කඩියන්ලෙන දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Kadiyanlena, Nawalapitiya–Talawakelle Road",
+      "si": "කඩියන්ලෙන, නාවලපිටිය–තලවකැලේ පාර"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "See a multi-tier cascade among the bends of the upper-country road from Nawalapitiya.",
+      "si": "නාවලපිටියෙන් කඳුකරයට යන පාරේ වංගු අතර අදියර කිහිපයකින් වැටෙන ඇල්ල බලන්න."
+    },
+    "travel": {
+      "en": "Use Kadiyanlena Falls or Kataboola Ella in navigation, then choose an off-road pull-off with your driver.",
+      "si": "සිතියමට කඩියන්ලෙන ඇල්ල හෝ කටබූලා ඇල්ල යොදා රථය නවත්වන මාර්ගයෙන් පිට තැනක් රියැදුරු සමඟ තෝරන්න."
+    },
+    "view": {
+      "en": "From a safe viewpoint, keep the separate tiers in one frame and stay clear of the road edge.",
+      "si": "ආරක්ෂිත නැරඹුම් තැනක සිට ඇල්ලේ තට්ටු එකම රාමුවකට ගන්න. මාර්ග මායිමෙන් ඈත්ව සිටින්න."
+    },
+    "related": "st-clairs-falls",
+    "photo": {
+      "source": "https://srilankaexplorers.com/kadiyanlena-falls/",
+      "width": 850,
+      "height": 850
+    }
+  },
+  {
+    "slug": "japan-peace-pagoda-walapane",
+    "name": {
+      "en": "Japan Peace Pagoda, Walapane",
+      "si": "වලපනේ ජපන් සාම චෛත්‍යය"
+    },
+    "area": {
+      "en": "Walapane",
+      "si": "වලපනේ"
+    },
+    "kind": "temple",
+    "description": {
+      "en": "Visit the white hilltop stupa outside Walapane for a quiet pause above the surrounding valleys.",
+      "si": "අවට නිම්නවලට ඉහළ නිහඬ නැවතුමකට වලපනෙන් පිටත කඳු මුදුනේ සුදු චෛත්‍යය බලන්න."
+    },
+    "travel": {
+      "en": "Use the Walapane place name with Japan Peace Pagoda to choose the correct town before turning up the hill road.",
+      "si": "කඳු පාරට හැරීමට පෙර ජපන් සාම චෛත්‍යය සමඟ වලපනේ නම යොදා නිවැරදි ස්ථානය තෝරන්න."
+    },
+    "view": {
+      "en": "From the permitted approach, frame the white dome with the hillside as the background.",
+      "si": "අවසර ඇති පිවිසුමෙන් කඳු බෑවුම පසුබිමට තබා සුදු චෛත්‍ය ගර්භය රාමු කරන්න."
+    },
+    "related": "moon-plains",
+    "photo": {
+      "source": "https://unsplash.com/photos/a-white-building-with-a-statue-of-a-lion-in-front-of-a-mountain-BnFBGnReDSA",
+      "width": 1000,
+      "height": 667
+    }
+  },
+  {
+    "slug": "great-western-railway-station",
+    "name": {
+      "en": "Great Western Railway Station",
+      "si": "ග්‍රේට් වෙස්ටර්න් දුම්රිය ස්ථානය"
+    },
+    "area": {
+      "en": "Great Western, near Talawakelle",
+      "si": "තලවකැලේ අසල ග්‍රේට් වෙස්ටර්න්"
+    },
+    "kind": "station",
+    "description": {
+      "en": "Stop at a working Main Line station in the tea country beneath Great Western mountain.",
+      "si": "ග්‍රේට් වෙස්ටර්න් කන්දට පහළ තේ වතු අතර ප්‍රධාන මාර්ගයේ ක්‍රියාත්මක දුම්රිය ස්ථානය බලන්න."
+    },
+    "travel": {
+      "en": "Check which services stop at Great Western. Set the station itself as your road destination if travelling by car.",
+      "si": "ග්‍රේට් වෙස්ටර්න්හි නවත්වන දුම්රිය බලන්න. රථයෙන් ගියොත් ගමනාන්තය ලෙස දුම්රිය ස්ථානය තෝරන්න."
+    },
+    "view": {
+      "en": "From the passenger platform, fit the sign, track curve and mountain backdrop in one frame.",
+      "si": "මගී වේදිකාවේ සිට පුවරුව, දුම්රිය පීලි වංගුව සහ කඳු පසුබිම එකම රාමුවකට ගන්න."
+    },
+    "related": "nanu-oya-railway-station",
+    "photo": {
+      "source": "https://edibleroadtrip.com/blog/2015/10/6/the-tea-train",
+      "width": 1000,
+      "height": 666
+    }
+  },
+  {
+    "slug": "st-xaviers-church",
+    "name": {
+      "en": "St. Xavier's Church",
+      "si": "ශාන්ත ෆ්‍රැන්සිස් සේවියර් දේවස්ථානය"
+    },
+    "area": {
+      "en": "Nuwara Eliya",
+      "si": "නුවරඑළිය"
+    },
+    "kind": "church",
+    "description": {
+      "en": "Include a short visit to this Roman Catholic church in a town-centre architecture walk.",
+      "si": "නගර මධ්‍යයේ ගොඩනැගිලි බලන පාගමනකට මෙම රෝමානු කතෝලික දේවස්ථානය එක් කරන්න."
+    },
+    "travel": {
+      "en": "Search for St. Xavier’s Church in Nuwara Eliya and use the public approach from the town streets.",
+      "si": "නුවරඑළිය ශාන්ත සේවියර් දේවස්ථානය සොයා නගර වීදිවලින් පොදු පිවිසුම භාවිත කරන්න."
+    },
+    "view": {
+      "en": "Use an unobstructed spot outside the entrance and avoid shooting during worship.",
+      "si": "පිවිසුම අවහිර නොවන පිටත තැනක සිට ඡායාරූප ගන්න. දේව මෙහෙය අතරතුර ඡායාරූප ගැනීමෙන් වළකින්න."
+    },
+    "related": "holy-trinity-church",
+    "photo": {
+      "source": "https://www.timeout.com/sri-lanka/attractions/st-xaviers-church",
+      "width": 630,
+      "height": 472
+    }
+  },
+  {
+    "slug": "harasbadda-mini-worlds-end",
+    "name": {
+      "en": "Harasbadda Mini World's End",
+      "si": "හරස්බැද්ද පුංචි ලෝකාන්තය"
+    },
+    "area": {
+      "en": "Harasbadda, Walapane",
+      "si": "හරස්බැද්ද, වලපනේ"
+    },
+    "kind": "hill",
+    "description": {
+      "en": "Visit a Walapane-side viewpoint with open views across deep valleys.",
+      "si": "ගැඹුරු නිම්න හරහා විවෘත දර්ශන ඇති වලපනේ පැත්තේ නැරඹුම් ස්ථානය වෙත යන්න."
+    },
+    "travel": {
+      "en": "Specify Harasbadda when navigating and arrange the last road stretch with a driver familiar with the area.",
+      "si": "සිතියමේ හරස්බැද්ද නම භාවිත කර අවසන් මාර්ග කොටස ප්‍රදේශය දන්නා රියැදුරෙකු සමඟ සැලසුම් කරන්න."
+    },
+    "view": {
+      "en": "Photograph the layered ridges from well back along the established lookout.",
+      "si": "නියමිත නැරඹුම් තැනේ මායිමෙන් හොඳින් පසුපසට වී කඳු වැටි තට්ටු ඡායාරූපයට ගන්න."
+    },
+    "related": "japan-peace-pagoda-walapane",
+    "photo": {
+      "source": "https://www.tripadvisor.es/Attraction_Review-g7253184-d23063272-Reviews-Harasbedda_Mini_World_s_End-Walapane_Central_Province.html",
+      "width": 921,
+      "height": 600
+    }
+  },
+  {
+    "slug": "glassaugh-falls",
+    "name": {
+      "en": "Glassaugh Falls",
+      "si": "ග්ලාසෝ දිය ඇල්ල"
+    },
+    "area": {
+      "en": "Glassaugh Estate, Nanu Oya",
+      "si": "ග්ලාසෝ වත්ත, නානුඔය"
+    },
+    "kind": "waterfall",
+    "description": {
+      "en": "Find the estate-side drop distinct from nearby Nanu Oya Falls.",
+      "si": "අසල නානුඔය ඇල්ලෙන් වෙනස් ග්ලාසෝ වත්ත පැත්තේ දිය ඇල්ල හඳුනාගන්න."
+    },
+    "travel": {
+      "en": "Ask for Glassaugh Estate near Nanu Oya and check which approach is open before using estate roads.",
+      "si": "නානුඔය අසල ග්ලාසෝ වත්ත විමසා වතු පාරකට පිවිසීමට පෙර විවෘත ප්‍රවේශය දැනගන්න."
+    },
+    "view": {
+      "en": "Use a permitted dry stopping point to frame the cascade without descending to the rocks.",
+      "si": "ගල් මතට නොබැස අවසර ඇති වියළි නවතුමක සිට ඇල්ල රාමු කරන්න."
+    },
+    "related": "nanu-oya-falls",
+    "photo": {
+      "source": "https://lankalogbook.com/sri-lanka-highland-waterfall-circuit-18-falls/",
+      "width": 685,
+      "height": 850
+    }
+  }
+]

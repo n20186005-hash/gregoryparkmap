@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -20,6 +21,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="si">
       <h1>පේද්‍රෝ තේ වත්ත, නුවරඑළිය</h1>
       <p>Kelani Valley Plantations පේද්‍රෝ වත්ත නුවරඑළිය ප්‍රදේශයේ තම වතු අතර ලැයිස්තුගත කරයි. මධ්‍යම පළාත් සංචාරක දෙපාර්තමේන්තුවේ ගමන් සැලැස්ම කර්මාන්තශාලා නැරඹීම, තේ දළු නෙළීම සහ තේ රස බැලීම සඳහන් කරයි. ඔබ යන දිනයට එම වැඩසටහන් තිබේද, විවෘත වේලාව, ගාස්තුව සහ වෙන්කරවා ගැනීමේ ක්‍රමය කලින් තහවුරු කරන්න.</p>
+      <ExistingNearbyFacts slug="pedro-tea-estate" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>
       <details><summary>ගමන සඳහා සිතියමේ සෙවිය යුත්තේ කුමක්ද?</summary><p>Nuwara Eliya හි Pedro Tea Factory සොයන්න. Pekoe Trail හි 22 වැනි අදියර පිටුව කර්මාන්තශාලාව මාර්ගයේ අග ස්ථානයක් ලෙස දක්වයි. වත්තේ සේවා මාර්ග වෙනුවට අමුත්තන්ගේ පිවිසුම තහවුරු කරගන්න.</p></details>
       <details><summary>කර්මාන්තශාලාවේදී ඉගෙන ගත හැක්කේ මොනවාද?</summary><p>සංචාරක දෙපාර්තමේන්තුව තේ නිෂ්පාදනය හඳුන්වා දෙන සංචාරයක් සඳහන් කරයි. තේ කොළ මැලවීම, රෝල් කිරීම, ඔක්සිකරණය සහ වියළීම ගැන මඟ පෙන්වන්නාගෙන් අසන්න. යන්ත්‍ර ක්‍රියාත්මක වන බවට සහතිකයක් නැත.</p></details>
@@ -31,6 +33,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="en">
       <h2>Pedro Tea Estate, Nuwara Eliya</h2>
       <p>Kelani Valley Plantations lists Pedro among its Nuwara Eliya estates. The Central Province Tourism Department describes a factory visit, tea picking and tea tasting in its regional itinerary. Confirm which activities are available on your date, along with operating hours, the price and how to book.</p>
+      <ExistingNearbyFacts slug="pedro-tea-estate" language="en" />
       <h2>Frequently asked questions</h2>
       <details><summary>What should I look for on the map?</summary><p>Search for Pedro Tea Factory in Nuwara Eliya. The Pekoe Trail’s Stage 22 page identifies the factory as one end of the stage. Confirm the visitor entrance before using estate service roads.</p></details>
       <details><summary>What can I learn on a factory visit?</summary><p>The tourism department describes a tour about tea production. Ask the guide about withering, rolling, oxidation and drying, and which stages can be seen that day. Machinery may not be running during your visit.</p></details>

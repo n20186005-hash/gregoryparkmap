@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -20,6 +21,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="si">
       <h1>නවසීලන්ත ගොවිපළ, පට්ටිපොළ</h1>
       <p>නුවරඑළියෙන් හෝර්ටන් තැන්න දෙසට යන මාර්ගයේ, නගරයෙන් කිලෝමීටර් 17ක් පමණ දුරින් පට්ටිපොළ නවසීලන්ත ගොවිපළ පිහිටා ඇත. මෙහි අමුත්තන්ට කිරි ගොවිපළක දෛනික කටයුතු ගැන දැනගැනීමට හැකිය.</p>
+      <ExistingNearbyFacts slug="new-zealand-farm-pattipola" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>
       <details><summary>සිතියමේ සෙවිය යුත්තේ කුමන නමද?</summary><p>New Zealand Farm, Pattipola යන නම සොයන්න. ලංකා මිල්ක් ෆුඩ්ස් සමූහය අඹේවෙල ගොවිපළ සහ පට්ටිපොළ ගොවිපළ වෙන වෙනම ලැයිස්තුගත කරයි. ඔබ යන දිනයේ අමුත්තන් සඳහා භාවිත කරන පිවිසුම පිටත් වීමට පෙර තහවුරු කරගන්න.</p></details>
       <details><summary>ගොවිපළ විවෘත වන්නේ කීයටද?</summary><p>සමූහයේ පට්ටිපොළ පිටුවේ දිනපතා පෙ.ව. 8 සිට ප.ව. 6 දක්වා නරඹන්නන් පිළිගන්නා බව දක්වයි. අවසන් ඇතුළත් කිරීමේ වේලාව සඳහන් කර නැති නිසා පස්වරුවේ යනවා නම් එය කලින් තහවුරු කරගන්න.</p></details>
@@ -31,6 +33,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="en">
       <h2>New Zealand Farm, Pattipola</h2>
       <p>Pattipola’s New Zealand Farm is a working dairy about 17 km from Nuwara Eliya on the road towards Horton Plains. The farm’s visitor programme introduces how milk is produced.</p>
+      <ExistingNearbyFacts slug="new-zealand-farm-pattipola" language="en" />
       <h3>Frequently asked questions</h3>
       <details><summary>Which farm should I navigate to?</summary><p>Search for <strong>New Zealand Farm, Pattipola</strong>. Lanka Milk Foods lists its Ambewela and Pattipola farms separately. Confirm the visitor entrance for your date before setting out.</p></details>
       <details><summary>When is the farm open?</summary><p>The operator lists daily visitor hours of <strong>8 a.m. to 6 p.m.</strong> It gives no last-admission time. Confirm that separately if planning an afternoon visit.</p></details>

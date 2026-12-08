@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -20,6 +21,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'GolfCourse', '@id':
     <section lang="si">
       <h1>නුවරඑළිය ගොල්ෆ් සමාජය</h1>
       <p>නුවරඑළිය නගරයේ පිහිටි මෙම ගොල්ෆ් පිටියේ අමුත්තන්ටත් ක්‍රීඩා කළ හැකිය. ගමන සැලසුම් කිරීමට පෙර ආරම්භක වේලාව වෙන් කරගෙන ඔබේ හැන්ඩිකැප් සහතිකය සූදානම් කරගන්න.</p>
+      <ExistingNearbyFacts slug="nuwara-eliya-golf-club" language="si" />
       <p><a href="https://www.nuwaraeliyagolfclub.com/reservation">නිල වෙන්කිරීම් පෝරමය</a></p>
       <h2>නිතර අසන ප්‍රශ්න</h2>
       <details><summary>සාමාජිකත්වයක් නැතිව ක්‍රීඩා කළ හැකිද?</summary><p>ඔව්. සාමාජිකයකුගේ ආරාධිත අමුත්තකු ලෙස හඳුන්වා නොදෙන්නේ නම්, පැමිණීමට පෙර ක්‍රීඩාව ආරම්භ කරන වේලාවක් වෙන් කරගන්න. ක්‍රීඩා කරන අමුත්තන්ගෙන් හැන්ඩිකැප් සහතිකයක් ඉල්ලයි.</p></details>
@@ -32,6 +34,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'GolfCourse', '@id':
     <section lang="en">
       <h2>Nuwara Eliya Golf Club</h2>
       <p>Visitors can book a round at this course in Nuwara Eliya town. Secure a tee time and have your handicap certificate ready before you plan your arrival.</p>
+      <ExistingNearbyFacts slug="nuwara-eliya-golf-club" language="en" />
       <p><a href="https://www.nuwaraeliyagolfclub.com/reservation">Official reservation form</a></p>
       <h3>Frequently asked questions</h3>
       <details><summary>Can I play without being a member?</summary><p>Yes. Unless a member personally introduces you as their guest, reserve a tee time before arrival. The club requires handicap certificates from visiting golfers.</p></details>

@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -20,6 +21,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="si">
       <h1>වික්ටෝරියා උද්‍යානය, නුවරඑළිය</h1>
       <p>නුවරඑළිය නගර මධ්‍යයේ පිහිටි වික්ටෝරියා උද්‍යානය මල් පාත්ති, තණබිම් සහ ගස් අතර ඇවිදීමට සුදුසු නගර උද්‍යානයකි. මධ්‍යම පළාත් සංචාරක දෙපාර්තමේන්තුව මාර්තු සහ අප්‍රේල් මාසවල මල් පිපීමත්, දේශීය හා සංක්‍රමණික පක්ෂීන් දැකිය හැකි බවත් සඳහන් කරයි. මල් සහ පක්ෂීන් දැකීම දිනෙන් දින වෙනස් විය හැක.</p>
+      <ExistingNearbyFacts slug="victoria-park-nuwara-eliya" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>
       <details><summary>වික්ටෝරියා උද්‍යානය සහ Gregory Park එකම තැනද?</summary><p>දෙක වෙනම ස්ථාන වේ. නගර මධ්‍යයේ මල් උයනක ඇවිදීමට වික්ටෝරියා උද්‍යානය තෝරන්න. වැව අසල සංචාරයක් සඳහා Gregory Park සලකන්න.</p></details>
       <details><summary>නගරයේ සිට එහි යන්නේ කෙසේද?</summary><p>නුවරඑළිය නගර මධ්‍යයේ Victoria Park සොයන්න. <a href="https://www.waze.com/live-map/directions/lk/cp/nuwara-eliya/victoria-park-entrance?to=place.ChIJtUg8q1OA4zoRebnO2v7bRQw">Uda Pussellawa Road සිතියම් ලකුණ</a> පැමිණීම සැලසුම් කිරීමට උපකාරී වේ. එදින භාවිත කරන පිවිසුම සහ ටිකට් කවුන්ටරය නගර සභාවෙන් තහවුරු කරගන්න.</p></details>
@@ -31,6 +33,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="en">
       <h2>Victoria Park, Nuwara Eliya</h2>
       <p>Victoria Park is a town-centre garden with flower beds, lawns and trees. The Central Province Tourism Department highlights the flower displays in March and April and describes the park as a place to watch both local and migratory birds. Blooms and wildlife sightings vary.</p>
+      <ExistingNearbyFacts slug="victoria-park-nuwara-eliya" language="en" />
       <h2>Frequently asked questions</h2>
       <details><summary>Is Victoria Park the same place as Gregory Park?</summary><p>They are separate destinations. Choose Victoria Park for a garden walk in town and Gregory Park for time beside the lake.</p></details>
       <details><summary>How do I find it from town?</summary><p>Look for Victoria Park in central Nuwara Eliya. The <a href="https://www.waze.com/live-map/directions/lk/cp/nuwara-eliya/victoria-park-entrance?to=place.ChIJtUg8q1OA4zoRebnO2v7bRQw">Uda Pussellawa Road map listing</a> is an approach reference. Check with the council which entrance and ticket counter are serving visitors on your date.</p></details>

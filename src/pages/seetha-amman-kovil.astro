@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -20,6 +21,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="si">
       <h1>සීතා අම්මාන් කෝවිල, සීතා එළිය</h1>
       <p>සීතා එළියේ පිහිටි මෙම හින්දු කෝවිල නුවරඑළිය–වැලිමඩ මාර්ගයේ ඇත. මධ්‍යම පළාත් සංචාරක දෙපාර්තමේන්තුව එය නුවරඑළිය නගරයේ සිට කිලෝමීටර පහක් පමණ දුරින් දක්වයි. මෙය වන්දනා ස්ථානයකි. පැමිණෙන දිනයේ අමුත්තන්ට විවෘත කොටස් සහ වේලාවන් කලින් තහවුරු කරන්න.</p>
+      <ExistingNearbyFacts slug="seetha-amman-kovil" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>
       <details><summary>ගමන සැලසුම් කිරීමට සිතියමේ සෙවිය යුත්තේ කුමක්ද?</summary><p>Seetha Amman Kovil, Seetha Eliya ලෙස සොයන්න. <a href="https://www.nuwaraeliyadist.lk/en/places">දිස්ත්‍රික් ලේකම් කාර්යාලයේ සිතියම් සබැඳිය</a> කෝවිල හඳුනාගැනීමට උපකාරී වේ. එය නිශ්චිත ඇතුළුවීමේ දොරටුවක් ලෙස නොසලකන්න.</p></details>
       <details><summary>මෙය හක්ගල උද්භිද උද්‍යානයේ කොටසක්ද?</summary><p>දෙක වෙනම ස්ථානයි. නගරයෙන් හක්ගල දෙසට යන ගමනේදී කෝවිල වෙනම නැවතුමක් ලෙස සැලසුම් කළ හැකිය.</p></details>
@@ -31,6 +33,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="en">
       <h2>Seetha Amman Kovil, Seetha Eliya</h2>
       <p>This Hindu temple stands at Seetha Eliya on the Nuwara Eliya–Welimada road. The Central Province Tourism Department places it about five kilometres from Nuwara Eliya town. It is a place of worship. Check which areas and hours are available to visitors on your date.</p>
+      <ExistingNearbyFacts slug="seetha-amman-kovil" language="en" />
       <h2>Frequently asked questions</h2>
       <details><summary>What should I search for on the map?</summary><p>Search for Seetha Amman Kovil, Seetha Eliya. The <a href="https://www.nuwaraeliyadist.lk/en/places">District Secretariat’s map listing</a> locates the temple. It does not identify a verified visitor gate.</p></details>
       <details><summary>Is it part of Hakgala Botanic Gardens?</summary><p>They are separate destinations. The temple can be a separate stop on the road out of town toward Hakgala.</p></details>

@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -20,6 +21,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="si">
       <h1>හෝර්ටන් තැන්න ජාතික උද්‍යානය</h1>
       <p>නරඹන්නන්ගේ මධ්‍යස්ථානයෙන් ආරම්භ වන හෝර්ටන් තැන්නේ ප්‍රධාන වට මාර්ගය තණබිම් සහ කඳුකර වනාන්තර හරහා ලෝකාන්තය සහ බේකර්ස් ඇල්ල වෙත ගෙන යයි.</p>
+      <ExistingNearbyFacts slug="horton-plains-national-park" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>
       <details><summary>නුවරඑළියෙන් යන විට කුමන පිවිසුම භාවිත කළ හැකිද?</summary><p>නුවරඑළියෙන් පැමිණෙන විට පට්ටිපොළ පිවිසුම සැලසුම් කරන්න. වනජීවී දෙපාර්තමේන්තුව ඔහිය පිවිසුම ද ලැයිස්තුගත කරයි. ඔබ යන දිනයේ විවෘත පිවිසුම කලින් තහවුරු කරගන්න. පාගමන ආරම්භ වන්නේ නරඹන්නන්ගේ මධ්‍යස්ථානයෙනි.</p></details>
       <details><summary>දිවා සංචාරයට බලපත්‍රය ලබාගන්නේ කොහොමද?</summary><p>දිවා සංචාරයට අවසර පත්‍රයක් අවශ්‍යයි. ඔබ යන දිනයට අදාළ ගාස්තුව සහ බලපත්‍රය ලබාගන්නා ක්‍රමය <a href="https://www.dwc.gov.lk/?p=643">වනජීවී සංරක්ෂණ දෙපාර්තමේන්තුවේ</a> නිල දුරකථනයෙන් අසන්න. ගෙවීමේ රිසිට්පත පිවිසුමේදී පෙන්වීමට තබාගන්න.</p></details>
@@ -31,6 +33,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="en">
       <h2>Horton Plains National Park</h2>
       <p>The main circuit starts at the visitor centre and crosses highland grassland and forest on the way to World’s End and Baker’s Falls.</p>
+      <ExistingNearbyFacts slug="horton-plains-national-park" language="en" />
       <h3>Frequently asked questions</h3>
       <details><summary>Which entrance should I use from Nuwara Eliya?</summary><p>Plan to approach through Pattipola from Nuwara Eliya. The Department of Wildlife Conservation also lists an Ohiya entrance. Confirm which gate is open for day visits on your date. The walk itself starts at the visitor centre.</p></details>
       <details><summary>How do I get a day-visitor permit?</summary><p>Day visits require a permit. Use the <a href="https://www.dwc.gov.lk/?p=643">Department of Wildlife Conservation contact details</a> to confirm how to get one and what it costs for your date. Keep the receipt to show at the entrance.</p></details>

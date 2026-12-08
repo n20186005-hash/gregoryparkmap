@@ -1,0 +1,17 @@
+---
+import { ratings } from '../data/nearby-ratings';
+
+interface Props {
+  slug: string;
+  language: 'si' | 'en';
+}
+
+const { slug, language } = Astro.props;
+const rating = ratings[slug];
+const si = language === 'si';
+---
+{rating && <p>
+  <strong>{rating.value.toFixed(1)}/5</strong> ({rating.count.toLocaleString('en-LK')} {si ? 'ඇගයීම්' : 'reviews'})
+  · <a href={rating.source} lang="en">Google Travel</a>
+  · {si ? 'බැලූ දිනය' : 'Consulted'} <time datetime="2026-12-08">{si ? '2026 දෙසැම්බර් 8' : '8 December 2026'}</time>
+</p>}

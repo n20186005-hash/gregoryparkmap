@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -20,6 +21,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="si">
       <h1>ගැල්වේස් ලෑන්ඩ් ජාතික වනෝද්‍යානය</h1>
       <p>නුවරඑළිය නගර සීමාව තුළ පිහිටි මෙම ජාතික වනෝද්‍යානය කඳුකර වනාන්තරයක් සහ පක්ෂීන් නිරීක්ෂණය කිරීමට සුදුසු ස්ථානයකි. ශ්‍රී ලංකාවේ වනජීවී හා වන සම්පත් සංරක්ෂණ අමාත්‍යාංශයේ ප්‍රකාශනයේ 103 වැනි පිටුව නුවරඑළිය ආර්ථික මධ්‍යස්ථානය අසලින්, එහි Galvez Road ලෙස සඳහන් මාර්ගයේ කිලෝමීටරයක් පමණ ගමන් කර පිවිසුමට ළඟා විය හැකි බව විස්තර කරයි. එම විස්තරය මාර්ගය සැලසුම් කිරීමට භාවිත කරන්න. ගමනට පෙර එදින භාවිත කරන පිවිසුම සහ ටිකට් කවුන්ටරය වනජීවී සංරක්ෂණ දෙපාර්තමේන්තුවෙන් අසන්න.</p>
+      <ExistingNearbyFacts slug="galways-land-national-park" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>
       <details><summary>සිතියමේ ලකුණෙන් ටිකට් කවුන්ටරය සොයාගත හැකිද?</summary><p>දිස්ත්‍රික් ලේකම් කාර්යාලයේ සිතියම් සබැඳියෙන් වනෝද්‍යානය හඳුනාගත හැක. ටිකට් කවුන්ටරයට යන මාර්ගය කාර්ය මණ්ඩලයෙන් තහවුරු කරගන්න.</p></details>
       <details><summary>ගමන සැලසුම් කරද්දී කුමන වේලාවන් අසන්නද?</summary><p>පැමිණෙන දිනයේ විවෘත වේලාව, අවසන් ඇතුළත් කිරීමේ වේලාව සහ වැසෙන වේලාව වෙන වෙනම අසන්න.</p></details>
@@ -31,6 +33,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
     <section lang="en">
       <h2>Galway’s Land National Park, Nuwara Eliya</h2>
       <p>This national park protects montane forest within Nuwara Eliya and is a place to look for birds on foot. The Ministry of Wildlife and Forest Resources Conservation’s publication describes an approach from near the Nuwara Eliya Economic Center, continuing about a kilometre along the road it calls Galvez Road. Use that description to plan your approach, and ask the Department of Wildlife Conservation which entrance and ticket counter serve visitors on your date.</p>
+      <ExistingNearbyFacts slug="galways-land-national-park" language="en" />
       <h2>Frequently asked questions</h2>
       <details><summary>Will the map pin take me to the ticket counter?</summary><p>The district’s map identifies the national park. Confirm directions to the ticket counter with park staff.</p></details>
       <details><summary>Which times should I check before leaving?</summary><p>Ask separately for opening time, last admission and closing on your visit date.</p></details>

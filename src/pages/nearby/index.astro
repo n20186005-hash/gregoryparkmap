@@ -1,0 +1,21 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+import { nearbyDirectory } from '../../data/nearby-places';
+
+const title = 'Places to Visit Near Gregory Park | Nuwara Eliya';
+const description = 'Explore waterfalls, highland viewpoints, railway stations and historic sites around Gregory Park and Nuwara Eliya.';
+---
+<Layout {title} {description} canonicalPath="/nearby/" ogTitle={title} ogDescription={description} entitySchema={false} geographicMeta={false}>
+  <SiteHeader linkPrefix="/" />
+  <main class="section-pad">
+    <h1>ග්‍රෙගරි උද්‍යානය අසල ස්ථාන <span lang="en">· Places near Gregory Park</span></h1>
+    <p>නුවරඑළිය නගරයේ සහ අවට කඳුකරයේ දිය ඇලි, දුම්රිය ස්ථාන සහ ඓතිහාසික තැන් තෝරාගන්න.</p>
+    <p lang="en">Choose a town stop or plan a longer outing to a highland waterfall, heritage site or railway station.</p>
+    <ul>
+      {nearbyDirectory.map(({ name, url }) => <li><a href={url}>{name.si} <span lang="en">· {name.en}</span></a></li>)}
+    </ul>
+  </main>
+  <SiteFooter linkPrefix="/" />
+</Layout>

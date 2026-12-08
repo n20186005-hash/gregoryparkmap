@@ -1,0 +1,30 @@
+---
+import NearbyRating from './NearbyRating.astro';
+import { existingNearby, placeMap } from '../data/existing-nearby';
+
+interface Props {
+  slug: string;
+  language: 'si' | 'en';
+}
+
+const { slug, language } = Astro.props;
+const place = existingNearby.find(([id]) => id === slug);
+if (!place) throw new Error('Missing visitor facts for ' + slug);
+const [, name, , area, areaSi, manager, managerSi, source, travel, travelSi] = place;
+const si = language === 'si';
+const map = placeMap(name, area);
+---
+<section aria-label={si ? 'මූලික තොරතුරු' : 'Visitor information'}>
+  <h2>{si ? 'මූලික තොරතුරු' : 'Visitor information'}</h2>
+  <dl>
+    <dt>{si ? 'ලිපිනය සහ ප්‍රදේශය' : 'Address and area'}</dt>
+    <dd>{si ? areaSi : area}</dd>
+    {manager && <><dt>{si ? 'කළමනාකරණය' : 'Management'}</dt><dd><a href={source}>{si ? managerSi : manager}</a></dd></>}
+  </dl>
+  <h2>{si ? 'පැමිණෙන ආකාරය' : 'Getting there'}</h2>
+  <p>{si ? travelSi : travel}</p>
+  <p><a href={map}>{si ? 'Google සිතියමේ දිශා බලන්න' : 'Get directions in Google Maps'}</a></p>
+  <h2>{si ? 'නරඹන්නන්ගේ ඇගයීම්' : 'Visitor reviews'}</h2>
+  <NearbyRating {slug} {language} />
+  <p><a href={map}>{si ? 'Google සිතියමේ මෙම ස්ථානයේ ඇගයීම් බලන්න' : 'Read reviews for this place on Google Maps'}</a></p>
+</section>
