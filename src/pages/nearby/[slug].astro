@@ -2,11 +2,13 @@
 import Layout from '../../layouts/Layout.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
+import NearbyAbout from '../../components/NearbyAbout.astro';
 import NearbyRating from '../../components/NearbyRating.astro';
 import NearbyVisitorGuide from '../../components/NearbyVisitorGuide.astro';
 import { siteUrl } from '../../data/attraction';
 import { nearby, openingFor } from '../../data/nearby-places';
-import { placeMap } from '../../data/existing-nearby';
+import { extraPhotos } from '../../data/nearby-gallery';
+import { destinationFor } from '../../data/nearby-editorial';
 
 const place = nearby.find(({ slug }) => slug === Astro.params.slug);
 if (!place) return Astro.rewrite('/404');
@@ -16,7 +18,10 @@ const pageUrl = new URL(canonicalPath, base).href;
 const title = place.name.en + ' | Nuwara Eliya Travel Guide';
 const description = place.description.en + ' Plan your visit from Gregory Park.';
 const image = '/images/nearby/' + place.slug + '.webp';
-const map = placeMap(place.name.en, place.area.en);
+const gallery = extraPhotos[place.slug] ?? [];
+const destination = destinationFor(place);
+const map = 'https://www.google.com/maps/search/?' + new URLSearchParams({ api: '1', query: destination });
+const directions = 'https://www.google.com/maps/dir/?' + new URLSearchParams({ api: '1', origin: 'Gregory Park, Nuwara Eliya, Sri Lanka', destination });
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'TouristAttraction',
@@ -25,7 +30,7 @@ const schema = {
   name: place.name.en,
   alternateName: place.name.si,
   description: place.description.en,
-  image: new URL(image, base).href,
+  image: [image, ...gallery.map(({ file }) => '/images/nearby/' + file)].map((path) => new URL(path, base).href),
   hasMap: map,
   address: { '@type': 'PostalAddress', addressLocality: place.area.en, addressCountry: 'LK' },
 };
@@ -44,18 +49,30 @@ const schema = {
       <NearbyRating slug={place.slug} language="si" />
       <p>{openingFor(place, 'si')}</p>
       <p lang="en">{openingFor(place, 'en')}</p>
-      <p><a href={map}>සිතියම <span lang="en">· Map and reviews</span></a></p>
+      <p><a href={map}>සිතියම <span lang="en">· Find {place.name.en} on Google Maps</span></a></p>
       <p><a href="#english" lang="en">Read in English</a> · <a href="#sinhala">සිංහලෙන් කියවන්න</a></p>
     </header>
+    <NearbyAbout {place} language="si" />
     <figure style="max-width: 900px; margin: 0 0 1.5rem;">
       <img src={image} width={place.photo.width} height={place.photo.height} style="max-width: 100%; height: auto;" alt={place.name.si + ' · ' + place.name.en} />
       <figcaption><a href={place.photo.source}>ඡායාරූප මූලාශ්‍රය <span lang="en">· Photo source</span></a></figcaption>
     </figure>
-    <section id="sinhala" lang="si" aria-label="සිංහල ගමන් මාර්ගෝපදේශය">
-      <NearbyVisitorGuide {place} {map} language="si" />
+    <section lang="si" aria-label="සිංහල ගමන් මාර්ගෝපදේශය">
+      <NearbyVisitorGuide {place} {map} {directions} language="si" />
     </section>
-    <section id="english" lang="en" aria-label="English visitor guide">
-      <NearbyVisitorGuide {place} {map} language="en" />
+    {gallery.length > 0 && (
+      <section class="guide-block" aria-labelledby="photo-gallery">
+        <h2 id="photo-gallery">ස්ථානයේ ඡායාරූප <span lang="en">· On-site photos</span></h2>
+        {gallery.map((photo) => <figure style="max-width: 900px; margin: 0 0 1.5rem;">
+          <img src={'/images/nearby/' + photo.file} width={photo.width} height={photo.height}
+            style="max-width: 100%; height: auto;" loading="lazy" alt={photo.si + ' · ' + photo.en} />
+          <figcaption>{photo.si} <span lang="en">· {photo.en} · <a href={photo.source}>{photo.author} / Wikimedia Commons</a></span></figcaption>
+        </figure>)}
+      </section>
+    )}
+    <NearbyAbout {place} language="en" />
+    <section lang="en" aria-label="English visitor guide">
+      <NearbyVisitorGuide {place} {map} {directions} language="en" />
     </section>
     <p><a href="/nearby/">අසල ස්ථාන සියල්ල <span lang="en">· All nearby guides</span></a></p>
   </main>

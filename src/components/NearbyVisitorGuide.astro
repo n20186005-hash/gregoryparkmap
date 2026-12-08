@@ -1,19 +1,21 @@
 ---
 import NearbyRouteLinks from './NearbyRouteLinks.astro';
 import NearbyRating from './NearbyRating.astro';
-import { nearby, nearbyDirectory, managementFor, openingFor, referenceFor, visitFor } from '../data/nearby-places';
+import { editorialFor } from '../data/nearby-editorial';
+import { nearby, nearbyDirectory, openingFor, referenceFor, visitFor } from '../data/nearby-places';
 
 interface Props {
   place: (typeof nearby)[number];
   map: string;
+  directions: string;
   language: 'si' | 'en';
 }
 
-const { place, map, language } = Astro.props;
+const { place, map, directions, language } = Astro.props;
 const si = language === 'si';
 const guide = visitFor(place.kind)[language];
 const area = place.area[language];
-const manager = managementFor(place);
+const editorial = editorialFor(place);
 const companion = nearbyDirectory.find(({ slug }) => slug === place.related);
 const source = referenceFor(place);
 const lodging = ['pilgrimage', 'reservoir'].includes(place.kind) || ['aberdeen-falls', 'laxapana-falls', 'gartmore-falls', 'christ-church-warleigh'].includes(place.slug)
@@ -21,9 +23,6 @@ const lodging = ['pilgrimage', 'reservoir'].includes(place.kind) || ['aberdeen-f
   : { en: 'Stay in central Nuwara Eliya for an early departure, or near Gregory Lake if you want a lakeside walk after returning. Book your pickup around the stop you are visiting first.', si: 'උදෑසන පිටත් වීමට නුවරඑළිය මධ්‍යයේ නවතින්න. ආපසු පැමිණ වැව අසල ඇවිදින්න කැමති නම් ග්‍රෙගරි වැව අසල නවාතැන් තෝරන්න. පළමු නැවතුම අනුව රථය වෙන්කරගන්න.' };
 ---
 <div class="guide-block">
-  <h2>{si ? 'මෙම ස්ථානය ගැන' : 'About this place'}</h2>
-  <p>{place.description[language]}</p>
-  {manager && <p><strong>{si ? 'කළමනාකරණය' : 'Management'}</strong> · <a href={manager.source}>{manager[language]}</a></p>}
   <h2>{si ? 'ගමන සැලසුම් කරන්න' : 'Plan your visit'}</h2>
   <p>{guide.advice}</p>
   <table>
@@ -39,11 +38,14 @@ const lodging = ['pilgrimage', 'reservoir'].includes(place.kind) || ['aberdeen-f
   <p>{guide.tickets}</p>
   <h3>{si ? 'පැමිණෙන ආකාරය' : 'Getting there'}</h3>
   <p>{place.travel[language]}</p>
+  <p><a href={directions}>{si ? 'ග්‍රෙගරි උද්‍යානයේ සිට මාර්ගය' : 'Directions from Gregory Park'}</a></p>
+  <h3>{si ? 'නිරීක්ෂණය කළ යුතු දේ' : 'What to look for'}</h3>
+  <p>{editorial.details[language]}</p>
 </div>
 <div class="guide-block">
   <h2>{si ? 'ගමන් පිළිවෙළ' : 'Suggested visit'}</h2>
   <ol>
-    <li>{guide.arrive}</li>
+    <li>{editorial.route[language]}</li>
     <li>{place.view[language]}</li>
     <li>{guide.leave}</li>
   </ol>
@@ -61,8 +63,8 @@ const lodging = ['pilgrimage', 'reservoir'].includes(place.kind) || ['aberdeen-f
 </div>
 <div class="guide-block">
   <h2>{si ? 'නිතර අසන ප්‍රශ්න' : 'Frequently asked questions'}</h2>
-  <details><summary>{si ? 'කොහෙන්ද ගමන ආරම්භ කරන්නෙ?' : 'Where do I start?'}</summary><p>{place.travel[language]}</p></details>
-  <details><summary>{si ? 'කොපමණ කාලයක් වෙන් කරන්නද?' : 'How much time should I set aside?'}</summary><p>{guide.stay}</p></details>
+  <details><summary>{si ? place.name.si + ' වෙත ළඟා වීමට කොහෙන් පටන් ගන්නද?' : 'Which approach should I use for ' + place.name.en + '?'}</summary><p>{editorial.route[language]}</p></details>
+  <details><summary>{si ? 'කෙටි නැවතුමකදී මුලින් බලන්න ඕනෑ මොනවාද?' : 'What should I look for on a short stop?'}</summary><p>{editorial.details[language]}</p></details>
   <details><summary>{guide.question}</summary><p>{guide.answer}</p></details>
   <details><summary>{si ? 'ඡායාරූපයකට සුදුසු තැන කුමක්ද?' : 'Where should I take a photo?'}</summary><p>{place.view[language]}</p></details>
   <details><summary>{si ? 'ඊළඟට කොහේ යන්නද?' : 'Where could I go next?'}</summary>

@@ -119,6 +119,7 @@ h1 em, h2 em { color: var(--copper-light); font-style: italic; }
 .detail-card .text-link { margin-top: 4px; }
 
 .nearby-section { background: var(--forest-deep); color: white; }
+.nearby-section .guide-block h2, .nearby-section .guide-block a { color: var(--paper); }
 .nearby-header { display: flex; justify-content: space-between; align-items: end; gap: 40px; }
 .nearby-header h2 { color: var(--paper); }
 .nearby-header p { color: rgba(255,255,255,.63); }

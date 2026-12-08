@@ -1,0 +1,506 @@
+{
+  "lovers-leap-waterfall": {
+    "background": {
+      "en": "The name recalls a local legend about two lovers. The stream comes down from the hills above Pedro’s tea country.",
+      "si": "නම පෙම්වතුන් දෙදෙනකු ගැන දේශීය පුරාවෘත්තයක් සිහිපත් කරයි. දිය පහර පේද්‍රෝ තේ වතුවලට ඉහළ කඳුවලින් පහළට එයි."
+    },
+    "details": {
+      "en": "Look for the white ribbon against the dark rock. On the return, pause where the tea rows open toward town.",
+      "si": "අඳුරු ගලට එරෙහි සුදු දිය ධාරාව බලන්න. ආපසු එන විට තේ පේළි අතරින් නගරය පෙනෙන තැන නවතින්න."
+    },
+    "route": {
+      "en": "Follow the signed uphill lane from the Kandapola side and turn back once the rock face is in view.",
+      "si": "කඳපොළ පැත්තෙන් පුවරු සහිත ඉහළ මාවත ගෙන ගල් බිත්තිය පෙනුණු පසු ආපසු හැරෙන්න."
+    }
+  },
+  "ramboda-falls": {
+    "background": {
+      "en": "Ramboda Pass carries the Kandy road through a steep stream valley. The roadside, upper path and hotel-side approaches reveal different sections of the waterfall.",
+      "si": "රම්බොඩ කපොල්ල මහනුවර පාර තද බෑවුම් සහිත ඇළ නිම්නයක් හරහා ගෙන යයි. පාර, ඉහළ මාවත හා හෝටලය පැත්තෙන් ඇල්ලේ වෙනස් කොටස් පෙනේ."
+    },
+    "details": {
+      "en": "Compare the long upper drop with the nearer steps by the road. A wide composition shows how the valley funnels the stream.",
+      "si": "දිගු ඉහළ දිය ධාරාව මාර්ගය අසල පියගැට වැනි කොටස් සමඟ සසඳන්න. පළල් රාමුවකින් නිම්නය දිය පහර හරවන හැටි පෙන්වන්න."
+    },
+    "route": {
+      "en": "Start at the roadside lookout. Treat the upper-falls trail as a separate walk with its own access and return time.",
+      "si": "පාර අසල නැරඹුම් තැනෙන් පටන් ගන්න. ඉහළ ඇල්ලේ මාවතට වෙනම පිවිසුමක් සහ ආපසු ගමන් කාලයක් තබන්න."
+    }
+  },
+  "devon-falls": {
+    "background": {
+      "en": "Devon Falls takes its name from a coffee planter. Today tea covers much of the landscape around the Dimbula lookout.",
+      "si": "ඩෙවොන් ඇල්ලට නම ලැබුණේ කෝපි වගාකරුවකුගෙනි. අද දිඹුල නැරඹුම් තැන අවට බිම් වැඩි කොටස තේ වතුවලින් වැසී ඇත."
+    },
+    "details": {
+      "en": "Use the opposite slope to frame the drop and a longer lens to pick it out against the trees.",
+      "si": "එපිට බෑවුම ඇතුළත් කර ඇල්ල රාමු කරන්න. ගස් අතරින් ඇල්ල වෙන් කරගැනීමට දිගු කාචයක් යොදාගන්න."
+    },
+    "route": {
+      "en": "Stay at the signed Dimbula lookout for a short stop. Return to the vehicle to continue to St. Clair’s.",
+      "si": "කෙටි නැවතුමකට පුවරු සහිත දිඹුල නැරඹුම් තැනේ රැඳෙන්න. ශාන්ත ක්ලෙයාර් ඇල්ලට යාමට රථයට ආපසු එන්න."
+    }
+  },
+  "st-clairs-falls": {
+    "background": {
+      "en": "The broad waterfall is a landmark in Talawakelle’s tea country. Environmental conditions for the Upper Kotmale project specifically address water releases to the falls.",
+      "si": "පළල් ඇල්ල තලවකැලේ තේ වතුවල සලකුණකි. ඉහළ කොත්මලේ ව්‍යාපෘතියේ පාරිසරික කොන්දේසි ඇල්ලට ජලය මුදා හැරීම විශේෂයෙන් දක්වයි."
+    },
+    "details": {
+      "en": "Look for the broad rock bench, channels breaking over it and tea rows below. This layered form is distinct from Devon’s longer, narrow drop.",
+      "si": "පළල් ගල් තට්ටුව, එය මතින් බෙදෙන දිය ධාරා සහ පහළ තේ පේළි බලන්න. මෙම තට්ටු ඩෙවොන් ඇල්ලේ දිගු සිහින් ධාරාවෙන් වෙනස්ය."
+    },
+    "route": {
+      "en": "Use the A7 lookout for a panorama and return to your vehicle without crossing plantation slopes.",
+      "si": "ඒ7 නැරඹුම් තැනෙන් පුළුල් දර්ශනය බලා වතු බෑවුම් හරහා නොගොස් රථයට ආපසු එන්න."
+    }
+  },
+  "bomburu-ella-waterfall": {
+    "background": {
+      "en": "The Perawella approach enters a wooded valley near the Nuwara Eliya–Badulla boundary. Bomburu Ella spreads over a rock slope in several channels.",
+      "si": "පේරවැල්ල පිවිසුම නුවරඑළිය–බදුල්ල සීමාව අසල වනාන්තර නිම්නයකට යයි. බෝඹුරු ඇල්ල ගල් බෑවුම මත දිය ධාරා කිහිපයකට බෙදේ."
+    },
+    "details": {
+      "en": "Watch where individual channels join and separate. Include trees at the edges of the frame to convey the width.",
+      "si": "දිය ධාරා එකතු වී බෙදෙන තැන් බලන්න. පළල පෙන්වන්නට රාමුවේ දාරවලට ගස් එක් කරන්න."
+    },
+    "route": {
+      "en": "Begin at the Perawella trail entrance. Make the open view of the rock face your turnaround and allow time for the full return.",
+      "si": "පේරවැල්ල පාමඟේ පිවිසුමෙන් පටන් ගන්න. ගල් බිත්තිය විවෘතව පෙනෙන තැනින් හැරී මුළු ආපසු ගමනට කාලය තබන්න."
+    }
+  },
+  "pidurutalagala": {
+    "background": {
+      "en": "Also known as Mount Pedro, Sri Lanka’s highest mountain stands north of the town. Summit communications installations are visible in clear weather.",
+      "si": "මවුන්ට් පේද්‍රෝ ලෙසද හැඳින්වෙන ශ්‍රී ලංකාවේ උසම කන්ද නගරයට උතුරින් පිහිටයි. අහස පැහැදිලි විට මුදුනේ සන්නිවේදන උපකරණ පෙනේ."
+    },
+    "details": {
+      "en": "Compare the forested ridge with the open tea slopes lower down. The broad silhouette is visible even when individual masts are hard to see.",
+      "si": "වනය වැසුණු වැටිය පහළ විවෘත තේ බෑවුම් සමඟ සසඳන්න. කුලුනු අපැහැදිලි විටත් පළල් කඳු හැඩය පෙනේ."
+    },
+    "route": {
+      "en": "Start with a public view from town or Single Tree Hill. Plan any summit approach separately and follow checkpoint instructions.",
+      "si": "නගරයෙන් හෝ සිංගල් ට්‍රී කන්දෙන් පොදු දර්ශනය බලන්න. මුදුනට යාම වෙනම සැලසුම් කර මුරපොළේ උපදෙස් පිළිපදින්න."
+    }
+  },
+  "holy-trinity-church": {
+    "background": {
+      "en": "The nineteenth-century Anglican church on Church Road is still an active Church of Ceylon parish.",
+      "si": "පල්ලිය පාරේ දහනවැනි සියවසේ ඇංග්ලිකන් දේවස්ථානය අදත් ලංකා සභාවේ ක්‍රියාත්මක පල්ලියකි."
+    },
+    "details": {
+      "en": "Read the entrance arch, window openings and steep roof from the yard. If admitted, look quietly at the stained glass and pipe organ.",
+      "si": "මිදුලෙන් පිවිසුම් ආරුක්කුව, ජනේල හා බෑවුම් වහල බලන්න. ඇතුළට අවසර ලැබුණොත් වර්ණ වීදුරු හා නළ ඕගනය නිහඬව බලන්න."
+    },
+    "route": {
+      "en": "Approach from Church Road and use the churchyard paths first. Ask about the interior after any service.",
+      "si": "පල්ලිය පාරෙන් පැමිණ මුලින් මිදුල් මාවත් භාවිත කරන්න. දේව මෙහෙයෙන් පසු ඇතුළත ගැන අසන්න."
+    }
+  },
+  "grand-hotel-nuwara-eliya": {
+    "background": {
+      "en": "The hotel grew from Barnes Hall, associated with Governor Edward Barnes. The Nuwara Eliya Hotels Company acquired the property in 1891.",
+      "si": "හෝටලය ආණ්ඩුකාර එඩ්වඩ් බාන්ස් හා සම්බන්ධ බාන්ස් හෝල් බංගලාවෙන් වර්ධනය විය. නුවරඑළියා හෝටල් සමාගම 1891 දී එය ලබාගත්තේය."
+    },
+    "details": {
+      "en": "Notice the timber-patterned upper walls and projecting gables. The garden approach gives the broadest view of the façade.",
+      "si": "දැව රටා සහිත ඉහළ බිත්ති සහ නෙරා ඇති වහල කොටස් බලන්න. උද්‍යාන පිවිසුමෙන් ඉදිරිපස පුළුල්ව පෙනේ."
+    },
+    "route": {
+      "en": "From Victoria Park, walk up Grand Hotel Road for the exterior. Ask reception about the Grand Veranda if adding tea.",
+      "si": "වික්ටෝරියා උද්‍යානයෙන් හෝටල් පාර දිගේ පිටත බැලීමට යන්න. තේ විවේකයක් එක් කිරීමට වෙරන්ඩාව ගැන පිළිගැනීමේ කවුළුවෙන් අසන්න."
+    }
+  },
+  "hill-club": {
+    "background": {
+      "en": "The Hill Club was founded in 1876 as a planters’ meeting place. It expanded substantially in 1928 and remains a private club.",
+      "si": "හිල් ක්ලබ් 1876 දී වතු වගාකරුවන්ගේ හමුවීම් තැනක් ලෙස පිහිටුවිය. 1928 දී එය විශාල කළ අතර අදත් පෞද්ගලික සමාජයකි."
+    },
+    "details": {
+      "en": "Compare the clubhouse’s stone frontage and garden with the neighbouring Grand Hotel’s timber details.",
+      "si": "ගල් සමාජ ගොඩනැගිල්ල හා උද්‍යානය අසල්වැසි ග්‍රෑන්ඩ් හෝටලයේ දැව සැරසිලි සමඟ සසඳන්න."
+    },
+    "route": {
+      "en": "Use the club’s separate gate on Grand Hotel Road. Ask about visitor eligibility ahead of time and stay on the public road unless invited in.",
+      "si": "ග්‍රෑන්ඩ් හෝටල් පාරේ සමාජයේ වෙනම ගේට්ටුව භාවිත කරන්න. අමුත්තන්ගේ සුදුසුකම කලින් විමසා ආරාධනා නැත්නම් පොදු පාරේ රැඳෙන්න."
+    }
+  },
+  "nanu-oya-railway-station": {
+    "background": {
+      "en": "Nanu Oya is the Main Line rail transfer for Nuwara Eliya. Its forecourt connects the highland railway to road transport into town.",
+      "si": "නානුඔය නුවරඑළියට ප්‍රධාන දුම්රිය මාර්ගයෙන් මාරු වන තැනකි. ඉදිරි මිදුල කඳුකර දුම්රිය නගරයට යන රථ සමඟ සම්බන්ධ කරයි."
+    },
+    "details": {
+      "en": "Look for the multilingual sign, canopy and line curving away into the valley.",
+      "si": "බහුභාෂා නාම පුවරුව, වහලය සහ නිම්නයට වංගු ගන්නා පීලි බලන්න."
+    },
+    "route": {
+      "en": "Meet your driver in the forecourt. With time to spare, look at the nameboard from the passenger platform first.",
+      "si": "ඉදිරි මිදුලේ රියැදුරු හමුවන්න. අමතර කාලයක් තිබේ නම් මුලින් මගී වේදිකාවෙන් නාම පුවරුව බලන්න."
+    }
+  },
+  "pattipola-railway-station": {
+    "background": {
+      "en": "Sri Lanka’s highest railway station marks the Main Line’s climb onto the high plateau.",
+      "si": "ශ්‍රී ලංකාවේ උසම දුම්රිය ස්ථානය ප්‍රධාන මාර්ගය උස් සානුවට නගින තැන සලකුණු කරයි."
+    },
+    "details": {
+      "en": "Find the elevation on the station sign and look along the platform curve. The sign is a useful foreground when mist hides the hills.",
+      "si": "පුවරුවේ උන්නතාංශය සොයා වේදිකාවේ වංගුව දෙස බලන්න. මීදුමෙන් කඳු සැඟවුණු විට පුවරුව ඉදිරි රූපයට යොදාගන්න."
+    },
+    "route": {
+      "en": "Visit from the passenger platform and arrange pickup in the forecourt. The New Zealand Farm has a separate entrance.",
+      "si": "මගී වේදිකාවෙන් බලා ඉදිරි මිදුලෙන් රථය ගන්න. නවසීලන්ත ගොවිපළට වෙනම පිවිසුමක් ඇත."
+    }
+  },
+  "ambewela-railway-station": {
+    "background": {
+      "en": "Ambewela is a Main Line station in dairy and pasture country. The station serves the settlement while the farms have separate entrances.",
+      "si": "අඹේවෙල කිරි ගොවිපළ සහ තණබිම් අතර ප්‍රධාන මාර්ගයේ ස්ථානයකි. දුම්රිය ස්ථානය ගමට සේවය කරන අතර ගොවිපළවලට වෙනම පිවිසුම් ඇත."
+    },
+    "details": {
+      "en": "Read the nameboard from the platform and compare the open surroundings with the wooded section toward Pattipola.",
+      "si": "වේදිකාවෙන් නාම පුවරුව කියවා විවෘත අවට ප්‍රදේශය පට්ටිපොළ දෙස වනාන්තර කොටස සමඟ සසඳන්න."
+    },
+    "route": {
+      "en": "Confirm your station stop before boarding. Meet any onward farm transfer outside the station building.",
+      "si": "දුම්රියට නගින්නට පෙර අඹේවෙල නවත්වන බව තහවුරු කරන්න. ගොවිපළට යන රථය ගොඩනැගිල්ලෙන් පිටතදී හමුවන්න."
+    }
+  },
+  "ohiya-railway-station": {
+    "background": {
+      "en": "Ohiya stands between Pattipola and Idalgashinna. It gives access by road toward Horton Plains from this side of the plateau.",
+      "si": "ඔහිය පට්ටිපොළ සහ ඉදල්ගස්හින්න අතර පිහිටයි. සානුවේ මේ පැත්තෙන් හෝර්ටන් තැන්න දෙසට රථ ප්‍රවේශයක් ලබා දෙයි."
+    },
+    "details": {
+      "en": "The small station building and nameboard give scale to the surrounding hills. Frame both from the platform.",
+      "si": "කුඩා ස්ථාන ගොඩනැගිල්ල සහ පුවරුව අවට කඳුවල විශාලත්වය පෙන්වයි. වේදිකාවෙන් දෙකම රාමු කරන්න."
+    },
+    "route": {
+      "en": "Arrange the Horton Plains transfer before arrival and meet it outside the station. For a photo-only stop, check the onward timetable.",
+      "si": "හෝර්ටන් තැන්නට රථය කලින් සූදානම් කර ස්ථානයෙන් පිටත හමුවන්න. ඡායාරූප සඳහා පමණක් නම් ඊළඟ දුම්රිය වේලාව බලන්න."
+    }
+  },
+  "idalgashinna-railway-station": {
+    "background": {
+      "en": "Idalgashinna occupies a highland ridge between Ohiya and Haputale on the Main Line.",
+      "si": "ඉදල්ගස්හින්න ප්‍රධාන මාර්ගයේ ඔහිය සහ හපුතලේ අතර කඳු වැටියක පිහිටයි."
+    },
+    "details": {
+      "en": "Look for the small station, platform curve and valley beyond. In cloud, use the nameboard and roof for the foreground.",
+      "si": "කුඩා ස්ථානය, වේදිකා වංගුව සහ එපිට නිම්නය බලන්න. මීදුම ඇති විට නාම පුවරුව හා වහලය ඉදිරි රූපයට ගන්න."
+    },
+    "route": {
+      "en": "Check trains in both directions before alighting. Use the platform as your lookout and leave through the passenger exit.",
+      "si": "බැසීමට පෙර දෙපැත්තේ දුම්රිය බලන්න. වේදිකාවෙන් දර්ශනය බලා මගී පිටවීමෙන් යන්න."
+    }
+  },
+  "dunsinane-falls": {
+    "background": {
+      "en": "Dunsinane Falls also goes by Pundalu Oya Falls. Its estate setting puts the cascade among the steep cultivated slopes of the Pundaluoya valley.",
+      "si": "ඩන්සිනන් ඇල්ල පුඬළුඔය ඇල්ල ලෙසද හැඳින්වේ. එය පුඬළුඔය නිම්නයේ තද වගා බෑවුම් අතර පිහිටයි."
+    },
+    "details": {
+      "en": "Follow the water as it crosses successive rock levels. Keep the tea slopes at the side of the frame.",
+      "si": "ජලය ගල් තට්ටු මතින් යන හැටි බලන්න. තේ බෑවුම් රාමුවේ පැත්තක තබන්න."
+    },
+    "route": {
+      "en": "Use a safe roadside stopping point on the Pundaluoya approach. Check the public path before leaving the road.",
+      "si": "පුඬළුඔය පිවිසුම අසල ආරක්ෂිත මාර්ගාසන්න නැවතුමක් භාවිත කරන්න. පාරෙන් ඉවත්වීමට පෙර පොදු මාවත බලන්න."
+    }
+  },
+  "single-tree-hill": {
+    "background": {
+      "en": "Single Tree Hill rises west of Nuwara Eliya. Its approach makes the transition from town streets to open plantation slopes visible on foot.",
+      "si": "සිංගල් ට්‍රී කන්ද නුවරඑළියට බටහිරින් උස්ව පිහිටයි. පාගමනේදී නගර වීදිවලින් විවෘත තේ වතු බෑවුම් වෙත මාරුව පෙනේ."
+    },
+    "details": {
+      "en": "Identify Lake Gregory below you, then trace the town north toward Pidurutalagala on a clear day.",
+      "si": "පහළින් ග්‍රෙගරි වැව හඳුනාගන්න. අහස පැහැදිලි දිනක නගරයෙන් උතුරට පිදුරුතලාගල දෙස බලන්න."
+    },
+    "route": {
+      "en": "Follow the public uphill road through the tea country. Use an established lookout as the turnaround and retain time for the descent.",
+      "si": "තේ වතු අතර පොදු ඉහළ පාරෙන් යන්න. නියමිත නැරඹුම් තැනකින් හැරී බැසීමට කාලය තබන්න."
+    }
+  },
+  "shanthipura-viewpoint": {
+    "background": {
+      "en": "The Shanthipura village lookout offers a view across the Nuwara Eliya basin. The separately named Eagle’s Viewpoint tower opened in the village in 2025.",
+      "si": "ශාන්තිපුර ගමේ නැරඹුම් තැනෙන් නුවරඑළිය නිම්නය පෙනේ. වෙනම නම් ඇති ඊගල්ස් කුලුන 2025 දී ගමේ විවෘත විය."
+    },
+    "details": {
+      "en": "Look from the terraced slopes toward town and the layered ridges. Wait for a break in the cloud before choosing your frame.",
+      "si": "වතු තට්ටුවලින් නගරය සහ කඳු වැටි දෙස බලන්න. රාමුව තෝරන්නට පෙර වලාකුළු අතර හිඩැසක් එනතුරු රැඳෙන්න."
+    },
+    "route": {
+      "en": "Specify the village lookout or Eagle’s tower when arranging transport. Use the signed entrance for the one you intend to visit.",
+      "si": "රථය සූදානම් කරන විට ගමේ නැරඹුම් තැනද ඊගල්ස් කුලුනද කියන්න. තෝරාගත් තැනේ පුවරු සහිත පිවිසුම භාවිත කරන්න."
+    }
+  },
+  "moon-plains": {
+    "background": {
+      "en": "Sandathenna is part of an upland agricultural and visitor landscape near the Seetha Eliya seed farm. Open grassland gives the lookout a broad horizon.",
+      "si": "සඳතැන්න සීතාඑළිය බීජ ගොවිපළ අසල උස් කෘෂිකාර්මික හා සංචාරක ප්‍රදේශයකි. විවෘත තණබිම් නිසා නැරඹුම් තැනට පුළුල් ක්ෂිතිජයක් ඇත."
+    },
+    "details": {
+      "en": "Compare the near grassland with the distant ridges. Wait for cloud to clear rather than stepping past the marked lookout.",
+      "si": "ළඟ තණබිම දුර කඳු වැටි සමඟ සසඳන්න. සලකුණු කළ මායිම පසු කිරීම වෙනුවට වලාකුළු ඉවත් වනතුරු රැඳෙන්න."
+    },
+    "route": {
+      "en": "Start at the visitor reception near the farm and confirm the authorized transfer and return before departing for the lookout.",
+      "si": "ගොවිපළ අසල අමුත්තන්ගේ කවුළුවෙන් පටන් ගන්න. නැරඹුම් තැනට පිටත්වීමට පෙර අවසර ලත් රථය හා ආපසු ගමන තහවුරු කරන්න."
+    }
+  },
+  "aberdeen-falls": {
+    "background": {
+      "en": "The Kehelgamu Oya drops into a wooded gorge near Ginigathhena. The enclosed valley distinguishes this stop from the open roadside views farther east.",
+      "si": "කෙහෙල්ගමු ඔය ගිනිගත්හේන අසල වනාන්තර ගිරි දුර්ගයකට වැටේ. වැසුණු නිම්නය නිසා මෙය නැගෙනහිර විවෘත මාර්ගාසන්න දර්ශනවලින් වෙනස්ය."
+    },
+    "details": {
+      "en": "Look at the dark ledges beside the falling water and the deep pool from the established viewpoint.",
+      "si": "නියමිත නැරඹුම් තැනෙන් ජලය දෙපස අඳුරු ගල් තට්ටු හා ගැඹුරු දිය තටාකය බලන්න."
+    },
+    "route": {
+      "en": "Use the Ginigathhena approach and agree on the trailhead and pickup location before walking. Save energy for the return climb.",
+      "si": "ගිනිගත්හේන පැත්තෙන් පැමිණ පාමඟේ ආරම්භය හා රථ නැවතුම කලින් තීරණය කරන්න. ආපසු නැගීමට ශක්තිය තබන්න."
+    }
+  },
+  "laxapana-falls": {
+    "background": {
+      "en": "Laxapana Falls belongs to the Maskeliya Oya valley, also known for hydroelectric works. The cascade and power facilities are distinct destinations.",
+      "si": "ලක්ෂපාන ඇල්ල ජලවිදුලි කටයුතු සඳහාද ප්‍රසිද්ධ මස්කෙළිය ඔය නිම්නයේ කොටසකි. ඇල්ල සහ විදුලි පහසුකම් වෙන වෙනම ගමනාන්ත වේ."
+    },
+    "details": {
+      "en": "Keep the gorge rim and long white drop together in a vertical image from an allowed viewpoint.",
+      "si": "අවසර ඇති තැනකින් ගිරි දුර්ගයේ මායිම සහ දිගු සුදු ඇල්ල සිරස් රාමුවකට ගන්න."
+    },
+    "route": {
+      "en": "Ask for the waterfall viewpoint or the signed trailhead specifically. Choose one approach and arrange the return before adding other stops.",
+      "si": "ඇල්ලේ නැරඹුම් තැන හෝ පුවරු සහිත පාමඟ නිශ්චිතව අසන්න. වෙනත් නැවතුම් එක් කිරීමට පෙර එක් පිවිසුමක් සහ ආපසු ගමන තෝරන්න."
+    }
+  },
+  "adams-peak": {
+    "background": {
+      "en": "Sri Pada is a longstanding pilgrimage centred on the sacred footprint at the summit. Nallathanniya is the stair-route approach on the Maskeliya side.",
+      "si": "ශ්‍රී පාදය මුදුනේ පූජනීය පා සලකුණ කේන්ද්‍ර කරගත් පුරාණ වන්දනා ස්ථානයකි. මස්කෙළිය පැත්තේ පියගැට මාර්ගය නල්ලතන්නියෙන් ආරම්භ වේ."
+    },
+    "details": {
+      "en": "Watch the ridge open up at resting places. Keep photography to a safe pause away from the line of pilgrims.",
+      "si": "විවේක තැන්වල කඳු වැටිය විවෘත වන හැටි බලන්න. වන්දනාකරුවන්ගේ පෙළෙන් ඈත්ව ආරක්ෂිත විවේකයකදී ඡායාරූප ගන්න."
+    },
+    "route": {
+      "en": "Start from the Nallathanniya pilgrim entrance and climb between rest points. Turn back if you would lack time or strength for the descent.",
+      "si": "නල්ලතන්නිය වන්දනා පිවිසුමෙන් විවේක තැන් අතර නගින්න. බැසීමට කාලය හෝ ශක්තිය අඩු නම් ආපසු හැරෙන්න."
+    }
+  },
+  "castlereagh-reservoir": {
+    "background": {
+      "en": "Castlereagh is part of the Laxapana hydropower system in the hills below Dickoya’s tea estates.",
+      "si": "කාසල්රී ජලාශය දික්ඔය තේ වතුවලට පහළ කඳුකර ලක්ෂපාන ජලවිදුලි පද්ධතියේ කොටසකි."
+    },
+    "details": {
+      "en": "Use a high public viewpoint to follow the branching shoreline. The longer view reveals the shape of the former valley.",
+      "si": "උස් පොදු නැරඹුම් තැනකින් බෙදී යන ඉවුර බලන්න. දුර දර්ශනයෙන් පැරණි නිම්නයේ හැඩය පෙනේ."
+    },
+    "route": {
+      "en": "Drive from Hatton through Dickoya and use an off-road public stopping point. Visit Christ Church Warleigh separately by road.",
+      "si": "හැටන් සිට දික්ඔය හරහා මාර්ගයෙන් පිට පොදු රථ නැවතුමකට යන්න. වෝර්ලී දේවස්ථානයට වෙනම රථයෙන් යන්න."
+    }
+  },
+  "kotmale-dam": {
+    "background": {
+      "en": "The original Kotmale reservoir is part of the Mahaweli development scheme. It is distinct from Upper Kotmale, near Talawakelle.",
+      "si": "මුල් කොත්මලේ ජලාශය මහවැලි සංවර්ධන ව්‍යාපෘතියේ කොටසකි. එය තලවකැලේ අසල ඉහළ කොත්මලේ ව්‍යාපෘතියෙන් වෙනස්ය."
+    },
+    "details": {
+      "en": "Compare the straight dam alignment with the irregular banks. A high public view puts the engineering in context.",
+      "si": "වේල්ලේ සෘජු රේඛාව අක්‍රමවත් ඉවුරු සමඟ සසඳන්න. උස් පොදු තැනකින් ඉදිකිරීමේ පරිසරය පෙනේ."
+    },
+    "route": {
+      "en": "Use the Kotmale Dam map result and follow posted boundaries. Stay outside works areas and choose a public view of the reservoir.",
+      "si": "කොත්මලේ වේල්ලේ සිතියම් ප්‍රතිඵලය භාවිත කර පුවරු සහිත සීමා පිළිපදින්න. වැඩබිම්වලින් පිට පොදු නැරඹුම් තැනක් ගන්න."
+    }
+  },
+  "kotmale-mahaweli-maha-seya": {
+    "background": {
+      "en": "The Maha Seya was developed alongside the wider transformation of the Kotmale valley. The Cabinet recorded a transfer to the Mahaweli Cultural Foundation Trust for completion and upkeep.",
+      "si": "මහා සෑය කොත්මලේ නිම්නයේ පුළුල් පරිවර්තනය සමඟ ඉදි විය. ඉදිකිරීම අවසන් කිරීම හා නඩත්තුවට මහවැලි සංස්කෘතික පදනම් භාරයට පැවරීම අමාත්‍ය මණ්ඩලය සටහන් කර ඇත."
+    },
+    "details": {
+      "en": "Look along the paved approach to the white dome, then take in the ridge behind it.",
+      "si": "ගල් අතුරන ලද පිවිසුම දිගේ සුදු ගර්භය බලා එයට පසුපස කඳු වැටිය නිරීක්ෂණය කරන්න."
+    },
+    "route": {
+      "en": "Enter from the temple approach and use the paved forecourt without crossing worship gatherings. The reservoir is a separate road stop.",
+      "si": "විහාර පිවිසුමෙන් පැමිණ වන්දනා රැස්වීම් හරහා නොගොස් ගල් මිදුල භාවිත කරන්න. ජලාශය වෙනම රථ නැවතුමකි."
+    }
+  },
+  "sri-bhakta-hanuman-temple": {
+    "background": {
+      "en": "This hillside temple is dedicated to Hanuman and appears on Sri Lanka’s Ramayana pilgrimage circuit.",
+      "si": "කඳු බෑවුමේ මෙම කෝවිල හනුමාන් දෙවියන්ට කැපවී ඇති අතර ශ්‍රී ලංකාවේ රාමායණ වන්දනා මාර්ගයට අයත්ය."
+    },
+    "details": {
+      "en": "Study the steps, columned porch and ornament over the entrance. Ask about photography before going inside.",
+      "si": "පියගැට, කණු සහිත ඉස්තෝප්පුව සහ පිවිසුම් සැරසිලි බලන්න. ඇතුළු වීමට පෙර ඡායාරූප ගැන අසන්න."
+    },
+    "route": {
+      "en": "Take the temple turnoff from the A5 and walk from the gate to the permitted forecourt. Return to your car before continuing toward the falls.",
+      "si": "ඒ5 මාර්ගයෙන් කෝවිලට හැරී ගේට්ටුවෙන් අවසර ඇති මිදුලට යන්න. ඇල්ල දෙසට යාමට පෙර රථයට ආපසු එන්න."
+    }
+  },
+  "labookellie-tea-centre": {
+    "background": {
+      "en": "Labookellie’s Damro tea centre sits within working tea country on the A5. Its lounge, factory and plantation share a hillside setting.",
+      "si": "ලබුකැලේ ඩැම්රෝ තේ මධ්‍යස්ථානය ඒ5 මාර්ගයේ ක්‍රියාත්මක තේ වතු අතර පිහිටයි. තේ මැදිරිය, කර්මාන්තශාලාව සහ වත්ත එකම කඳු බෑවුමේ ඇත."
+    },
+    "details": {
+      "en": "Follow the rows as they curve with the hill. Include the factory buildings to show how the fields and visitor stop relate.",
+      "si": "කන්දේ හැඩයට වංගු වන තේ පේළි බලන්න. වත්ත හා නැවතුම සම්බන්ධ වන හැටි පෙන්වීමට කර්මාන්තශාලාවත් රාමුවට ගන්න."
+    },
+    "route": {
+      "en": "Stop at the Damro visitor entrance. Use the lounge and exterior for a short stop, or arrange a separate factory tour at the desk.",
+      "si": "ඩැම්රෝ අමුත්තන්ගේ පිවිසුමේ නවතින්න. කෙටි නැවතුමකට තේ මැදිරිය හා පිටත බලන්න. කර්මාන්තශාලා සංචාරය කවුළුවෙන් වෙනම විමසන්න."
+    }
+  },
+  "nanu-oya-falls": {
+    "background": {
+      "en": "This multi-step cascade is a separate valley stop near the Nanu Oya railway settlement.",
+      "si": "පියගැට කිහිපයකින් වැටෙන මෙම ඇල්ල නානුඔය දුම්රිය ගම්මානය අසල වෙනම නිම්න නැවතුමකි."
+    },
+    "details": {
+      "en": "Look for the low rock ledges and water changing direction between them. The view differs from the wooded Glassaugh cascade.",
+      "si": "පහත් ගල් තට්ටු සහ ඒ අතර දිශාව මාරු කරන ජලය බලන්න. දර්ශනය වනයේ ග්ලාසෝ ඇල්ලෙන් වෙනස්ය."
+    },
+    "route": {
+      "en": "Ask for the village-side falls approach. Use the road and public path to return rather than any railway shortcut.",
+      "si": "ගම පැත්තේ ඇල්ලට යන පිවිසුම අසන්න. දුම්රිය කෙටි මඟක් වෙනුවට පාර හා පොදු මාවත ඔස්සේ ආපසු යන්න."
+    }
+  },
+  "gartmore-falls": {
+    "background": {
+      "en": "Gartmore Falls lies inside the tea estate landscape above the Maskeliya Reservoir. The cascade and reservoir form a single view from the right angle.",
+      "si": "ගාට්මෝර් ඇල්ල මස්කෙළිය ජලාශයට ඉහළ තේ වතු පරිසරයේ පිහිටයි. සුදුසු කෝණයෙන් ඇල්ල හා ජලාශය එකම දර්ශනයකට ගත හැකිය."
+    },
+    "details": {
+      "en": "Framing both the drop and shore shows the waterfall’s position in the valley. Keep the estate tracks in the foreground where visible.",
+      "si": "ඇල්ල හා ඉවුර එකට රාමු කිරීමෙන් එහි නිම්න පිහිටීම පෙනේ. පෙනෙන තැන වතු මාවත් ඉදිරි රූපයට ගන්න."
+    },
+    "route": {
+      "en": "Use the Gartmore Estate approach after checking its road access. Stay with the permitted lookout and return the same way.",
+      "si": "මාර්ග ප්‍රවේශය විමසා ගාට්මෝර් වත්ත පැත්තෙන් යන්න. අවසර ඇති නැරඹුම් තැනේ රැඳී එම මඟෙන්ම ආපසු යන්න."
+    }
+  },
+  "christ-church-warleigh": {
+    "background": {
+      "en": "The district dates this Anglican church near Dickoya to 1878. The Church of Ceylon lists it as Christ Church, Dickoya.",
+      "si": "දිස්ත්‍රික් ලැයිස්තුව දික්ඔය අසල ඇංග්ලිකන් දේවස්ථානය 1878ට අයත් බව දක්වයි. ලංකා සභාව එය දික්ඔය ක්‍රිස්තු දේවස්ථානය ලෙස නම් කරයි."
+    },
+    "details": {
+      "en": "Look for dark stone, pointed window openings and a compact roofline. If the church is open, see the stained glass indoors.",
+      "si": "අඳුරු ගල්, තුඩු සහිත ජනේල සහ කුඩා වහල හැඩය බලන්න. පල්ලිය විවෘත නම් ඇතුළත වර්ණ වීදුරු බලන්න."
+    },
+    "route": {
+      "en": "Approach from Dickoya and use the permitted churchyard path. Continue to the Castlereagh public lookout by road.",
+      "si": "දික්ඔයෙන් පැමිණ අවසර ඇති මිදුල් මාවත ගන්න. කාසල්රී පොදු නැරඹුම් තැනට රථයෙන් යන්න."
+    }
+  },
+  "gayathri-peedam": {
+    "background": {
+      "en": "Gayathri Peedam is a Hindu worship site dedicated to Gayathri. Local Ramayana traditions form part of its devotional context.",
+      "si": "ගායත්‍රි පීඩම් ගායත්‍රි දේවියට කැපවූ හින්දු වන්දනා ස්ථානයකි. දේශීය රාමායණ ජනප්‍රවාද එහි භක්තිමය පසුබිමේ කොටසකි."
+    },
+    "details": {
+      "en": "Notice the entrance and shrine colours from the permitted visitor area. Keep the worship space clear during ceremonies.",
+      "si": "අවසර ඇති ප්‍රදේශයෙන් පිවිසුම හා දේව මන්දිරයේ වර්ණ බලන්න. පූජා අතරතුර වන්දනා ඉඩ අවහිර නොකරන්න."
+    },
+    "route": {
+      "en": "Start at the marked town gate and check footwear and visitor instructions before entering. Continue to Church Road or the lake from town.",
+      "si": "නගරයේ පුවරු සහිත ගේට්ටුවෙන් පටන් ගෙන පාවහන් හා අමුත්තන්ගේ උපදෙස් බලන්න. නගරයෙන් පල්ලිය පාරට හෝ වැවට යන්න."
+    }
+  },
+  "kadiyanlena-falls": {
+    "background": {
+      "en": "Also called Kataboola Ella, this cascade passes below an old arched road bridge on the Nawalapitiya–Talawakelle road.",
+      "si": "කටබූලා ඇල්ල ලෙසද හැඳින්වෙන මෙය නාවලපිටිය–තලවකැලේ පාරේ පැරණි ආරුක්කු පාලමක් යටින් ගලා යයි."
+    },
+    "details": {
+      "en": "Frame the bridge arch with the separate tiers below it. Do so from a permitted stopping point off the carriageway.",
+      "si": "පාලමේ ආරුක්කුව හා පහළ දිය තට්ටු එකට රාමු කරන්න. ඒ සඳහා ධාවන මංතීරුවෙන් ඉවත අවසර ඇති තැනක් තෝරන්න."
+    },
+    "route": {
+      "en": "Confirm parking before walking to a public view. Leave out the riverbank descent and return to the same stopping point.",
+      "si": "පොදු දර්ශනයකට යාමට පෙර රථ නැවතුම තහවුරු කරන්න. ඉවුරට නොබැස එම නැවතුමටම ආපසු එන්න."
+    }
+  },
+  "japan-peace-pagoda-walapane": {
+    "background": {
+      "en": "The Walapane pagoda belongs to the Japanese Nipponzan Myohoji Buddhist peace-pagoda tradition.",
+      "si": "වලපනේ චෛත්‍යය ජපන් නිප්පොන්සන් මියෝහෝජි බෞද්ධ සාම චෛත්‍ය සම්ප්‍රදායට අයත්ය."
+    },
+    "details": {
+      "en": "Compare the white dome and vertical finial against the hillside. Give the foreground offerings and visitors room.",
+      "si": "කඳු බෑවුමට එරෙහි සුදු ගර්භය හා කොත සසඳන්න. ඉදිරිපස පූජා ද්‍රව්‍ය හා අමුත්තන්ට ඉඩ දෙන්න."
+    },
+    "route": {
+      "en": "Take the Walapane hill road and use the permitted pagoda forecourt for a short walk before returning to the vehicle.",
+      "si": "වලපනේ කඳු පාරෙන් ගොස් අවසර ඇති චෛත්‍ය මිදුලේ කෙටි පාගමනකින් පසු රථයට ආපසු එන්න."
+    }
+  },
+  "great-western-railway-station": {
+    "background": {
+      "en": "Great Western is a Main Line stop between Watagoda and Radella. Sri Lanka Railways lists it as Greatwestern.",
+      "si": "ග්‍රේට් වෙස්ටර්න් වටගොඩ සහ රදැල්ල අතර ප්‍රධාන මාර්ගයේ නැවතුමකි. ශ්‍රී ලංකා දුම්රිය එය ග්‍රේට්වෙස්ටර්න් ලෙස ලැයිස්තුගත කරයි."
+    },
+    "details": {
+      "en": "Find the station sign and see how the small station sits against the hillside. The nearby mountain has a separate approach.",
+      "si": "නාම පුවරුව සොයා කුඩා ස්ථානය කඳු බෑවුමට සාපේක්ෂව බලන්න. අසල කන්දට වෙනම පිවිසුමක් ඇත."
+    },
+    "route": {
+      "en": "Select the station when leaving Talawakelle or Nanu Oya. Take photos from the platform rather than walking along the track.",
+      "si": "තලවකැලෙන් හෝ නානුඔයෙන් පිටත් වන විට ස්ථානය තෝරන්න. පීලි දිගේ ඇවිදීම වෙනුවට වේදිකාවෙන් ඡායාරූප ගන්න."
+    }
+  },
+  "st-xaviers-church": {
+    "background": {
+      "en": "The historic government register identifies St. Francis Xavier’s on Chapel Street as Roman Catholic. Holy Trinity is a separate church on Church Road.",
+      "si": "පැරණි රජයේ ලේඛනය චැපල් වීදියේ ශාන්ත ෆ්‍රැන්සිස් සේවියර් පල්ලිය රෝමානු කතෝලික ලෙස හඳුන්වයි. ශුද්ධ ත්‍රිත්ව පල්ලිය වෙනම දේවස්ථානයකි."
+    },
+    "details": {
+      "en": "Look for the rose window, entrance mouldings and symmetrical façade from across the public approach.",
+      "si": "පොදු පිවිසුමට එපිටින් රෝස කවුළුව, පිවිසුම් අලංකරණ හා සමමිතික ඉදිරිපස බලන්න."
+    },
+    "route": {
+      "en": "Approach from Chapel Street and leave the gate clear during services. Continue to the old post office along town streets.",
+      "si": "චැපල් වීදියෙන් පැමිණ දේව මෙහෙය අතරතුර ගේට්ටුවට ඉඩ තබන්න. නගර වීදි ඔස්සේ පැරණි තැපැල් කාර්යාලයට ඉදිරියට යන්න."
+    }
+  },
+  "harasbadda-mini-worlds-end": {
+    "background": {
+      "en": "The name Mini World’s End describes this dramatic valley lookout on the Walapane side of the district.",
+      "si": "පුංචි ලෝකාන්තය යන නම දිස්ත්‍රික්කයේ වලපනේ පැත්තේ දැඩි බැස්මක් සහිත මෙම නිම්න නැරඹුම් තැන විස්තර කරයි."
+    },
+    "details": {
+      "en": "Use several layers of ridges to show depth. Let the foreground slope lead the eye into the valley.",
+      "si": "ගැඹුර පෙන්වන්නට කඳු වැටි ස්තර කිහිපයක් ගන්න. ඉදිරි බෑවුමෙන් නිම්නය දෙසට බැල්ම ගෙනයන්න."
+    },
+    "route": {
+      "en": "Specify Harasbadda and the Walapane approach. Walk only to the established viewing point and return along the same path.",
+      "si": "හරස්බැද්ද සහ වලපනේ පිවිසුම කියන්න. නියමිත නැරඹුම් තැනට යාමෙන් පසු එම මාවතෙන්ම ආපසු යන්න."
+    }
+  },
+  "glassaugh-falls": {
+    "background": {
+      "en": "Glassaugh Falls takes its name from the tea estate area beside Nanu Oya. It has its own approach within a valley with several named cascades.",
+      "si": "ග්ලාසෝ ඇල්ලට නම ලැබුණේ නානුඔය අසල තේ වතු ප්‍රදේශයෙන්ය. නම් සහිත ඇලි කිහිපයක් ඇති නිම්නයේ එයට වෙනම පිවිසුමක් ඇත."
+    },
+    "details": {
+      "en": "Look for low rock sections among trees and include the wooded bank for context.",
+      "si": "ගස් අතර පහත් ගල් කොටස් බලන්න. පරිසරය පෙන්වීමට වනාන්තර ඉවුර රාමුවට ගන්න."
+    },
+    "route": {
+      "en": "Ask for the Glassaugh Estate side and check the permitted approach. Return the same way instead of crossing estate land to Nanu Oya Falls.",
+      "si": "ග්ලාසෝ වත්ත පැත්ත හා අවසර ඇති පිවිසුම විමසන්න. වතු ඉඩම හරහා නානුඔය ඇල්ලට යාම වෙනුවට එම මාවතෙන්ම ආපසු යන්න."
+    }
+  }
+}
