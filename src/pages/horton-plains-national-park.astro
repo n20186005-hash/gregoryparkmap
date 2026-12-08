@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyHero from '../components/ExistingNearbyHero.astro';
 import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -14,12 +15,13 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
   <SiteHeader linkPrefix="/" />
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Horton Plains National Park</li></ol></nav>
   <main class="section-pad">
+    <ExistingNearbyHero slug="horton-plains-national-park" />
     <figure style="max-width: 900px; margin: 0 0 1.5rem;">
       <img src="/images/horton-plains.webp" width="1600" height="1200" style="max-width: 100%; height: auto;" alt="හෝර්ටන් තැන්නේ පාගමන් මාර්ග සලකුණ · Trail signs at Horton Plains" />
       <figcaption lang="en">Horton Plains trail signs. Photo by Cherubino. Resized WebP via <a href="https://tak.lk/guide/credits">Tak photo credits</a>. <a href="https://commons.wikimedia.org/wiki/File:Horton_Plains_National_Park_03.JPG">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license">CC BY-SA 3.0</a>.</figcaption>
     </figure>
     <section lang="si">
-      <h1>හෝර්ටන් තැන්න ජාතික උද්‍යානය</h1>
+      <h2>හෝර්ටන් තැන්න ජාතික උද්‍යානය</h2>
       <p>නරඹන්නන්ගේ මධ්‍යස්ථානයෙන් ආරම්භ වන හෝර්ටන් තැන්නේ ප්‍රධාන වට මාර්ගය තණබිම් සහ කඳුකර වනාන්තර හරහා ලෝකාන්තය සහ බේකර්ස් ඇල්ල වෙත ගෙන යයි.</p>
       <ExistingNearbyFacts slug="horton-plains-national-park" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>

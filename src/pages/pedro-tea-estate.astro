@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyHero from '../components/ExistingNearbyHero.astro';
 import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -14,12 +15,13 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
   <SiteHeader linkPrefix="/" />
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Pedro Tea Estate</li></ol></nav>
   <main class="section-pad">
+    <ExistingNearbyHero slug="pedro-tea-estate" />
     <figure style="max-width: 900px; margin: 0 0 1.5rem;">
       <img src="/images/pedro-estate.webp" width="1400" height="498" style="max-width: 100%; height: auto;" alt="පේද්‍රෝ තේ වත්ත සහ කර්මාන්තශාලාව · Pedro Estate tea slopes and factory buildings" />
       <figcaption lang="en">Pedro Estate landscape, July 2010. Photo: Hayleys Plantations. Resized WebP via <a href="https://www.ceylonstoryline.lk/destinations/pedro-tea-estate/">Ceylon Storyline</a>. <a href="https://commons.wikimedia.org/wiki/File:Pedro_Estate.jpg">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption>
     </figure>
     <section lang="si">
-      <h1>පේද්‍රෝ තේ වත්ත, නුවරඑළිය</h1>
+      <h2>පේද්‍රෝ තේ වත්ත, නුවරඑළිය</h2>
       <p>Kelani Valley Plantations පේද්‍රෝ වත්ත නුවරඑළිය ප්‍රදේශයේ තම වතු අතර ලැයිස්තුගත කරයි. මධ්‍යම පළාත් සංචාරක දෙපාර්තමේන්තුවේ ගමන් සැලැස්ම කර්මාන්තශාලා නැරඹීම, තේ දළු නෙළීම සහ තේ රස බැලීම සඳහන් කරයි. ඔබ යන දිනයට එම වැඩසටහන් තිබේද, විවෘත වේලාව, ගාස්තුව සහ වෙන්කරවා ගැනීමේ ක්‍රමය කලින් තහවුරු කරන්න.</p>
       <ExistingNearbyFacts slug="pedro-tea-estate" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>

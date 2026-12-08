@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyHero from '../components/ExistingNearbyHero.astro';
 import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -14,19 +15,20 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
   <SiteHeader linkPrefix="/" />
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Victoria Park, Nuwara Eliya</li></ol></nav>
   <main class="section-pad">
+    <ExistingNearbyHero slug="victoria-park-nuwara-eliya" />
     <figure style="max-width: 720px; margin: 0 0 1.5rem;">
       <img src="/images/victoria-park-sandunruki.webp" width="1400" height="887" style="max-width: 100%; height: auto;" alt="වික්ටෝරියා උද්‍යානයේ පොකුණ සහ තණබිම් · Pond and lawns inside Victoria Park" />
       <figcaption lang="en">Photo: Sandunruki at English Wikipedia. Resized and converted to WebP by <a href="https://www.ceylonstoryline.lk/destinations/victoria-park-nuwara-eliya/">Ceylon Storyline</a>. <a href="https://commons.wikimedia.org/wiki/File:Victoria_Park,_by_Sandunruki.jpg">Original</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</figcaption>
     </figure>
     <section lang="si">
-      <h1>වික්ටෝරියා උද්‍යානය, නුවරඑළිය</h1>
+      <h2>වික්ටෝරියා උද්‍යානය, නුවරඑළිය</h2>
       <p>නුවරඑළිය නගර මධ්‍යයේ පිහිටි වික්ටෝරියා උද්‍යානය මල් පාත්ති, තණබිම් සහ ගස් අතර ඇවිදීමට සුදුසු නගර උද්‍යානයකි. මධ්‍යම පළාත් සංචාරක දෙපාර්තමේන්තුව මාර්තු සහ අප්‍රේල් මාසවල මල් පිපීමත්, දේශීය හා සංක්‍රමණික පක්ෂීන් දැකිය හැකි බවත් සඳහන් කරයි. මල් සහ පක්ෂීන් දැකීම දිනෙන් දින වෙනස් විය හැක.</p>
       <ExistingNearbyFacts slug="victoria-park-nuwara-eliya" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>
       <details><summary>වික්ටෝරියා උද්‍යානය සහ Gregory Park එකම තැනද?</summary><p>දෙක වෙනම ස්ථාන වේ. නගර මධ්‍යයේ මල් උයනක ඇවිදීමට වික්ටෝරියා උද්‍යානය තෝරන්න. වැව අසල සංචාරයක් සඳහා Gregory Park සලකන්න.</p></details>
       <details><summary>නගරයේ සිට එහි යන්නේ කෙසේද?</summary><p>නුවරඑළිය නගර මධ්‍යයේ Victoria Park සොයන්න. <a href="https://www.waze.com/live-map/directions/lk/cp/nuwara-eliya/victoria-park-entrance?to=place.ChIJtUg8q1OA4zoRebnO2v7bRQw">Uda Pussellawa Road සිතියම් ලකුණ</a> පැමිණීම සැලසුම් කිරීමට උපකාරී වේ. එදින භාවිත කරන පිවිසුම සහ ටිකට් කවුන්ටරය නගර සභාවෙන් තහවුරු කරගන්න.</p></details>
       <details><summary>මල් බලන්න සුදුසු කාලය කුමක්ද?</summary><p>පළාත් සංචාරක දෙපාර්තමේන්තුව මාර්තු සහ අප්‍රේල් මල් පිපෙන කාලයක් ලෙස සඳහන් කරයි. නිශ්චිත මල් වර්ගයක් දැකීම සඳහා එදින තත්ත්වය කලින් විමසන්න.</p></details>
-      <details><summary>උද්‍යානයේ පක්ෂීන් නිරීක්ෂණය කළ හැකිද?</summary><p>නිල සංචාරක විස්තරයේ දේශීය හා සංක්‍රමණික පක්ෂීන් සඳහන් වේ. දුරදක්නයක් රැගෙන මාර්ගයෙන් නිහඬව නිරීක්ෂණය කරන්න. විශේෂයක් දැකීම සහතික කළ නොහැක.</p></details>
+      <details><summary>උද්‍යානයේ පක්ෂීන් නිරීක්ෂණය කළ හැකිද?</summary><p>නිල සංචාරක විස්තරයේ දේශීය හා සංක්‍රමණික පක්ෂීන් සඳහන් වේ. දුරදක්නයක් රැගෙන මාර්ගයෙන් නිහඬව නිරීක්ෂණය කරන්න.</p></details>
       <details><summary>විවෘත වේලාව සහ අවසන් ඇතුළත් කිරීමේ වේලාව දැනගන්නේ කෙසේද?</summary><p><a href="https://www.cp.gov.lk/web/institutions/?id=43&amp;lang=en">නුවරඑළිය මහ නගර සභාව</a> අමතා ඔබ යන දිනයේ විවෘත වේලාව, අවසන් ඇතුළත් කිරීමේ වේලාව සහ වසා දැමීම වෙන වෙනම අසන්න. දුරකථනය +94 52 222 2275.</p></details>
       <details><summary>ටිකට් ගාස්තුව සහ මිලදී ගැනීමේ ක්‍රමය දැනගන්නේ කෙසේද?</summary><p>ඔබට අදාළ ප්‍රවේශ ගාස්තුව, ටිකට් ලබාගන්නා ස්ථානය සහ පිළිගන්නා ගෙවීම් ක්‍රම නගර සභාවෙන් විමසන්න. 2022 ගැසට් පත්‍රයේ ගාස්තු වර්තමාන ගාස්තු ලෙස භාවිත නොකරන්න.</p></details>
     </section>

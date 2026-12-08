@@ -1,0 +1,344 @@
+{
+  "hakgala-botanic-gardens": {
+    "kind": {
+      "en": "Botanic garden",
+      "si": "උද්භිද උද්‍යානය"
+    },
+    "stay": {
+      "en": "90–120 minutes",
+      "si": "මිනිත්තු 90–120"
+    },
+    "intro": {
+      "en": "A terraced highland garden below Hakgala Rock, with roses, ferns and specimen trees.",
+      "si": "රෝස, පර්ණාංග හා විවිධ වෘක්ෂ ඇති හක්ගල පර්වතයට පහළ කඳුකර උද්‍යානයකි."
+    },
+    "route": {
+      "en": "From the main gate, look at the route board and pick the rose garden or fernery first. Return by a signed path before the garden closes.",
+      "si": "ප්‍රධාන ගේට්ටුවෙන් සිතියම් පුවරුව බලා මුලින් රෝස උයන හෝ පර්ණාංග ප්‍රදේශය තෝරන්න. උද්‍යානය වසන්නට පෙර පුවරු සහිත මාවතකින් ආපසු එන්න."
+    },
+    "experience": {
+      "en": "The garden began in 1861 as a cinchona cultivation station. The terraces and arboretum show how the collection now occupies the hillside.",
+      "si": "උද්‍යානය 1861 දී සින්කෝනා වගා මධ්‍යස්ථානයක් ලෙස ආරම්භ විය. වගා තට්ටු හා වෘක්ෂ එකතුව අද කඳු බෑවුමේ විහිදෙන හැටි බලන්න."
+    },
+    "photo": {
+      "en": "Include a terrace edge and Hakgala Rock in the background from a garden path.",
+      "si": "උද්‍යාන මාවතකින් තට්ටු මායිමක් සහ හක්ගල පර්වතය පසුබිමට ගන්න."
+    },
+    "lodging": {
+      "en": "Return to Nuwara Eliya for a wider choice of stays, or choose the Badulla Road side for an early garden start.",
+      "si": "වැඩි නවාතැන් තේරීමකට නුවරඑළියට ආපසු යන්න. උදෑසන උද්‍යානයට යාමට බදුල්ල පාර පැත්ත තෝරන්න."
+    },
+    "highlight": {
+      "en": "Rose beds, fernery and an arboretum on separate levels of the garden.",
+      "si": "උද්‍යානයේ වෙන වෙනම මට්ටම්වල රෝස පාත්ති, පර්ණාංග ප්‍රදේශය හා වෘක්ෂ එකතුව ඇත."
+    },
+    "tip": {
+      "en": "For a shorter visit, pick one planted area rather than walking all the terraces. Ask at the ticket counter which path best fits a stroller.",
+      "si": "කෙටි ගමනකට සියලු තට්ටු වෙනුවට එක් වගා ප්‍රදේශයක් තෝරන්න. ළමා රථයකට සුදුසු මාවත ප්‍රවේශ කවුළුවෙන් අසන්න."
+    }
+  },
+  "galways-land-national-park": {
+    "kind": {
+      "en": "National park and forest trail",
+      "si": "ජාතික වනෝද්‍යානය සහ වන මාවත"
+    },
+    "stay": {
+      "en": "60–90 minutes",
+      "si": "මිනිත්තු 60–90"
+    },
+    "intro": {
+      "en": "A compact forest walk and a quiet birdwatching stop close to Nuwara Eliya.",
+      "si": "නුවරඑළිය අසල කෙටි වන පාගමනක් හා නිහඬ පක්ෂි නිරීක්ෂණ නැවතුමකි."
+    },
+    "route": {
+      "en": "Start at the ticket office, ask which marked loop is open, and take an unhurried walk back to the same gate.",
+      "si": "ප්‍රවේශ පත්‍ර කාර්යාලයෙන් පටන් ගෙන විවෘත සලකුණු කළ වට මාවත අසන්න. එම ගේට්ටුවටම සෙමින් ආපසු එන්න."
+    },
+    "experience": {
+      "en": "Look for a canopy above the path and smaller birds moving through the understorey. Stop at wider points so other walkers can pass.",
+      "si": "මාවතට ඉහළ ගස් වියන සහ පහළ පැළෑටි අතර යන කුඩා පක්ෂීන් බලන්න. අනෙක් අයට ඉඩ දීමට පළල් තැනක නවතින්න."
+    },
+    "photo": {
+      "en": "Take a forest-layer photo from the marked trail and turn flash off around birds.",
+      "si": "සලකුණු කළ මාවතෙන් වන තට්ටු ඡායාරූපයට ගන්න. පක්ෂීන් අසල ෆ්ලෑෂ් නිවා තබන්න."
+    },
+    "lodging": {
+      "en": "Upper Lake Road suits an early forest visit. Central Nuwara Eliya simplifies a later town loop.",
+      "si": "උදෑසන වන සංචාරයට ඉහළ වැව පාරේ නවතින්න. පසුව නගරය බැලීමට නගර මධ්‍යය පහසුය."
+    },
+    "highlight": {
+      "en": "Tree cover, a cooler walking surface and time to listen for forest birds.",
+      "si": "ගස් ආවරණය, සිසිල් පාමඟ සහ වන පක්ෂීන්ට සවන් දීමට කාලය."
+    },
+    "tip": {
+      "en": "Bring binoculars and keep your group quiet. After rain, check the nearest level trail option at the ticket office.",
+      "si": "දුරදක්නයක් ගෙන නිහඬව ගමන් කරන්න. වැස්සෙන් පසු ආසන්න සමතලා පාමඟ ගැන ප්‍රවේශ කවුළුවෙන් අසන්න."
+    }
+  },
+  "victoria-park-nuwara-eliya": {
+    "kind": {
+      "en": "Town garden",
+      "si": "නගර උද්‍යානය"
+    },
+    "stay": {
+      "en": "35–60 minutes",
+      "si": "මිනිත්තු 35–60"
+    },
+    "intro": {
+      "en": "A town-centre garden circuit with flower beds, lawns and quieter birdwatching paths.",
+      "si": "මල් පාත්ති, තණබිම් හා නිහඬ පක්ෂි මාවත් සහිත නගර මධ්‍යයේ උද්‍යාන වටයකි."
+    },
+    "route": {
+      "en": "Enter at the ticket gate, take the main flower-bed path, then look for birds beside the quieter trees before returning to the exit.",
+      "si": "ප්‍රවේශ පත්‍ර ගේට්ටුවෙන් ඇතුළු වී ප්‍රධාන මල් පාත්ති මාවත ගන්න. පිටවීමට පෙර නිහඬ ගස් අසල පක්ෂීන් බලන්න."
+    },
+    "experience": {
+      "en": "The garden took Queen Victoria’s name in 1897. Its formal planted beds and open lawns form the central walking circuit.",
+      "si": "උද්‍යානයට 1897 දී වික්ටෝරියා රැජිනගේ නම ලැබිණි. සැලසුම් කළ මල් පාත්ති හා විවෘත තණබිම් ප්‍රධාන පාගමන් වටය සාදයි."
+    },
+    "photo": {
+      "en": "Frame the flower beds from a path, with a mature tree or the pond behind them.",
+      "si": "මාවතේ සිට මල් පාත්ති රාමු කර පසුබිමට විශාල ගසක් හෝ පොකුණ ගන්න."
+    },
+    "lodging": {
+      "en": "Stay in the town centre to pair the garden and old post office without a separate car trip.",
+      "si": "වෙනම රථ ගමනක් නැතිව උද්‍යානය හා පැරණි තැපැල් කාර්යාලය එක් කිරීමට නගර මධ්‍යයේ නවතින්න."
+    },
+    "highlight": {
+      "en": "Flower borders beside open lawns, with quieter corners around the trees and pond.",
+      "si": "විවෘත තණබිම් අසල මල් මායිම් සහ ගස් හා පොකුණ අසල නිහඬ තැන්."
+    },
+    "tip": {
+      "en": "If birdwatching is the priority, save the quieter paths for the beginning of your visit and return through the flower beds.",
+      "si": "පක්ෂි නිරීක්ෂණයට ප්‍රමුඛත්වය නම් මුලින් නිහඬ මාවත් භාවිත කර මල් පාත්ති හරහා ආපසු එන්න."
+    }
+  },
+  "nuwara-eliya-post-office": {
+    "kind": {
+      "en": "Historic street frontage",
+      "si": "ඓතිහාසික වීදි ගොඩනැගිල්ල"
+    },
+    "stay": {
+      "en": "15–20 minutes outside",
+      "si": "පිටත නැරඹීමට මිනිත්තු 15–20"
+    },
+    "intro": {
+      "en": "A red-brick landmark and clock tower on Queen Elizabeth Drive.",
+      "si": "ක්වීන් එලිසබෙත් ඩ්‍රයිව්හි රතු ගඩොල් ගොඩනැගිල්ලක් සහ ඔරලෝසු කුලුනකි."
+    },
+    "route": {
+      "en": "Start on the public pavement, look up at the clock tower and brick detailing, then continue on foot to Victoria Park.",
+      "si": "පොදු පදික මාවතෙන් පටන් ගෙන කුලුන හා ගඩොල් සැරසිලි බලන්න. ඉන්පසු වික්ටෝරියා උද්‍යානයට ඇවිද යන්න."
+    },
+    "experience": {
+      "en": "The historic building links the hill town’s streetscape to its postal history. The brickwork and tower are the points to look for from the street.",
+      "si": "ඓතිහාසික ගොඩනැගිල්ල කඳුකර නගරයේ වීදිය තැපැල් ඉතිහාසයට සම්බන්ධ කරයි. වීදියෙන් ගඩොල් බැම්ම සහ කුලුන බලන්න."
+    },
+    "photo": {
+      "en": "Use the public pavement and leave room for pedestrians. The clock tower fits well in a vertical frame.",
+      "si": "පොදු පදික මාවත භාවිත කර පදිකයන්ට ඉඩ දෙන්න. ඔරලෝසු කුලුන සිරස් රාමුවකට ගැළපේ."
+    },
+    "lodging": {
+      "en": "A town-centre stay puts the old post office and Victoria Park in the same walking outing.",
+      "si": "නගර මධ්‍යයේ නවාතැනකින් පැරණි තැපැල් කාර්යාලය හා වික්ටෝරියා උද්‍යානය එකම පාගමනකට ගත හැකිය."
+    },
+    "highlight": {
+      "en": "Look up at the clock tower first, then read the brick details from the pavement.",
+      "si": "මුලින් ඔරලෝසු කුලුන දෙස බලන්න. ඉන්පසු පදික මාවතෙන් ගඩොල් සැරසිලි නිරීක්ෂණය කරන්න."
+    },
+    "tip": {
+      "en": "Keep the building visit and postal errands separate in your plans. Ask the Department of Posts for the serving counter when you need a stamp or parcel service.",
+      "si": "ගොඩනැගිල්ල බැලීම හා තැපැල් කටයුතු වෙනම සැලසුම් කරන්න. මුද්දර හෝ පාර්සල් සේවාව සඳහා සේවා කවුළුව තැපැල් දෙපාර්තමේන්තුවෙන් අසන්න."
+    }
+  },
+  "seetha-amman-kovil": {
+    "kind": {
+      "en": "Hindu temple",
+      "si": "හින්දු කෝවිල"
+    },
+    "stay": {
+      "en": "20–40 minutes",
+      "si": "මිනිත්තු 20–40"
+    },
+    "intro": {
+      "en": "A hillside worship stop on Badulla Road associated with the Ramayana tradition.",
+      "si": "රාමායණ සම්ප්‍රදායට සම්බන්ධ බදුල්ල පාරේ කඳු බෑවුමක වන්දනා නැවතුමකි."
+    },
+    "route": {
+      "en": "Use the signed entrance, follow the footwear instructions and ask attendants which courtyard or shrine areas visitors can enter.",
+      "si": "පුවරු සහිත පිවිසුමෙන් ගොස් පාවහන් උපදෙස් පිළිපදින්න. අමුත්තන්ට යා හැකි මිදුල් හා දේව මන්දිර කොටස් භාරකරුවන්ගෙන් අසන්න."
+    },
+    "experience": {
+      "en": "Seetha Eliya is part of a Ramayana pilgrimage circuit. Look at the colour and sculpted details of the shrine frontage while making room for worshippers.",
+      "si": "සීතාඑළිය රාමායණ වන්දනා මාර්ගයේ කොටසකි. වන්දනාකරුවන්ට ඉඩ දී දේව මන්දිරයේ වර්ණ හා මූර්ති සැරසිලි බලන්න."
+    },
+    "photo": {
+      "en": "Use the permitted courtyard for exterior details and ask before photographing a shrine or ceremony.",
+      "si": "පිටත සැරසිලි සඳහා අවසර ඇති මිදුල භාවිත කරන්න. මන්දිරය හෝ පූජාවක් ඡායාරූපයට ගැනීමට පෙර අසන්න."
+    },
+    "lodging": {
+      "en": "Stay in Nuwara Eliya and pair the temple with Hakgala on the same road outing.",
+      "si": "නුවරඑළියේ නවතිමින් එකම රථ ගමනේදී කෝවිල හා හක්ගල යා කරන්න."
+    },
+    "highlight": {
+      "en": "A compact stop with carved shrine details in a wooded, streamside setting.",
+      "si": "ගස් සහ දිය පහර අසල කැටයම් කළ දේව මන්දිර විස්තර සහිත කෙටි නැවතුමකි."
+    },
+    "tip": {
+      "en": "Keep your shoulders and knees covered and leave the main approach clear during worship.",
+      "si": "උරහිස් හා දණහිස් වසාගෙන වන්දනාව අතරතුර ප්‍රධාන පිවිසුමට ඉඩ දෙන්න."
+    }
+  },
+  "pedro-tea-estate": {
+    "kind": {
+      "en": "Working tea estate",
+      "si": "ක්‍රියාත්මක තේ වත්ත"
+    },
+    "stay": {
+      "en": "30–60 minutes for a short stop",
+      "si": "කෙටි නැවතුමට මිනිත්තු 30–60"
+    },
+    "intro": {
+      "en": "A working plantation and factory near town, with hillside tea rows and a separate tea shop.",
+      "si": "නගරය අසල තේ පේළි, කර්මාන්තශාලාව හා වෙනම තේ අලෙවිසල ඇති ක්‍රියාත්මක වත්තකි."
+    },
+    "route": {
+      "en": "Start at the visitor entrance, choose a factory session or a brief shop stop, then return to the main road rather than crossing estate tracks.",
+      "si": "අමුත්තන්ගේ පිවිසුමෙන් පටන් ගෙන කර්මාන්තශාලා වාරයක් හෝ කෙටි අලෙවිසල් නැවතුමක් තෝරන්න. වතු මාවත් හරහා නොගොස් ප්‍රධාන පාරට ආපසු යන්න."
+    },
+    "experience": {
+      "en": "Compare the plantation’s contour rows with the working buildings. A factory visit explains the stages between picking and finished tea.",
+      "si": "කඳු හැඩයට අනුව යන තේ පේළි වැඩ කරන ගොඩනැගිලි සමඟ සසඳන්න. කර්මාන්තශාලා සංචාරයකින් නෙළීම හා නිමි තේ අතර පියවර දැකිය හැකිය."
+    },
+    "photo": {
+      "en": "Frame the contour rows from an authorized visitor area. Check the factory’s photography rules before entering.",
+      "si": "අවසර ඇති අමුත්තන්ගේ ප්‍රදේශයෙන් තේ පේළි රාමු කරන්න. ඇතුළට යාමට පෙර ඡායාරූප නීති බලන්න."
+    },
+    "lodging": {
+      "en": "Choose a town base for an easy return after touring the Kandapola Road side.",
+      "si": "කඳපොළ පාර පැත්ත නැරඹීමෙන් පසු පහසුවෙන් ආපසු යාමට නගරයේ නවාතැනක් තෝරන්න."
+    },
+    "highlight": {
+      "en": "The visitor area lets you see the tea rows and factory in the same hillside view.",
+      "si": "අමුත්තන්ගේ ප්‍රදේශයෙන් තේ පේළි හා කර්මාන්තශාලාව එකම කඳු බෑවුම් දර්ශනයක පෙනේ."
+    },
+    "tip": {
+      "en": "Wear closed shoes if booking a factory visit, and follow the host’s path through the working areas.",
+      "si": "කර්මාන්තශාලා සංචාරයකට වසා ඇති පාවහන් පළඳින්න. වැඩ කරන තැන් හරහා මඟපෙන්වන්නා දෙන මාර්ගය අනුගමනය කරන්න."
+    }
+  },
+  "nuwara-eliya-golf-club": {
+    "kind": {
+      "en": "Golf course and clubhouse",
+      "si": "ගොල්ෆ් පිටිය හා සමාජ ගොඩනැගිල්ල"
+    },
+    "stay": {
+      "en": "Allow the reserved playing slot",
+      "si": "වෙන් කළ ක්‍රීඩා වේලාව තබන්න"
+    },
+    "intro": {
+      "en": "A working golf club with a hill-town course and clubhouse near the centre.",
+      "si": "නගර මධ්‍යය අසල කඳුකර පිටියක් හා සමාජ ගොඩනැගිල්ලක් ඇති ක්‍රියාත්මක ගොල්ෆ් සමාජයකි."
+    },
+    "route": {
+      "en": "Check in at reception or the pro shop, collect your course instructions and follow the playing order assigned by the club.",
+      "si": "පිළිගැනීමේ කවුළුවෙන් හෝ උපකරණ අලෙවිසලෙන් ලියාපදිංචි වී පිටියේ උපදෙස් ලබා සමාජය දෙන ක්‍රීඩා පිළිවෙළ අනුගමනය කරන්න."
+    },
+    "experience": {
+      "en": "The club’s landscape is organized around play. From permitted spaces, compare the broad fairways, trees and clubhouse setting.",
+      "si": "සමාජ භූදර්ශනය ක්‍රීඩාව සඳහා සැලසුම් කර ඇත. අවසර ඇති තැන්වලින් පුළුල් ක්‍රීඩා මං, ගස් හා සමාජ ගොඩනැගිල්ල සසඳන්න."
+    },
+    "photo": {
+      "en": "Ask staff for a clubhouse-side position outside the line of play.",
+      "si": "ක්‍රීඩා මාර්ගයෙන් පිටත සමාජ ගොඩනැගිල්ල පැත්තේ තැනක් කාර්ය මණ්ඩලයෙන් අසන්න."
+    },
+    "lodging": {
+      "en": "Stay centrally for an early tee time and a short transfer back from the club.",
+      "si": "උදෑසන ක්‍රීඩා වේලාවකට හා කෙටි ආපසු රථ ගමනකට නගර මධ්‍යයේ නවතින්න."
+    },
+    "highlight": {
+      "en": "A clubhouse check-in and organized course circuit, with fairways framed by town trees.",
+      "si": "පිළිගැනීමේ කවුළුවක් හා නියමිත පිටියේ වටයක් ඇත. නගරයේ ගස් ක්‍රීඩා මං වට කරයි."
+    },
+    "tip": {
+      "en": "Ask the pro shop about dress, equipment and caddie arrangements when you reserve your time.",
+      "si": "වේලාව වෙන්කරන විට ඇඳුම්, උපකරණ හා පිටියේ සහායකයා ගැන උපකරණ අලෙවිසලෙන් අසන්න."
+    }
+  },
+  "horton-plains-national-park": {
+    "kind": {
+      "en": "National park and upland circuit",
+      "si": "ජාතික වනෝද්‍යානය සහ උස්බිම් වට මාවත"
+    },
+    "stay": {
+      "en": "Allow a half day for driving, entry and the circuit",
+      "si": "රථ ගමන, ප්‍රවේශය හා පාගමනට අර්ධ දිනයක් තබන්න"
+    },
+    "intro": {
+      "en": "Highland grassland, cloud forest and a walking circuit to World’s End and Baker’s Falls.",
+      "si": "කඳුකර තණබිම්, වලාකුළු වනය සහ ලෝකාන්තය හා බේකර් ඇල්ල වෙත වට පාගමනකි."
+    },
+    "route": {
+      "en": "Buy the day permit, start at the signed trail entrance and follow the marked circuit. Reach the open viewpoints early and keep time for the return leg.",
+      "si": "දින බලපත්‍රය ගෙන පුවරු සහිත පාමඟෙන් පටන් ගෙන නියමිත වට මාවත අනුගමනය කරන්න. විවෘත නැරඹුම් තැන්වලට කලින් ළඟා වී ආපසු කොටසට කාලය තබන්න."
+    },
+    "experience": {
+      "en": "The circuit passes from open grassland into montane forest, with cliffs and a waterfall on the marked route. Follow signs at the junctions.",
+      "si": "වට මාවත විවෘත තණබිමෙන් කඳුකර වනයට යයි. පර්වත සහ ඇල්ල සලකුණු කළ මාර්ගයේ ඇත. මංසන්ධිවල පුවරු පිළිපදින්න."
+    },
+    "photo": {
+      "en": "Photograph the escarpment from back on the viewing platform. Use a trail-side position for the grassland and forest contrast.",
+      "si": "නැරඹුම් වේදිකාවේ මායිමෙන් පසුපස සිට පර්වතය ඡායාරූපයට ගන්න. තණබිම හා වනය අතර වෙනස මාවත අසලින් රාමු කරන්න."
+    },
+    "lodging": {
+      "en": "Stay in Nuwara Eliya with a prearranged early driver, or pick accommodation on the Pattipola side for that approach.",
+      "si": "කලින් රියැදුරෙකු සූදානම් කර නුවරඑළියේ නවතින්න. පට්ටිපොළ පිවිසුම සඳහා එම පැත්තේ නවාතැනක් තෝරන්න."
+    },
+    "highlight": {
+      "en": "Cloud forest alternates with open plateau views along a single waymarked circuit.",
+      "si": "එකම පුවරු සහිත වට මාවතේ වලාකුළු වනය හා විවෘත සානුව මාරුවෙන් මාරුවට පෙනේ."
+    },
+    "tip": {
+      "en": "Carry drinking water and a warm layer. Stay back from cliff edges and follow ranger instructions at trail junctions.",
+      "si": "පානීය ජලය හා උණුසුම් ඇඳුමක් ගෙන එන්න. පර්වත මායිම්වලින් ඈත්ව මංසන්ධිවල නිලධාරීන්ගේ උපදෙස් පිළිපදින්න."
+    }
+  },
+  "new-zealand-farm-pattipola": {
+    "kind": {
+      "en": "Working dairy and visitor farm",
+      "si": "ක්‍රියාත්මක කිරි ගොවිපළ සහ නැරඹුම් පරිශ්‍රය"
+    },
+    "stay": {
+      "en": "45–75 minutes plus the drive",
+      "si": "රථ ගමනට අමතරව මිනිත්තු 45–75"
+    },
+    "intro": {
+      "en": "Pattipola’s dairy visit combines open pasture views with a look at milk production.",
+      "si": "පට්ටිපොළ කිරි ගොවිපළේදී විවෘත තණබිම් හා කිරි නිෂ්පාදන ක්‍රියාවලිය දැකිය හැකිය."
+    },
+    "route": {
+      "en": "At the Pattipola visitor gate, buy the relevant ticket and ask where the milking parlour visit begins. Follow the signed visitor route back to the entrance.",
+      "si": "පට්ටිපොළ අමුත්තන්ගේ ගේට්ටුවෙන් අදාළ ටිකට්පත ගෙන කිරි දොවන මධ්‍යස්ථානයේ සංචාරය ඇරඹෙන්නේ කොතැනින්දැයි අසන්න. පුවරු සහිත මාර්ගයෙන් පිවිසුමට ආපසු එන්න."
+    },
+    "experience": {
+      "en": "Compare the open pasture and the working milking facilities. The operator lists Pattipola separately from its Ambewela farm.",
+      "si": "විවෘත තණබිම් හා කිරි දොවන වැඩ පහසුකම් සසඳන්න. පට්ටිපොළ සහ අඹේවෙල වෙනම ගොවිපළ ලෙස පවත්වාගෙන යයි."
+    },
+    "photo": {
+      "en": "Take a pasture view from the visitor boundary and leave the animals space.",
+      "si": "අමුත්තන්ගේ මායිමෙන් තණබිම ඡායාරූපයට ගෙන සතුන්ට ඉඩ දෙන්න."
+    },
+    "lodging": {
+      "en": "Use Nuwara Eliya as a base or stay near Pattipola if you are combining the farm with an early Horton Plains start.",
+      "si": "නුවරඑළියේ නවතින්න. පසුදා උදෑසන හෝර්ටන් තැන්නත් යන්නේ නම් පට්ටිපොළ අසල නවාතැනක් තෝරන්න."
+    },
+    "highlight": {
+      "en": "Open grazing fields and a visitor programme at a working dairy.",
+      "si": "විවෘත තණබිම් සහ ක්‍රියාත්මක කිරි ගොවිපළක අමුත්තන්ගේ වැඩසටහනක්."
+    },
+    "tip": {
+      "en": "Keep children beside you near animal enclosures and ask staff before touching or feeding any animal.",
+      "si": "සතුන්ගේ ආවරණ අසල දරුවන් ළඟින් තබන්න. සතුන් ඇල්ලීමට හෝ පෝෂණය කිරීමට පෙර කාර්ය මණ්ඩලයෙන් විමසන්න."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+---
+import NearbyRating from './NearbyRating.astro';
+import editorial from '../data/existing-nearby-editorial.json';
+import { existingNearby, placeMap } from '../data/existing-nearby';
+import { legacyPractical } from '../data/nearby-practical';
+
+interface Props {
+  slug: keyof typeof editorial;
+}
+
+const { slug } = Astro.props;
+const entry = existingNearby.find(([id]) => id === slug);
+if (!entry) throw new Error('Missing visitor facts for ' + slug);
+const [, name, nameSi, area] = entry;
+const { intro } = editorial[slug];
+const { hours } = legacyPractical(slug);
+const map = placeMap(name, area);
+---
+<header class="guide-block">
+  <h1>{nameSi} <span lang="en">· {name}</span></h1>
+  <p>{intro.si}</p>
+  <p lang="en">{intro.en}</p>
+  <NearbyRating {slug} language="si" />
+  <p>{hours.si}</p>
+  <p lang="en">{hours.en}</p>
+  <p><a href={map}>ස්ථානය බලන්න <span lang="en">· View location</span></a></p>
+  <p><a href="#visit-si">සිංහලෙන් කියවන්න</a> · <a href="#visit-en" lang="en">Read in English</a></p>
+</header>

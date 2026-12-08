@@ -1,32 +1,71 @@
 ---
 import NearbyRouteLinks from './NearbyRouteLinks.astro';
 import NearbyRating from './NearbyRating.astro';
+import editorial from '../data/existing-nearby-editorial.json';
 import { existingNearby, placeMap } from '../data/existing-nearby';
+import { legacyPractical } from '../data/nearby-practical';
 
 interface Props {
-  slug: string;
+  slug: keyof typeof editorial;
   language: 'si' | 'en';
 }
 
 const { slug, language } = Astro.props;
 const place = existingNearby.find(([id]) => id === slug);
 if (!place) throw new Error('Missing visitor facts for ' + slug);
-const [, name, , area, areaSi, manager, managerSi, source, travel, travelSi] = place;
+const [, name, nameSi, area, areaSi, manager, managerSi, source, travel, travelSi] = place;
 const si = language === 'si';
+const title = si ? nameSi : name;
+const entry = editorial[slug];
+const info = legacyPractical(slug);
 const map = placeMap(name, area);
+const directions = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
+  api: '1', origin: 'Gregory Park, Nuwara Eliya, Sri Lanka', destination: name + ', ' + area + ', Sri Lanka',
+});
 ---
-<section aria-label={si ? 'මූලික තොරතුරු' : 'Visitor information'}>
-  <h2>{si ? 'මූලික තොරතුරු' : 'Visitor information'}</h2>
-  <dl>
-    <dt>{si ? 'ලිපිනය සහ ප්‍රදේශය' : 'Address and area'}</dt>
-    <dd>{si ? areaSi : area}</dd>
-    {manager && <><dt>{si ? 'කළමනාකරණය' : 'Management'}</dt><dd><a href={source}>{si ? managerSi : manager}</a></dd></>}
-  </dl>
+<section id={si ? 'visit-si' : 'visit-en'} class="guide-block" lang={language} aria-label={si ? 'ගමන් මාර්ගෝපදේශය' : 'Visitor guide'}>
+  <h2>{si ? 'නැරඹීම ආරම්භ කරන්න' : 'Explore ' + title}</h2>
+  <p>{entry.intro[language]}</p>
+  <h2>{si ? 'ගමන සැලසුම් කරන්න' : 'Plan your visit'}</h2>
+  <p>{entry.stay[language]}.</p>
+  <h2>{si ? 'විශේෂත්වය' : 'Highlights'}</h2>
+  <p>{entry.highlight[language]}</p>
+  <h2>{si ? title + ' ගැන' : 'About ' + title}</h2>
+  <p><strong>{si ? 'කළමනාකරණය' : 'Management'}</strong> · <a href={source}>{si ? managerSi : manager}</a></p>
+  <h2>{si ? 'මූලික තොරතුරු' : 'Basic information'}</h2>
+  <table class="visitor-facts">
+    <caption class="sr-only">{title}</caption>
+    <tbody>
+      <tr><th scope="row">{si ? 'ස්ථානය' : 'Place name'}</th><td>{title}</td></tr>
+      <tr><th scope="row">{si ? 'ලිපිනය හෝ ප්‍රදේශය' : 'Address or access area'}</th><td>{si ? areaSi : area}</td></tr>
+      <tr><th scope="row">{si ? 'ස්ථාන වර්ගය' : 'Type'}</th><td>{entry.kind[language]}</td></tr>
+      <tr><th scope="row">{si ? 'නිර්දේශිත කාලය' : 'Suggested time'}</th><td>{entry.stay[language]}</td></tr>
+    </tbody>
+  </table>
+  <h2>{si ? 'විවෘත වේලාව' : 'Opening and access'}</h2>
+  <p>{info.hours[language]}</p>
+  <h2>{si ? 'ප්‍රවේශ පත්‍ර හා ගාස්තු' : 'Tickets and fees'}</h2>
+  <p>{info.fees[language]}</p>
+  <p><a href={info.source ?? source}>{si ? 'ප්‍රවේශ තොරතුරු මූලාශ්‍රය' : 'Visitor information source'}</a></p>
   <h2>{si ? 'පැමිණෙන ආකාරය' : 'Getting there'}</h2>
   <p>{si ? travelSi : travel}</p>
-  <p><a href={map}>{si ? 'Google සිතියමේ දිශා බලන්න' : 'Get directions in Google Maps'}</a></p>
+  <p><a href={directions}>{si ? 'ග්‍රෙගරි උද්‍යානයේ සිට මාර්ගය' : 'Directions from Gregory Park'}</a></p>
+  <h2>{si ? 'ඉතිහාසය සහ අත්දැකීම' : 'History, setting and experience'}</h2>
+  <p>{entry.experience[language]}</p>
+  <h2>{si ? 'ගමන් පිළිවෙළ' : 'Suggested visit'}</h2>
+  <ol><li>{si ? travelSi : travel}</li><li>{entry.route[language]}</li></ol>
+  <h2>{si ? 'නැරඹීමේදී සැලකිලිමත් වන්න' : 'On-site tips'}</h2>
+  <p>{entry.tip[language]}</p>
+  <h2>{si ? 'ඡායාරූප ගන්නා තැන' : 'Photo viewpoint'}</h2>
+  <p>{entry.photo[language]}</p>
+  <h2>{si ? 'නවාතැන්' : 'Where to stay'}</h2>
+  <p>{entry.lodging[language]}</p>
   <h2>{si ? 'නරඹන්නන්ගේ ඇගයීම්' : 'Visitor reviews'}</h2>
   <NearbyRating {slug} {language} />
   <p><a href={map}>{si ? 'Google සිතියමේ මෙම ස්ථානයේ ඇගයීම් බලන්න' : 'Read reviews for this place on Google Maps'}</a></p>
+  <h2>{si ? 'සිතියම සහ ප්‍රවේශය' : 'Map and directions'}</h2>
+  <p>{si ? areaSi : area} · <a href={map}>{si ? 'Google සිතියමේ විවෘත කරන්න' : 'Open this place in Google Maps'}</a></p>
+  <details><summary>{si ? 'නැවතුමට කොපමණ කාලයක් තබන්නද?' : 'How much time should I allow here?'}</summary><p>{entry.stay[language]}.</p></details>
+  <details><summary>{si ? 'හොඳ ඡායාරූපයක් ගන්නේ කොතැනින්ද?' : 'Where is a good place to take a photo?'}</summary><p>{entry.photo[language]}</p></details>
   <NearbyRouteLinks {slug} {language} />
 </section>

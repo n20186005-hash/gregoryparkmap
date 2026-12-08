@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyHero from '../components/ExistingNearbyHero.astro';
 import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -22,10 +23,11 @@ const description = 'Plan a visit to Hakgala Botanic Gardens near Nuwara Eliya: 
   <script type="application/ld+json" set:html={JSON.stringify(gardenSchema)} />
   <SiteHeader linkPrefix="/" />
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li>Hakgala Botanic Gardens</li></ol></nav>
-  <main id="top">
-    <section class="section-pad" aria-labelledby="hakgala-title">
+  <main id="top" class="section-pad">
+    <ExistingNearbyHero slug="hakgala-botanic-gardens" />
+    <section aria-labelledby="hakgala-title" lang="si">
       <div class="section-kicker"><span>සංචාරය</span><span>උද්භිද උද්‍යානය · Botanic gardens</span></div>
-      <h1 id="hakgala-title">හක්ගල උද්භිද උද්‍යානය<br/><em>Hakgala Botanic Gardens</em></h1>
+      <h2 id="hakgala-title">හක්ගල උද්භිද උද්‍යානය<br/><em>Hakgala Botanic Gardens</em></h2>
       <p>හක්ගල උද්භිද උද්‍යානය Gregory Park වෙතින් වෙනම ස්ථානයකි. ජාතික උද්භිද උද්‍යාන දෙපාර්තමේන්තුව අනුව එය නුවරඑළියට ගිනිකොනින් බදුල්ල පාරේ කිලෝමීටර් 9.5ක් පමණ දුරින් පිහිටා ඇත. ස්ථාන දෙකම නැරඹීමට වෙනම මාර්ග ගමනක් සහ ආපසු ප්‍රවාහනය සැලසුම් කරන්න. මෙම අගය නුවරඑළියේ සිට දක්වා ඇති දුරකි; Gregory Park සිට මනින ලද මාර්ග දුරක් නොවේ.</p>
       <figure style="max-width: 900px; margin: 1.5rem 0;">
         <img src="/images/nearby/hakgala-garden.webp" alt="හක්ගල උද්භිද උද්‍යානය · Hakgala Botanic Gardens" width="900" height="567" style="max-width: 100%; height: auto;" />
@@ -37,14 +39,14 @@ const description = 'Plan a visit to Hakgala Botanic Gardens near Nuwara Eliya: 
       <h2>දැකගත හැකි දේ</h2>
       <p>හක්ගල පර්වතය පහළින් පිහිටි උද්‍යානයේ රෝස උයනක්, පර්ණාංග ප්‍රදේශයක් සහ දේශීය, ආවේණික හා හඳුන්වා දුන් ශාක සහිත වෘක්ෂ එකතුවක් දෙපාර්තමේන්තුව විස්තර කරයි. උද්‍යානය පයින් ගවේෂණය කිරීමට එය උපදෙස් දෙයි. විශේෂ මල් වර්ගයක් දැකීමට යන්නේ නම් එම කාලයේ තත්ත්වය කලින් අසන්න. උද්‍යානය 1861 දී සින්කෝනා වගාව පිළිබඳ පර්යේෂණ හා ප්‍රවර්ධනය සඳහා ආරම්භ කරන ලදී.</p>
       <h2>යාමට පෙර</h2>
-      <p>මාර්ග මතුපිට, පඩි, ප්‍රවේශ පහසුකම් සහ වැසිකිළි ගැන උද්‍යානයෙන් කලින් අසන්න; සියලු මාර්ග පඩි රහිත බව තහවුරු කර නැත. ගාස්තුව, බස්සවන ස්ථානය සහ ආපසු රැගෙන යන ස්ථානය රියදුරු සමඟ එකඟ කරගන්න. වැසි හෝ මීදුම සඳහා කාලය ඉතිරි කර උද්‍යානයේ සංඥා සහ කාර්ය මණ්ඩලයේ උපදෙස් අනුගමනය කරන්න.</p>
+      <p>මාර්ග මතුපිට, පඩි, ප්‍රවේශ පහසුකම් සහ වැසිකිළි ගැන උද්‍යානයෙන් කලින් අසන්න; ගාස්තුව, බස්සවන ස්ථානය සහ ආපසු රැගෙන යන ස්ථානය රියදුරු සමඟ එකඟ කරගන්න. වැසි හෝ මීදුම සඳහා කාලය ඉතිරි කර උද්‍යානයේ සංඥා සහ කාර්ය මණ්ඩලයේ උපදෙස් අනුගමනය කරන්න.</p>
       <section aria-labelledby="faq-si"><h2 id="faq-si">නිතර අසන ප්‍රශ්න</h2>
         <details><summary>හක්ගල උද්‍යානය පිහිටා ඇත්තේ කොහේද?</summary><p>දෙපාර්තමේන්තුව අනුව එය නුවරඑළියට ගිනිකොනින් බදුල්ල පාරේ කිලෝමීටර් 9.5ක් පමණ දුරින් පිහිටා ඇත. Gregory Park සිට ගමන් මාර්ගය වෙනම සැලසුම් කරන්න.</p></details>
         <details><summary>ටිකට් ලබාගන්නේ කොතැනින්ද?</summary><p>දෙපාර්තමේන්තුව ප්‍රධාන පිවිසුමේ ටිකට් කවුන්ටරයක් සඳහන් කරයි. ඔබේ ගමනට අවශ්‍ය පිවිසුම සහ වත්මන් ගාස්තුව කලින් තහවුරු කරන්න.</p></details>
         <details><summary>උද්‍යානයේ සහ ටිකට් කවුන්ටරයේ වේලාව එකමද?</summary><p>නිල පිටුවේ උද්‍යානය පෙ.ව. 7.30–ප.ව. 6.00 ලෙසත් ටිකට් නිකුත් කිරීම පෙ.ව. 7.30–ප.ව. 5.00 ලෙසත් සඳහන් වේ. පිටත්වීමට පෙර වෙනස්කම් පරීක්ෂා කරන්න.</p></details>
         <details><summary>Gregory Park ටිකට් පත හක්ගලටත් වලංගුද?</summary><p>එසේ යැයි උපකල්පනය නොකරන්න. ස්ථාන දෙක වෙනමය; හක්ගල සඳහා අදාළ ප්‍රවේශ ගාස්තුව උද්‍යානයෙන් අසන්න.</p></details>
         <details><summary>උද්‍යානයේ මොනවා දැකිය හැකිද?</summary><p>දෙපාර්තමේන්තුව රෝස උයන, පර්ණාංග ප්‍රදේශය සහ වෘක්ෂ එකතුව විස්තර කරයි. විශේෂ මල් දැකීමට යන්නේ නම් වත්මන් තත්ත්වය අසන්න.</p></details>
-        <details><summary>රෝද පුටුවක් හෝ ළමා රථයක් සඳහා මාර්ග තිබේද?</summary><p>සියලු මාර්ග පඩි රහිත බව තහවුරු කර නැත. ඔබේ ගමනට පෙර මතුපිට, පඩි, වැසිකිළි සහ ලබාගත හැකි සහාය ගැන උද්‍යානයෙන් අසන්න.</p></details>
+        <details><summary>රෝද පුටුවක් හෝ ළමා රථයක් සඳහා මාර්ග තිබේද?</summary><p>ඔබේ ගමනට පෙර මතුපිට, පඩි, වැසිකිළි සහ ලබාගත හැකි සහාය ගැන උද්‍යානයෙන් අසන්න.</p></details>
       </section>
       <div lang="en">
         <h2>Hakgala Botanic Gardens, Nuwara Eliya</h2>
@@ -55,14 +57,14 @@ const description = 'Plan a visit to Hakgala Botanic Gardens near Nuwara Eliya: 
         <h2>What to see</h2>
         <p>The department describes a terraced garden below Hakgala Rock, including a rose garden, a fernery and an arboretum with native, endemic and introduced plants. It recommends exploring on foot. Flower displays vary, so check locally if a particular bloom is the reason for your trip. The garden was established in 1861 for experiments and promotion of cinchona cultivation.</p>
         <h2>Plan your visit</h2>
-        <p>Ask the garden about current path conditions, steps, accessible toilets and assistance before relying on a particular route; step-free access throughout has not been verified. Confirm the fare, drop-off and return pickup with your driver, leave flexibility for rain or mist, and follow garden signs and staff instructions.</p>
+        <p>Ask the garden about current path conditions, steps, accessible toilets and assistance before relying on a particular route. Confirm the fare, drop-off and return pickup with your driver, leave flexibility for rain or mist, and follow garden signs and staff instructions.</p>
         <section aria-labelledby="faq-en"><h2 id="faq-en">Frequently asked questions</h2>
           <details><summary>Where is Hakgala Botanic Gardens?</summary><p>The department places it on Badulla Road, about 9.5 km southeast of Nuwara Eliya. Plan the road journey from Gregory Park separately.</p></details>
           <details><summary>Where do visitors buy tickets?</summary><p>The department describes a ticket counter at the main entrance. Confirm the entrance you need and current admission charges before travelling.</p></details>
           <details><summary>Does ticketing close at the same time as the garden?</summary><p>The official page lists the garden as open 7:30 am–6:00 pm and ticketing as 7:30 am–5:00 pm. Check for changes before leaving.</p></details>
           <details><summary>Does a Gregory Park ticket include Hakgala?</summary><p>Do not assume it does. They are separate destinations; ask the garden about the admission applicable to your visit.</p></details>
           <details><summary>What can visitors see?</summary><p>The department describes a rose garden, a fernery and an arboretum. If you are coming for a particular flower, ask about current displays.</p></details>
-          <details><summary>Are paths suitable for a wheelchair or stroller?</summary><p>Step-free access throughout has not been verified. Ask the garden about surfaces, steps, toilets and assistance before relying on a route.</p></details>
+          <details><summary>Are paths suitable for a wheelchair or stroller?</summary><p>Ask the garden about surfaces, steps, toilets and assistance before relying on a route.</p></details>
         </section>
         <p>Source: <a href="https://botanicgardens.gov.lk/service/botanic-gardens-hakgala/">Department of National Botanic Gardens — Hakgala</a>, accessed 26 November 2026. Check again for operating changes.</p>
       </div>

@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyHero from '../components/ExistingNearbyHero.astro';
 import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -14,12 +15,13 @@ const entity = { '@context': 'https://schema.org', '@type': 'GolfCourse', '@id':
   <SiteHeader linkPrefix="/" />
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Nuwara Eliya Golf Club</li></ol></nav>
   <main class="section-pad">
+    <ExistingNearbyHero slug="nuwara-eliya-golf-club" />
     <figure style="max-width: 900px; margin: 0 0 1.5rem;">
       <img src="/images/nuwara-eliya-golf-club.jpg" width="1600" height="1060" style="max-width: 100%; height: auto;" alt="නුවරඑළිය ගොල්ෆ් පිටිය · Nuwara Eliya Golf Club course" />
       <figcaption lang="en">Nuwara Eliya golf course, 2014. Photo by Balou46. Resized copy, recompressed for this guide, via <a href="https://golfcourseworld.com/golf-courses/nuwara-eliya-golf-club/">Golf Course World</a>. <a href="https://commons.wikimedia.org/wiki/File:LK-nuwara-eliya-golf.jpg">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license">CC BY-SA 3.0</a>.</figcaption>
     </figure>
     <section lang="si">
-      <h1>නුවරඑළිය ගොල්ෆ් සමාජය</h1>
+      <h2>නුවරඑළිය ගොල්ෆ් සමාජය</h2>
       <p>නුවරඑළිය නගරයේ පිහිටි මෙම ගොල්ෆ් පිටියේ අමුත්තන්ටත් ක්‍රීඩා කළ හැකිය. ගමන සැලසුම් කිරීමට පෙර ආරම්භක වේලාව වෙන් කරගෙන ඔබේ හැන්ඩිකැප් සහතිකය සූදානම් කරගන්න.</p>
       <ExistingNearbyFacts slug="nuwara-eliya-golf-club" language="si" />
       <p><a href="https://www.nuwaraeliyagolfclub.com/reservation">නිල වෙන්කිරීම් පෝරමය</a></p>

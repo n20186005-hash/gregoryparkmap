@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyHero from '../components/ExistingNearbyHero.astro';
 import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -14,12 +15,13 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
   <SiteHeader linkPrefix="/" />
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">New Zealand Farm, Pattipola</li></ol></nav>
   <main class="section-pad">
+    <ExistingNearbyHero slug="new-zealand-farm-pattipola" />
     <figure style="max-width: 900px; margin: 0 0 1.5rem;">
       <img src="/images/pattipola-farm.jpg" width="1280" height="851" style="max-width: 100%; height: auto;" alt="පට්ටිපොළ නවසීලන්ත ගොවිපළේ ගවයන් · Cattle at New Zealand Farm, Pattipola" />
       <figcaption lang="en">Cattle at New Zealand Farm, 16 April 2019. Photo by A-wiki-guest-user. Resized JPEG via <a href="https://blog.reservations.lk/places-to-visit-in-nuwara-eliya/">Reservations.lk</a>. <a href="https://commons.wikimedia.org/wiki/File:Ambewela_farm_(New_Zealand_Farm).jpg">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>.</figcaption>
     </figure>
     <section lang="si">
-      <h1>නවසීලන්ත ගොවිපළ, පට්ටිපොළ</h1>
+      <h2>නවසීලන්ත ගොවිපළ, පට්ටිපොළ</h2>
       <p>නුවරඑළියෙන් හෝර්ටන් තැන්න දෙසට යන මාර්ගයේ, නගරයෙන් කිලෝමීටර් 17ක් පමණ දුරින් පට්ටිපොළ නවසීලන්ත ගොවිපළ පිහිටා ඇත. මෙහි අමුත්තන්ට කිරි ගොවිපළක දෛනික කටයුතු ගැන දැනගැනීමට හැකිය.</p>
       <ExistingNearbyFacts slug="new-zealand-farm-pattipola" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>

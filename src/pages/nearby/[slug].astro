@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
-import NearbyAbout from '../../components/NearbyAbout.astro';
+import { practical } from '../../data/nearby-practical';
 import NearbyRating from '../../components/NearbyRating.astro';
 import NearbyVisitorGuide from '../../components/NearbyVisitorGuide.astro';
 import { siteUrl } from '../../data/attraction';
@@ -47,12 +47,12 @@ const schema = {
       <p>{place.description.si}</p>
       <p lang="en">{place.description.en}</p>
       <NearbyRating slug={place.slug} language="si" />
-      <p>{openingFor(place, 'si')}</p>
-      <p lang="en">{openingFor(place, 'en')}</p>
+      <div lang="en"><NearbyRating slug={place.slug} language="en" /></div>
+      <p>{practical[place.slug]?.hours?.si ?? openingFor(place, 'si')}</p>
+      <p lang="en">{practical[place.slug]?.hours?.en ?? openingFor(place, 'en')}</p>
       <p><a href={map}>සිතියම <span lang="en">· Find {place.name.en} on Google Maps</span></a></p>
       <p><a href="#english" lang="en">Read in English</a> · <a href="#sinhala">සිංහලෙන් කියවන්න</a></p>
     </header>
-    <NearbyAbout {place} language="si" />
     <figure style="max-width: 900px; margin: 0 0 1.5rem;">
       <img src={image} width={place.photo.width} height={place.photo.height} style="max-width: 100%; height: auto;" alt={place.name.si + ' · ' + place.name.en} />
       <figcaption><a href={place.photo.source}>ඡායාරූප මූලාශ්‍රය <span lang="en">· Photo source</span></a></figcaption>
@@ -70,7 +70,6 @@ const schema = {
         </figure>)}
       </section>
     )}
-    <NearbyAbout {place} language="en" />
     <section lang="en" aria-label="English visitor guide">
       <NearbyVisitorGuide {place} {map} {directions} language="en" />
     </section>

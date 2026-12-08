@@ -1,5 +1,5 @@
 ---
-import { editorialFor, managementNoteFor } from '../data/nearby-editorial';
+import { managementNoteFor } from '../data/nearby-editorial';
 import type { nearby } from '../data/nearby-places';
 
 interface Props {
@@ -8,13 +8,10 @@ interface Props {
 }
 const { place, language } = Astro.props;
 const si = language === 'si';
-const editorial = editorialFor(place);
 const management = managementNoteFor(place);
 ---
-<section id={si ? 'sinhala' : 'english'} lang={language} class="guide-block" aria-labelledby={si ? 'about-si' : 'about-en'}>
+<section lang={language} class="guide-block" aria-labelledby={si ? 'about-si' : 'about-en'}>
   <h2 id={si ? 'about-si' : 'about-en'}>{si ? place.name.si + ' ගැන' : 'About ' + place.name.en}</h2>
   <h3>{si ? 'කළමනාකරණය සහ ප්‍රවේශය' : 'Management and visitor access'}</h3>
   <p>{management[language]} <a href={management.source}>{si ? 'මූලාශ්‍රය' : 'Source'}</a></p>
-  <h3>{si ? 'පසුබිම' : 'History and setting'}</h3>
-  <p>{editorial.background[language]}</p>
 </section>

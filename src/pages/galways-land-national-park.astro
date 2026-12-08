@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyHero from '../components/ExistingNearbyHero.astro';
 import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -14,12 +15,13 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
   <SiteHeader linkPrefix="/" />
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Galway’s Land National Park</li></ol></nav>
   <main class="section-pad">
+    <ExistingNearbyHero slug="galways-land-national-park" />
     <figure style="max-width: 520px; margin: 0 0 1.5rem;">
       <img src="/images/galway-forest-floor.webp" width="520" height="348" style="max-width: 100%; height: auto;" alt="ගැල්වේස් ලෑන්ඩ් වනාන්තරයේ පාසි · Mossy forest floor in Galway’s Land National Park" />
       <figcaption><span lang="si">වනෝද්‍යානය තුළ පාසි</span> · <span lang="en">Moss inside the park. Photo: Javith Dulnita, resized WebP via <a href="https://parkavela.com/en/parks/galway-s-land-national-park">Parkavela</a>. <a href="https://commons.wikimedia.org/wiki/File:Galway%27s_land_18.jpg">Original</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</span></figcaption>
     </figure>
     <section lang="si">
-      <h1>ගැල්වේස් ලෑන්ඩ් ජාතික වනෝද්‍යානය</h1>
+      <h2>ගැල්වේස් ලෑන්ඩ් ජාතික වනෝද්‍යානය</h2>
       <p>නුවරඑළිය නගර සීමාව තුළ පිහිටි මෙම ජාතික වනෝද්‍යානය කඳුකර වනාන්තරයක් සහ පක්ෂීන් නිරීක්ෂණය කිරීමට සුදුසු ස්ථානයකි. ශ්‍රී ලංකාවේ වනජීවී හා වන සම්පත් සංරක්ෂණ අමාත්‍යාංශයේ ප්‍රකාශනයේ 103 වැනි පිටුව නුවරඑළිය ආර්ථික මධ්‍යස්ථානය අසලින්, එහි Galvez Road ලෙස සඳහන් මාර්ගයේ කිලෝමීටරයක් පමණ ගමන් කර පිවිසුමට ළඟා විය හැකි බව විස්තර කරයි. එම විස්තරය මාර්ගය සැලසුම් කිරීමට භාවිත කරන්න. ගමනට පෙර එදින භාවිත කරන පිවිසුම සහ ටිකට් කවුන්ටරය වනජීවී සංරක්ෂණ දෙපාර්තමේන්තුවෙන් අසන්න.</p>
       <ExistingNearbyFacts slug="galways-land-national-park" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>
@@ -28,7 +30,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
       <details><summary>ඇතුළුවීමට අවසර පතක් අවශ්‍යද?</summary><p>වනජීවී සංරක්ෂණ දෙපාර්තමේන්තුව අනුව ජාතික වනෝද්‍යානයකට ඇතුළුවීමට අවසර පතක් අවශ්‍යය. හක්ගල හෝ Gregory Park සඳහා ගත් ටිකට් පතක් මෙහි භාවිත කළ හැකි බව නොසලකන්න.</p></details>
       <details><summary>අවසර පත අන්තර්ජාලයෙන් ගත හැකිද?</summary><p>නිල දින සංචාරක පද්ධතියේ ඔබේ දිනය සහ මෙම වනෝද්‍යානය තෝරාගත හැකිද බලන්න. එය ලැයිස්තුවේ නොපෙනේ නම් අදාල දිනයේ ටිකට් කවුන්ටරයෙන් අවසර පත ලබාගත හැකිද දෙපාර්තමේන්තුවෙන් අසන්න.</p></details>
       <details><summary>වනාන්තරය ඇතුළේ ඇවිදිය හැකිද?</summary><p>ජෛව විවිධත්ව තොරතුරු පිටුව සලකුණු කළ පාගමන් මාර්ගයක් සඳහන් කරයි. එදින විවෘත මාර්ගය සහ හැරී එන ස්ථානය පිවිසුමේදී අසන්න.</p></details>
-      <details><summary>රෝද පුටුවක් හෝ ළමා රථයක් රැගෙන යා හැකිද?</summary><p>යාමට පෙර පඩි, බෑවුම් සහ මාර්ග මතුපිට ගැන විමසන්න. පඩි රහිත ගමන් මාර්ගයක් තහවුරු කර නැත.</p></details>
+      <details><summary>රෝද පුටුවක් හෝ ළමා රථයක් රැගෙන යා හැකිද?</summary><p>යාමට පෙර පඩි, බෑවුම් සහ මාර්ග මතුපිට ගැන විමසන්න. කෙටි ගමනකට අඩුම බෑවුම ඇති කොටස ප්‍රවේශ කවුළුවෙන් අසන්න.</p></details>
     </section>
     <section lang="en">
       <h2>Galway’s Land National Park, Nuwara Eliya</h2>
@@ -40,7 +42,7 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
       <details><summary>Do I need an entry permit?</summary><p>The Department of Wildlife Conservation requires a permit to enter national parks. Check the fee for your visitor category and arrange admission separately from Hakgala or Gregory Park.</p></details>
       <details><summary>Can I get a permit online?</summary><p>Check whether Galway’s Land is selectable for your date in the official day-visitor system. If it is absent, ask the department whether the park counter can issue the permit that day.</p></details>
       <details><summary>Can I walk inside the forest?</summary><p>The biodiversity information page describes a marked walking trail. Ask at the entrance which section is open and where to turn back before starting.</p></details>
-      <details><summary>Can I bring a wheelchair or stroller?</summary><p>Ask about steps, gradients and path surfaces before setting out. A continuous step-free route has not been confirmed.</p></details>
+      <details><summary>Can I bring a wheelchair or stroller?</summary><p>Ask about steps, gradients and path surfaces before setting out. For a shorter outing, ask the ticket office which section has the gentlest gradient.</p></details>
     </section>
     <section lang="en"><h2>Visitor information sources</h2><ul>
       <li><a href="https://www.mwfc.gov.lk/wp-content/uploads/2023/07/E-Book-.-Publication-English-Volume-2-1.pdf#page=103">Ministry publication, entry approach and ticket facilities</a></li>

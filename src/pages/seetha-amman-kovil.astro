@@ -1,4 +1,5 @@
 ---
+import ExistingNearbyHero from '../components/ExistingNearbyHero.astro';
 import ExistingNearbyFacts from '../components/ExistingNearbyFacts.astro';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -14,12 +15,13 @@ const entity = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
   <SiteHeader linkPrefix="/" />
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Gregory Park</a></li><li lang="en">Seetha Amman Kovil</li></ol></nav>
   <main class="section-pad">
+    <ExistingNearbyHero slug="seetha-amman-kovil" />
     <figure style="max-width: 720px; margin: 0 0 1.5rem;">
       <img src="/images/seetha-amman.webp" width="1400" height="899" style="max-width: 100%; height: auto;" alt="සීතා අම්මාන් කෝවිල · Seetha Amman temple beside the stream" />
       <figcaption lang="en">2010 photo: Buddhika Mawella (Buddhika.jm at English-language Wikipedia). Resized WebP via <a href="https://www.ceylonstoryline.lk/destinations/seetha-amman-temple/">Ceylon Storyline</a>. <a href="https://commons.wikimedia.org/wiki/File:Seetha_Amman_Temple_Seetha_Eliya.jpg">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
     </figure>
     <section lang="si">
-      <h1>සීතා අම්මාන් කෝවිල, සීතා එළිය</h1>
+      <h2>සීතා අම්මාන් කෝවිල, සීතා එළිය</h2>
       <p>සීතා එළියේ පිහිටි මෙම හින්දු කෝවිල නුවරඑළිය–වැලිමඩ මාර්ගයේ ඇත. මධ්‍යම පළාත් සංචාරක දෙපාර්තමේන්තුව එය නුවරඑළිය නගරයේ සිට කිලෝමීටර පහක් පමණ දුරින් දක්වයි. මෙය වන්දනා ස්ථානයකි. පැමිණෙන දිනයේ අමුත්තන්ට විවෘත කොටස් සහ වේලාවන් කලින් තහවුරු කරන්න.</p>
       <ExistingNearbyFacts slug="seetha-amman-kovil" language="si" />
       <h2>නිතර අසන ප්‍රශ්න</h2>

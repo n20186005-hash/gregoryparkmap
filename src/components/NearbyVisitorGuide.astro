@@ -1,4 +1,6 @@
 ---
+import NearbyAbout from './NearbyAbout.astro';
+import { practical, practicalFaq } from '../data/nearby-practical';
 import NearbyRouteLinks from './NearbyRouteLinks.astro';
 import NearbyRating from './NearbyRating.astro';
 import { editorialFor } from '../data/nearby-editorial';
@@ -14,39 +16,64 @@ interface Props {
 const { place, map, directions, language } = Astro.props;
 const si = language === 'si';
 const guide = visitFor(place.kind)[language];
+const practicalInfo = practical[place.slug];
+const faqCategory = ['church', 'temple'].includes(place.kind) ? 'worship'
+  : ['station', 'waterfall'].includes(place.kind) ? place.kind
+  : ['heritage', 'tea'].includes(place.kind) ? 'venue' : 'highland';
+const hours = practicalInfo?.hours?.[language] ?? openingFor(place, language);
+const fees = practicalInfo?.fees?.[language] ?? guide.tickets;
 const area = place.area[language];
 const editorial = editorialFor(place);
 const companion = nearbyDirectory.find(({ slug }) => slug === place.related);
 const source = referenceFor(place);
-const lodging = ['pilgrimage', 'reservoir'].includes(place.kind) || ['aberdeen-falls', 'laxapana-falls', 'gartmore-falls', 'christ-church-warleigh'].includes(place.slug)
-  ? { en: 'For an early start, pick a base near your road approach. Hatton works for the Dickoya or Maskeliya side. Use Nallathanniya itself for a pre-dawn Sri Pada ascent.', si: 'උදෑසන ගමනකට ඔබේ පිවිසුම් මාර්ගය අසල නවාතැනක් තෝරන්න. දික්ඔය හෝ මස්කෙළිය පැත්තට හැටන් සුදුසුය. අලුයම ශ්‍රී පාදයට පිටත් වීමට නල්ලතන්නියේම නවතින්න.' }
-  : { en: 'Stay in central Nuwara Eliya for an early departure, or near Gregory Lake if you want a lakeside walk after returning. Book your pickup around the stop you are visiting first.', si: 'උදෑසන පිටත් වීමට නුවරඑළිය මධ්‍යයේ නවතින්න. ආපසු පැමිණ වැව අසල ඇවිදින්න කැමති නම් ග්‍රෙගරි වැව අසල නවාතැන් තෝරන්න. පළමු නැවතුම අනුව රථය වෙන්කරගන්න.' };
+const lodgingByArea: { slugs: string[]; en: string; si: string }[] = [
+  { slugs: ['adams-peak'], en: 'Use Nallathanniya as your base for a pre-dawn climb. Agree on an early exit or luggage storage with your accommodation.', si: 'අලුයම නැගීම සඳහා නල්ලතන්නියේ නවතින්න. කලින් පිටවීම හෝ බෑග් තබා යාම නවාතැනෙන් සූදානම් කරන්න.' },
+  { slugs: ['castlereagh-reservoir', 'christ-church-warleigh', 'gartmore-falls', 'laxapana-falls', 'aberdeen-falls', 'devon-falls', 'st-clairs-falls'], en: 'Hatton is a useful road base for the western tea-country stops. Arrange the specific valley approach and a return pickup before departure.', si: 'බටහිර තේ වතු නැවතුම් සඳහා හැටන් පහසු රථ පදනමකි. පිටත් වීමට පෙර නිශ්චිත නිම්න පිවිසුම හා ආපසු රථය සූදානම් කරන්න.' },
+  { slugs: ['kotmale-dam', 'kotmale-mahaweli-maha-seya', 'dunsinane-falls'], en: 'Choose accommodation on the Kotmale side if combining valley stops. From Nuwara Eliya, set aside a separate road outing.', si: 'නිම්නයේ නැවතුම් එක් කරන්නේ නම් කොත්මලේ පැත්තේ නවාතැනක් ගන්න. නුවරඑළියෙන් වෙනම රථ ගමනකට කාලය තබන්න.' },
+  { slugs: ['japan-peace-pagoda-walapane', 'harasbadda-mini-worlds-end'], en: 'Walapane is the local road base. If staying in Nuwara Eliya, start in daylight and book a driver for the return as well.', si: 'වලපනේ ප්‍රදේශයේ රථ ගමන් පදනමයි. නුවරඑළියේ නවතිනවා නම් දිවා ආලෝකයේ පිටත් වී ආපසු ගමනටත් රියැදුරෙකු වෙන්කරගන්න.' },
+  { slugs: ['ohiya-railway-station', 'idalgashinna-railway-station'], en: 'Stay on the Ohiya or Haputale side for an early train or reserve your road transfer before boarding.', si: 'උදෑසන දුම්රිය සඳහා ඔහිය හෝ හපුතලේ පැත්තේ නවතින්න. නැතහොත් දුම්රියට නැඟීමට පෙර රථය වෙන්කරගන්න.' },
+];
+const lodging = lodgingByArea.find(({ slugs }) => slugs.includes(place.slug)) ?? {
+  en: 'A central Nuwara Eliya stay simplifies an early departure. Pick the Gregory Lake side for a walk after you return.',
+  si: 'උදෑසන පිටත් වීමට නුවරඑළිය මධ්‍යයේ නවතින්න. ආපසු පැමිණ ඇවිදීමට ග්‍රෙගරි වැව පැත්තේ නවාතැනක් තෝරන්න.',
+};
 ---
-<div class="guide-block">
+<div class="guide-block" id={si ? 'sinhala' : 'english'}>
+  <h2>{si ? 'නැරඹීම ආරම්භ කරන්න' : 'Explore ' + place.name.en}</h2>
+  <p>{place.description[language]}</p>
   <h2>{si ? 'ගමන සැලසුම් කරන්න' : 'Plan your visit'}</h2>
   <p>{guide.advice}</p>
-  <table>
+  <h2>{si ? 'විශේෂත්වය' : 'Highlights'}</h2>
+  <p>{editorial.details[language]}</p>
+</div>
+<NearbyAbout {place} {language} />
+<div class="guide-block">
+  <h2>{si ? 'මූලික තොරතුරු' : 'Basic information'}</h2>
+  <table class="visitor-facts">
+    <caption class="sr-only">{place.name[language]}</caption>
     <tbody>
-      <tr><th scope="row">{si ? 'ප්‍රදේශය' : 'Area'}</th><td>{area}</td></tr>
+      <tr><th scope="row">{si ? 'ස්ථානයේ නම' : 'Place name'}</th><td>{place.name[language]}</td></tr>
+      <tr><th scope="row">{si ? 'ලිපිනය හෝ පිවිසුම් ප්‍රදේශය' : 'Address or access area'}</th><td>{area}</td></tr>
       <tr><th scope="row">{si ? 'ස්ථානයේ වර්ගය' : 'Type of stop'}</th><td>{guide.kind}</td></tr>
       <tr><th scope="row">{si ? 'නිර්දේශිත කාලය' : 'Suggested time'}</th><td>{guide.stay}</td></tr>
     </tbody>
   </table>
   <h3>{si ? 'විවෘත වේලාව' : 'Opening and access'}</h3>
-  <p>{openingFor(place, language)}</p>
+  <p>{hours}</p>
   <h3>{si ? 'ප්‍රවේශ පත්‍ර සහ ගාස්තු' : 'Tickets and fees'}</h3>
-  <p>{guide.tickets}</p>
+  <p>{fees}</p>
+  {practicalInfo?.source && <p><a href={practicalInfo.source}>{si ? 'වේලාව හා ගාස්තු සඳහා මූලාශ්‍රය' : 'Source for hours or charges'}</a></p>}
   <h3>{si ? 'පැමිණෙන ආකාරය' : 'Getting there'}</h3>
   <p>{place.travel[language]}</p>
   <p><a href={directions}>{si ? 'ග්‍රෙගරි උද්‍යානයේ සිට මාර්ගය' : 'Directions from Gregory Park'}</a></p>
-  <h3>{si ? 'නිරීක්ෂණය කළ යුතු දේ' : 'What to look for'}</h3>
-  <p>{editorial.details[language]}</p>
+  <h2>{si ? 'ඉතිහාසය, හැඩය සහ අත්දැකීම' : 'History, setting and experience'}</h2>
+  <p>{editorial.background[language]}</p>
 </div>
 <div class="guide-block">
   <h2>{si ? 'ගමන් පිළිවෙළ' : 'Suggested visit'}</h2>
   <ol>
+    <li>{place.travel[language]}</li>
     <li>{editorial.route[language]}</li>
-    <li>{place.view[language]}</li>
     <li>{guide.leave}</li>
   </ol>
   <h3>{si ? 'නැරඹීමේදී සැලකිලිමත් වන්න' : 'On-site tips'}</h3>
@@ -58,8 +85,7 @@ const lodging = ['pilgrimage', 'reservoir'].includes(place.kind) || ['aberdeen-f
   <h3>{si ? 'නරඹන්නන්ගේ ඇගයීම්' : 'Visitor reviews'}</h3>
   <NearbyRating slug={place.slug} {language} />
   <p><a href={map}>{si ? 'මෙම ස්ථානයේ Google සිතියම් ඇගයීම්' : 'See this place’s Google Maps reviews'}</a></p>
-  <h3>{si ? 'සිතියම සහ ප්‍රවේශය' : 'Map and directions'}</h3>
-  <p>{area} · <a href={map}>{si ? 'Google සිතියමේ විවෘත කරන්න' : 'Open this place in Google Maps'}</a></p>
+
 </div>
 <div class="guide-block">
   <h2>{si ? 'නිතර අසන ප්‍රශ්න' : 'Frequently asked questions'}</h2>
@@ -70,6 +96,9 @@ const lodging = ['pilgrimage', 'reservoir'].includes(place.kind) || ['aberdeen-f
   <details><summary>{si ? 'ඊළඟට කොහේ යන්නද?' : 'Where could I go next?'}</summary>
     <p>{companion ? <a href={companion.url}>{companion.name[language]}</a> : <a href="/nearby/">{si ? 'අසල ස්ථාන' : 'Explore the nearby guides'}</a>}</p>
   </details>
+  {practicalFaq[faqCategory].map(({ q, a }) => <details><summary>{q[language]}</summary><p>{a[language]}</p></details>)}
+  <h2>{si ? 'සිතියම සහ ප්‍රවේශය' : 'Map and directions'}</h2>
+  <p>{area} · <a href={map}>{si ? 'Google සිතියමේ විවෘත කරන්න' : 'Open this place in Google Maps'}</a></p>
   <NearbyRouteLinks slug={place.slug} {language} />
   <p><a href={source}>{si ? 'ගමන් තොරතුරු මූලාශ්‍රය' : 'Visitor information source'}</a></p>
 </div>

@@ -508,3 +508,20 @@ body { overflow-wrap: anywhere; }
   .legal-cards { grid-template-columns: 1fr; }
   .legal-body h2 { font-size: 23px; }
 }
+
+.visitor-facts {
+  width: min(100%, 680px);
+  border-collapse: collapse;
+  margin-block: 0 1.75rem;
+}
+.visitor-facts th,
+.visitor-facts td {
+  border-bottom: 1px solid #c4d3ce;
+  text-align: start;
+  vertical-align: top;
+  padding: 0.65rem 0.75rem;
+}
+.visitor-facts th {
+  width: 38%;
+  color: var(--forest);
+}
