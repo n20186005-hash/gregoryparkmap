@@ -8,6 +8,7 @@ import NearbyVisitorGuide from '../../components/NearbyVisitorGuide.astro';
 import { siteUrl } from '../../data/attraction';
 import { nearby, openingFor } from '../../data/nearby-places';
 import { extraPhotos } from '../../data/nearby-gallery';
+import { mapListings } from '../../data/nearby-map-listings';
 import { destinationFor } from '../../data/nearby-editorial';
 
 const place = nearby.find(({ slug }) => slug === Astro.params.slug);
@@ -20,7 +21,7 @@ const description = place.description.en + ' Plan your visit from Gregory Park.'
 const image = '/images/nearby/' + place.slug + '.webp';
 const gallery = extraPhotos[place.slug] ?? [];
 const destination = destinationFor(place);
-const map = 'https://www.google.com/maps/search/?' + new URLSearchParams({ api: '1', query: destination });
+const map = mapListings[place.slug]?.url ?? ('https://www.google.com/maps/search/?' + new URLSearchParams({ api: '1', query: destination }));
 const directions = 'https://www.google.com/maps/dir/?' + new URLSearchParams({ api: '1', origin: 'Gregory Park, Nuwara Eliya, Sri Lanka', destination });
 const schema = {
   '@context': 'https://schema.org',

@@ -1,5 +1,6 @@
 ---
 import NearbyRouteLinks from './NearbyRouteLinks.astro';
+import { mapListings } from '../data/nearby-map-listings';
 import NearbyRating from './NearbyRating.astro';
 import editorial from '../data/existing-nearby-editorial.json';
 import { existingNearby, placeMap } from '../data/existing-nearby';
@@ -18,7 +19,7 @@ const si = language === 'si';
 const title = si ? nameSi : name;
 const entry = editorial[slug];
 const info = legacyPractical(slug);
-const map = placeMap(name, area);
+const map = mapListings[slug]?.url ?? placeMap(name, area);
 const directions = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
   api: '1', origin: 'Gregory Park, Nuwara Eliya, Sri Lanka', destination: name + ', ' + area + ', Sri Lanka',
 });

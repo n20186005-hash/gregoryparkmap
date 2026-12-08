@@ -13,7 +13,6 @@ export const ratings: Record<string, Rating | undefined> = {
   'victoria-park-nuwara-eliya': { value: 4.4, count: 10173, source: town },
   'seetha-amman-kovil': { value: 4.6, count: 4735, source: town },
   'horton-plains-national-park': { value: 4.6, count: 10752, source: town },
-  'hakgala-botanic-gardens': { value: 4.5, count: 7829, source: town },
   'pedro-tea-estate': { value: 3.9, count: 185, source: town },
   'galways-land-national-park': { value: 4.2, count: 1113, source: golf },
   'nuwara-eliya-post-office': { value: 4.6, count: 653, source: golf },
