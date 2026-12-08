@@ -1,4 +1,5 @@
 ---
+import NearbyRouteLinks from './NearbyRouteLinks.astro';
 import NearbyRating from './NearbyRating.astro';
 import { nearby, nearbyDirectory, managementFor, openingFor, referenceFor, visitFor } from '../data/nearby-places';
 
@@ -67,5 +68,6 @@ const lodging = ['pilgrimage', 'reservoir'].includes(place.kind) || ['aberdeen-f
   <details><summary>{si ? 'ඊළඟට කොහේ යන්නද?' : 'Where could I go next?'}</summary>
     <p>{companion ? <a href={companion.url}>{companion.name[language]}</a> : <a href="/nearby/">{si ? 'අසල ස්ථාන' : 'Explore the nearby guides'}</a>}</p>
   </details>
+  <NearbyRouteLinks slug={place.slug} {language} />
   <p><a href={source}>{si ? 'ගමන් තොරතුරු මූලාශ්‍රය' : 'Visitor information source'}</a></p>
 </div>

@@ -1,0 +1,23 @@
+---
+import { nearbyRoutes, routePath } from '../data/nearby-routes';
+
+interface Props {
+  slug?: string;
+  language?: 'si' | 'en';
+}
+
+const { slug, language } = Astro.props;
+const routes = slug ? nearbyRoutes.filter((route) => route.stops.some((stop) => stop.slug === slug)) : nearbyRoutes;
+---
+{routes.length > 0 && (
+  slug ? routes.map((route) => (
+    <p><a href={routePath(route) + (language === 'en' ? '#english' : '')}>{route.title[language ?? 'si']}</a></p>
+  )) : (
+    <section class="guide-block" aria-labelledby="half-day-routes">
+      <h2 id="half-day-routes">අර්ධ දින ගමන් <span lang="en">· Half-day itineraries</span></h2>
+      <ul>
+        {routes.map((route) => <li><a href={routePath(route)}>{route.title.si} <span lang="en">· {route.title.en}</span></a></li>)}
+      </ul>
+    </section>
+  )
+)}

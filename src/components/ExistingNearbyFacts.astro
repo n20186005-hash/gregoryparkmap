@@ -1,4 +1,5 @@
 ---
+import NearbyRouteLinks from './NearbyRouteLinks.astro';
 import NearbyRating from './NearbyRating.astro';
 import { existingNearby, placeMap } from '../data/existing-nearby';
 
@@ -27,4 +28,5 @@ const map = placeMap(name, area);
   <h2>{si ? 'නරඹන්නන්ගේ ඇගයීම්' : 'Visitor reviews'}</h2>
   <NearbyRating {slug} {language} />
   <p><a href={map}>{si ? 'Google සිතියමේ මෙම ස්ථානයේ ඇගයීම් බලන්න' : 'Read reviews for this place on Google Maps'}</a></p>
+  <NearbyRouteLinks {slug} {language} />
 </section>

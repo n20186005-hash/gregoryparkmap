@@ -1,0 +1,61 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import { nearbyDirectory } from '../data/nearby-places';
+import { routePath, routeDirections, townWalk } from '../data/nearby-routes';
+
+interface Props {
+  route: typeof townWalk;
+}
+
+const { route } = Astro.props;
+const canonicalPath = routePath(route);
+const title = route.title.en + ' | Gregory Park';
+const description = route.summary.en;
+const stops = route.stops.map((stop) => {
+  const place = nearbyDirectory.find(({ slug }) => slug === stop.slug);
+  if (!place) throw new Error('Missing itinerary stop: ' + stop.slug);
+  return { ...stop, place };
+});
+const directions = routeDirections(route);
+---
+<Layout {title} {description} {canonicalPath} ogTitle={title} ogDescription={description} entitySchema={false} geographicMeta={false}>
+  <SiteHeader linkPrefix="/" />
+  <nav class="breadcrumb" aria-label="Navigation">
+    <ol><li><a href="/">Gregory Park</a></li><li><a href="/nearby/">අසල ස්ථාන <span lang="en">· Nearby</span></a></li></ol>
+  </nav>
+  <main class="section-pad">
+    <header class="guide-block">
+      <h1>{route.title.si} <span lang="en">· {route.title.en}</span></h1>
+      <p><a href="#sinhala">සිංහලෙන් කියවන්න</a> · <a href="#english" lang="en">Read in English</a></p>
+    </header>
+    {(['si', 'en'] as const).map((lang) => (
+      <section id={lang === 'si' ? 'sinhala' : 'english'} lang={lang} aria-label={route.title[lang]} class="guide-block">
+        <h2>{lang === 'si' ? 'ගමන ආරම්භ කරන තැන' : 'Where to start'}</h2>
+        <p><strong>{route.summary[lang]}</strong></p>
+        <p>{route.start[lang]}</p>
+        <p><a href={directions}>{lang === 'si' ? 'ප්‍රධාන ගමන් මාර්ගය Google සිතියමේ බලන්න' : 'Open the main route in Google Maps'}</a></p>
+        <h2>{lang === 'si' ? 'කාලය අඩු නම්' : 'Short on time?'}</h2>
+        <p>{route.short[lang]}</p>
+        <h2>{lang === 'si' ? 'ගමන් නැවතුම්' : 'Stops and time at each'}</h2>
+        <ol>
+          {stops.map(({ place, minutes, optional, note }) => (
+            <li>
+              <h3><a href={place.url + (lang === 'en' && place.url.startsWith('/nearby/') ? '#english' : '')}>{place.name[lang]}</a></h3>
+              <p><strong>{lang === 'si' ? 'මිනිත්තු ' + minutes : minutes + ' minutes'}{optional && (lang === 'si' ? ' · විකල්ප නැවතුම' : ' · Optional stop')}</strong></p>
+              <p>{note[lang]}</p>
+            </li>
+          ))}
+        </ol>
+        <h2>{lang === 'si' ? 'පිටත් වීමට පෙර' : 'Before you leave'}</h2>
+        <p>{route.access[lang]}</p>
+        <ul>
+          {route.sources.map((source) => <li><a href={source.href}>{source.label[lang]}</a></li>)}
+        </ul>
+      </section>
+    ))}
+    <p><a href="/nearby/">අසල ස්ථාන සියල්ල <span lang="en">· All nearby guides</span></a></p>
+  </main>
+  <SiteFooter linkPrefix="/" />
+</Layout>
