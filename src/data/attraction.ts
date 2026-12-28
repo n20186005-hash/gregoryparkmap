@@ -111,7 +111,7 @@ export const faqs = [
   },
   {
     q: "කාලගුණ දත්ත විශ්වාස කළ හැකිද?",
-    a: "පෙන්වන්නේ Open-Meteo ආකෘති අනාවැකියකි; උද්‍යානයේ මිනුම් ස්ථානයක සජීවී වාර්තාවක් නොවේ. යාවත්කාලීන දත්ත නැති විට අංක පෙන්වන්නේ නැත. නිල අවවාද සඳහා ශ්‍රී ලංකා කාලගුණ විද්‍යා දෙපාර්තමේන්තුව බලන්න.",
+    a: "නුවරඑළිය සඳහා නිල අනාවැකි සහ අවවාද ශ්‍රී ලංකා කාලගුණ විද්‍යා දෙපාර්තමේන්තුවෙන් බලන්න. උද්‍යානය විවෘතදැයි අදාළ ක්‍රියාකරුගෙන් තහවුරු කරන්න.",
   },
 ];
 export const faqsEn = [
@@ -137,6 +137,6 @@ export const faqsEn = [
   },
   {
     q: "Does the weather forecast confirm whether the park is open?",
-    a: "No. The regional model forecast is planning information, not an observation at the gate, a safety clearance or an operating notice. Check official weather warnings and local instructions separately.",
+    a: "No. Use the Department of Meteorology forecast and warnings for planning. Confirm opening and activity status with the relevant operator.",
   },
 ];

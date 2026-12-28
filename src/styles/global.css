@@ -462,6 +462,9 @@ body { overflow-wrap: anywhere; }
 .site-header .navigation a:focus-visible { outline: 3px solid var(--copper-light); outline-offset: 2px; }
 .illustration-note { padding:.7rem 5%; font-size:.85rem; background:#edf1eb; }
 .map-frame iframe { display:block; }
+.map-placeholder { display: grid; place-content: center; justify-items: center; min-height: inherit; gap: .75rem; padding: 1rem; text-align: center; color: var(--forest-deep); }
+.map-placeholder p { margin: 0; }
+.map-placeholder button[hidden] { display: none; }
 #plan h2,#plan h3,#plan p {color:inherit;}
 #plan .fact { min-width:0; }
 #sources article { margin-top:3rem; max-width:75ch; }
