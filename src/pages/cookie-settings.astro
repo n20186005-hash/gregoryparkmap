@@ -15,8 +15,10 @@ import LegalLayout from '../components/LegalLayout.astro';
     <p>Google Analytics measures page views and use of the guide. Your choice applies to this browser.</p>
     <fieldset data-analytics-controls hidden>
       <legend>විශ්ලේෂණ කුකීස් · Analytics cookies</legend>
-      <button type="button" data-analytics-choice="granted">අවසර දෙන්න · Allow analytics</button>
-      <button type="button" data-analytics-choice="denied">අක්‍රීය කරන්න · Turn off analytics</button>
+      <div class="analytics-choices">
+        <button type="button" data-analytics-choice="granted">අවසර දෙන්න · Allow analytics</button>
+        <button type="button" data-analytics-choice="denied">අක්‍රීය කරන්න · Turn off analytics</button>
+      </div>
       <p role="status" data-analytics-status></p>
     </fieldset>
   </section>
@@ -64,3 +66,15 @@ import LegalLayout from '../components/LegalLayout.astro';
     <p>We may update this page when the site's services change; the date at the top shows the latest revision. See the <a href="/privacy-policy">Privacy policy</a> for data handling and the <a href="/terms-of-service">Terms of service</a> for conditions of use.</p>
   </section>
 </LegalLayout>
+
+<style>
+  fieldset {
+    min-inline-size: 0;
+  }
+
+  .analytics-choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+</style>
